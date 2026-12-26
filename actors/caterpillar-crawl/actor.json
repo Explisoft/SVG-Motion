@@ -1,0 +1,29 @@
+{
+  "actorId": "caterpillar-crawl",
+  "name": "Caterpillar",
+  "description": "A segmented, worm-like larva with a soft body and tiny legs. Frequently found on leaves or branches, this creature can curl, idle, or inch_crawl. It is a staple in nature documentaries and children's fables, representing the early stages of life before metamorphosis into a winged insect within lush, green environments.",
+  "category": "animal",
+  "tags": [
+    "caterpillar",
+    "crawl",
+    "animal",
+    "insects",
+    "silhouette",
+    "inch crawl",
+    "idle",
+    "curl"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 300 140",
+  "partIds": [
+    "tail-seg",
+    "mid-seg-1",
+    "mid-seg-2",
+    "front-seg",
+    "head",
+    "antennae"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

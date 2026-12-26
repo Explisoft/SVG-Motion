@@ -1,0 +1,30 @@
+{
+  "actorId": "chameleon-branch",
+  "name": "Chameleon",
+  "description": "A specialized lizard with a prehensile tail and rotating eyes, perfectly adapted for life in trees. This reptile can creep, idle_sway, or perform a tongue_strike to catch prey. Often featured in tropical rainforest scenes, it is a master of camouflage and patience, embodying the quiet, watchful nature of jungle predators.",
+  "category": "animal",
+  "tags": [
+    "chameleon",
+    "branch",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "idle sway",
+    "creep",
+    "tongue strike"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle_sway",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,243 @@
+{
+  "idle": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        132,
+        98
+      ],
+      "speed": 1.4,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "head",
+      "phase": 0.35,
+      "pivot": [
+        198,
+        96
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 1.1
+    },
+    {
+      "id": "tail",
+      "phase": 1.5708,
+      "pivot": [
+        61,
+        85
+      ],
+      "speed": 0.7,
+      "motion": "swing",
+      "amplitude": 5
+    }
+  ],
+  "sit": [
+    {
+      "id": "hind-leg-near",
+      "pivot": [
+        91,
+        112
+      ],
+      "motion": "hold",
+      "baseAngle": -71
+    },
+    {
+      "id": "foreleg-near",
+      "pivot": [
+        203,
+        109
+      ],
+      "motion": "hold",
+      "baseAngle": 68
+    },
+    {
+      "id": "hind-leg-far",
+      "pivot": [
+        96,
+        110
+      ],
+      "motion": "hold",
+      "baseAngle": -77
+    },
+    {
+      "id": "foreleg-far",
+      "pivot": [
+        198,
+        107
+      ],
+      "motion": "hold",
+      "baseAngle": 74
+    },
+    {
+      "id": "body",
+      "pivot": [
+        146,
+        98
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "head",
+      "pivot": [
+        210,
+        87
+      ],
+      "motion": "hold",
+      "baseAngle": 5
+    }
+  ],
+  "trot": [
+    {
+      "id": "hind-leg-near",
+      "phase": 0,
+      "pivot": [
+        91,
+        112
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 24
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 3.14159,
+      "pivot": [
+        203,
+        109
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 23
+    },
+    {
+      "id": "hind-leg-far",
+      "phase": 3.14159,
+      "pivot": [
+        96,
+        110
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 24
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0,
+      "pivot": [
+        198,
+        107
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 23
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        68,
+        91
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 14
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        146,
+        98
+      ],
+      "speed": 6.4,
+      "motion": "bob",
+      "amplitude": 3,
+      "baseAngle": 3
+    },
+    {
+      "id": "head",
+      "phase": 1.5708,
+      "pivot": [
+        210,
+        87
+      ],
+      "speed": 6.4,
+      "motion": "sway",
+      "amplitude": 2,
+      "baseAngle": 6
+    }
+  ],
+  "walk": [
+    {
+      "id": "hind-leg-near",
+      "phase": 0,
+      "pivot": [
+        91,
+        112
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 15
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 3.14159,
+      "pivot": [
+        203,
+        109
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 14
+    },
+    {
+      "id": "hind-leg-far",
+      "phase": 3.14159,
+      "pivot": [
+        96,
+        110
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 15
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0,
+      "pivot": [
+        198,
+        107
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 14
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        68,
+        91
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 7
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        146,
+        98
+      ],
+      "speed": 4,
+      "motion": "bob",
+      "amplitude": 1.5
+    }
+  ]
+}

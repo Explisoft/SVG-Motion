@@ -1,0 +1,263 @@
+{
+  "idle": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        111,
+        102
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "wing-far",
+      "phase": 0.38,
+      "pivot": [
+        121,
+        93
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.8
+    },
+    {
+      "id": "wing-near",
+      "phase": 0.52,
+      "pivot": [
+        122,
+        97
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1
+    },
+    {
+      "id": "tail",
+      "phase": 1.1,
+      "pivot": [
+        71,
+        95
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.2
+    },
+    {
+      "id": "head",
+      "phase": 0.72,
+      "pivot": [
+        147,
+        88
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.55
+    }
+  ],
+  "peck": [
+    {
+      "id": "head",
+      "phase": 0,
+      "pivot": [
+        147,
+        88
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 26,
+      "baseAngle": 48
+    },
+    {
+      "id": "body",
+      "phase": -0.25,
+      "pivot": [
+        111,
+        102
+      ],
+      "speed": 1.6,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "wing-far",
+      "phase": 2.95,
+      "pivot": [
+        121,
+        93
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 2
+    },
+    {
+      "id": "wing-near",
+      "phase": 2.95,
+      "pivot": [
+        122,
+        97
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 2.6
+    },
+    {
+      "id": "tail",
+      "phase": -0.18,
+      "pivot": [
+        71,
+        95
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 3.8
+    },
+    {
+      "id": "legs",
+      "pivot": [
+        111,
+        115
+      ],
+      "motion": "hold"
+    }
+  ],
+  "sprint": [
+    {
+      "id": "legs",
+      "phase": 0,
+      "pivot": [
+        111,
+        115
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 24
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        111,
+        102
+      ],
+      "speed": 6.4,
+      "motion": "bob",
+      "amplitude": 3.8,
+      "baseAngle": 8
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        121,
+        93
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 14
+    },
+    {
+      "id": "wing-near",
+      "phase": 3.14159,
+      "pivot": [
+        122,
+        97
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 16
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        71,
+        95
+      ],
+      "speed": 3.2,
+      "motion": "sway",
+      "amplitude": 9
+    },
+    {
+      "id": "head",
+      "phase": 0.3,
+      "pivot": [
+        147,
+        88
+      ],
+      "speed": 6.4,
+      "motion": "sway",
+      "amplitude": 2.4,
+      "baseAngle": 13
+    }
+  ],
+  "walk": [
+    {
+      "id": "legs",
+      "phase": 0,
+      "pivot": [
+        111,
+        115
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 8
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        111,
+        102
+      ],
+      "speed": 2.8,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        121,
+        93
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 3.5
+    },
+    {
+      "id": "wing-near",
+      "phase": 3.14159,
+      "pivot": [
+        122,
+        97
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 4
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        71,
+        95
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 2.8
+    },
+    {
+      "id": "head",
+      "phase": 0.3,
+      "pivot": [
+        147,
+        88
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 1.1
+    }
+  ]
+}

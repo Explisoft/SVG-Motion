@@ -1,0 +1,30 @@
+{
+  "actorId": "praying-mantis",
+  "name": "Praying Mantis",
+  "description": "A predatory insect with elongated forelegs held in a prayer-like position, known for its stillness and sudden, lethal strikes. This mantis can idle_sway, stalk, or strike. It is a fascinating subject for macro nature cinematography, bringing a sense of alien precision to garden, forest, or jungle-based storytelling sequences.",
+  "category": "animal",
+  "tags": [
+    "praying",
+    "mantis",
+    "animal",
+    "insects",
+    "silhouette",
+    "idle sway",
+    "stalk",
+    "strike"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "idle_sway",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,35 @@
+{
+  "actorId": "slender-creature",
+  "name": "Elongated Tall Creature",
+  "description": "An unnaturally tall, thin, and limbless-looking entity with elongated limbs. A terrifying nightmare figure for urban legends and supernatural horror. It can walk_eerie with a disjointed gait, perform a slow idle_sway, tilt its head in a disturbing manner, or reach out with impossibly long arms to grasp at the darkness.",
+  "category": "character",
+  "tags": [
+    "slender",
+    "creature",
+    "character",
+    "horror",
+    "silhouette",
+    "idle sway",
+    "walk eerie",
+    "reach"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle_sway",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,27 @@
+{
+  "actorId": "clock-gear",
+  "name": "Mechanical Gear",
+  "description": "A complex brass mechanical gear representing the intricate inner workings of a clock. It can spin_fast, spin_slow, or tick with rhythmic precision. This industrial component is vital for steampunk aesthetics, time-travel narratives, or showing the passage of hours in a workshop, emphasizing the relentless, grinding nature of passing time.",
+  "category": "prop",
+  "tags": [
+    "clock",
+    "gear",
+    "prop",
+    "props",
+    "silhouette",
+    "spin slow",
+    "spin fast",
+    "tick"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "spin_slow",
+  "version": 2,
+  "tier": "basic"
+}

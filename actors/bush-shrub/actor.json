@@ -1,0 +1,26 @@
+{
+  "actorId": "bush-shrub",
+  "name": "Leafy Bush",
+  "description": "A rounded, leafy green shrub with dense foliage and small branches. This common undergrowth provides natural cover in forests or gardens. It can perform an idle rustle or a sudden shake alert, making it perfect for hiding spots where a creature might be lurking in the dense, tangled greenery.",
+  "category": "nature",
+  "tags": [
+    "bush",
+    "shrub",
+    "nature",
+    "silhouette",
+    "idle rustle",
+    "shake alert"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "idle_rustle",
+  "version": 2,
+  "tier": "basic"
+}

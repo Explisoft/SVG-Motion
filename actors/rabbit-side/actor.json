@@ -1,0 +1,29 @@
+{
+  "actorId": "rabbit-side",
+  "name": "Rabbit",
+  "description": "A small, twitchy-nosed mammal with long ears and powerful hind legs. This creature is known to alert, hop, idle, sniff, or perform a quick sprint_hop. Common in meadows, gardens, and woodland stories, it is a shy, fast-moving herbivore often seen foraging in the grass during peaceful morning scenes.",
+  "category": "animal",
+  "tags": [
+    "rabbit",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "hop",
+    "sprint hop"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,36 @@
+{
+  "actorId": "pilgrim-lantern",
+  "name": "Pilgrim with Oil Lamp",
+  "description": "A humble traveler dressed in traditional robes, carrying a glowing oil lamp. This figure evokes themes of faith, long journeys, and nocturnal devotion. Often seen near a mandir or sacred path, the pilgrim can idle in contemplation, pray, raise_lamp to light the darkness, or walk slowly toward a distant spiritual goal.",
+  "category": "character",
+  "tags": [
+    "pilgrim",
+    "lantern",
+    "character",
+    "devotional",
+    "silhouette",
+    "idle",
+    "walk",
+    "raise lamp"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm",
+    "flame"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

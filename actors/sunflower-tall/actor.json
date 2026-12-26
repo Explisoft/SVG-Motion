@@ -1,0 +1,27 @@
+{
+  "actorId": "sunflower-tall",
+  "name": "Sunflower",
+  "description": "A towering, bright yellow flower with a heavy, seed-filled head and a thick, fibrous stalk. This plant is synonymous with summer fields and rural agriculture. It can track_sun, nod in an idle_nod, or sway in a breeze, adding a cheerful, natural warmth to kisan farm life or pastoral countryside vistas.",
+  "category": "nature",
+  "tags": [
+    "sunflower",
+    "tall",
+    "nature",
+    "silhouette",
+    "idle nod",
+    "track sun",
+    "breeze"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "branch-left",
+    "branch-right",
+    "canopy-back",
+    "canopy-main"
+  ],
+  "defaultAction": "idle_nod",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,27 @@
+{
+  "actorId": "suburban-house",
+  "name": "Suburban House",
+  "description": "A charming, two-story family home with a pitched roof and welcoming windows. This residential building features chimney_smoke drifting from the hearth and a comforting warm_glow emanating from within. It is the ideal setting for domestic dramas, neighborhood stories, or everyday suburban life scenes in a quiet, peaceful residential area.",
+  "category": "building",
+  "tags": [
+    "suburban",
+    "house",
+    "building",
+    "buildings",
+    "silhouette",
+    "static",
+    "chimney smoke",
+    "warm glow"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,79 @@
+{
+  "flicker": [
+    {
+      "id": "flame",
+      "phase": 0,
+      "pivot": [
+        100,
+        80
+      ],
+      "speed": 8,
+      "motion": "pulse",
+      "amplitude": 0.08
+    },
+    {
+      "id": "glow",
+      "phase": 0.8,
+      "pivot": [
+        100,
+        59
+      ],
+      "speed": 5.7,
+      "motion": "pulse",
+      "opacity": 0.72,
+      "amplitude": 0.13
+    }
+  ],
+  "sway": [
+    {
+      "id": "flame",
+      "phase": 0,
+      "pivot": [
+        100,
+        80
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 8
+    },
+    {
+      "id": "glow",
+      "phase": -0.35,
+      "pivot": [
+        100,
+        80
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "opacity": 0.72,
+      "amplitude": 5
+    }
+  ],
+  "wave_fire": [
+    {
+      "id": "flame",
+      "phase": 0,
+      "pivot": [
+        100,
+        80
+      ],
+      "speed": 5.5,
+      "motion": "swing",
+      "amplitude": 9,
+      "baseAngle": 0
+    },
+    {
+      "id": "glow",
+      "phase": 0,
+      "pivot": [
+        100,
+        59
+      ],
+      "speed": 1.2,
+      "motion": "pulse",
+      "opacity": 0.72,
+      "amplitude": 0.04,
+      "baseAngle": 0
+    }
+  ]
+}

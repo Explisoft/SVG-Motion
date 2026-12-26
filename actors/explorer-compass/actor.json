@@ -1,0 +1,35 @@
+{
+  "actorId": "explorer-compass",
+  "name": "Victorian Explorer",
+  "description": "A Victorian-era adventurer dressed in rugged field gear, equipped with a classic pith helmet and map. This character can idle, point, raise_lantern, and walk. Ideal for historical expeditions, colonial-era discovery narratives, or steampunk adventures where a brave soul navigates uncharted territories using primitive tools and an inquisitive spirit.",
+  "category": "character",
+  "tags": [
+    "explorer",
+    "compass",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "point"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

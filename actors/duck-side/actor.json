@@ -1,0 +1,28 @@
+{
+  "actorId": "duck-side",
+  "name": "Duck",
+  "description": "A classic waterfowl with a rounded body, flat bill, and webbed feet. Frequently seen in ponds, lakes, or rural farmyards. This bird can flap its wings, quack, swim across the water, or waddle on land, providing a charming and authentic touch to pastoral scenes or tranquil, water-based landscapes.",
+  "category": "animal",
+  "tags": [
+    "duck",
+    "animal",
+    "birds",
+    "silhouette",
+    "swim",
+    "waddle",
+    "quack"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

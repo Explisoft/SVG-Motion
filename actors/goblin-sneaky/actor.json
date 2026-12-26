@@ -1,0 +1,35 @@
+{
+  "actorId": "goblin-sneaky",
+  "name": "Goblin",
+  "description": "A small, hunched creature with pointed ears and a mischievous, hunched gait. This sneaky scavenger is typical of dark fantasy forests or dungeon caves. It can cackle, idle, jump, scurry, or sneak. A classic pest or monster, often found in groups, reflecting the archetype of a cave-dwelling imp, gremlin, or troll.",
+  "category": "character",
+  "tags": [
+    "goblin",
+    "sneaky",
+    "character",
+    "horror",
+    "silhouette",
+    "idle",
+    "sneak",
+    "scurry"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

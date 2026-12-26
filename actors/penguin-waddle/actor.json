@@ -1,0 +1,28 @@
+{
+  "actorId": "penguin-waddle",
+  "name": "Penguin",
+  "description": "A flightless, aquatic bird with a tuxedo-like appearance, perfectly adapted for icy Antarctic biomes. This charming creature can belly_slide, flap, idle, swim, or waddle across frozen terrain. It is a beloved subject for polar adventures, winter-themed stories, and heartwarming wildlife documentaries set in the coldest regions of Earth.",
+  "category": "animal",
+  "tags": [
+    "penguin",
+    "waddle",
+    "animal",
+    "birds",
+    "silhouette",
+    "idle",
+    "belly slide"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

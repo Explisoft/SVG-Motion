@@ -1,0 +1,29 @@
+{
+  "actorId": "school-bus",
+  "name": "School Bus",
+  "description": "A large, yellow transport vehicle with a long chassis and cabin, designed for student safety. It features prominent lights and a distinct boxy shape. It can idle at bus stops, drive through suburban routes, or brake for pedestrians. A recognizable symbol of childhood, education, and daily community life in small towns.",
+  "category": "vehicle",
+  "tags": [
+    "school",
+    "bus",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "drive",
+    "brake"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "wheel-back",
+    "wheel-front",
+    "chassis",
+    "cabin",
+    "lights"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

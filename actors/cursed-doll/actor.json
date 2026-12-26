@@ -1,0 +1,31 @@
+{
+  "actorId": "cursed-doll",
+  "name": "Haunted Doll",
+  "description": "A small, uncanny toy with stiff joints and an unsettling, fixed expression. This horror-themed character is perfect for supernatural hauntings. It can idle_tilt, turn, walk_stiff, or wave_eerie, moving with a jerky, unnatural rhythm that creates immediate tension in a dark nursery or an abandoned, dusty attic full of forgotten secrets.",
+  "category": "character",
+  "tags": [
+    "cursed",
+    "doll",
+    "character",
+    "horror",
+    "silhouette",
+    "idle tilt",
+    "walk stiff",
+    "wave eerie"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "prop",
+    "torso",
+    "head",
+    "near-arm",
+    "cloak"
+  ],
+  "defaultAction": "idle_tilt",
+  "version": 2,
+  "tier": "basic"
+}

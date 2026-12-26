@@ -1,0 +1,27 @@
+{
+  "actorId": "ship-anchor",
+  "name": "Heavy Ship Anchor",
+  "description": "A massive, heavy iron implement designed to secure vessels in turbulent waters. It features a classic fluke shape that can drop into the depths, swing slow with the tide, or remain idle on the deck. Essential for nautical scenes, maritime history, or stories involving long voyages across the deep blue.",
+  "category": "prop",
+  "tags": [
+    "ship",
+    "anchor",
+    "prop",
+    "props",
+    "silhouette",
+    "swing slow",
+    "drop",
+    "idle"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,35 @@
+{
+  "actorId": "shaman-healer",
+  "name": "Ancient Shaman",
+  "description": "A tribal mystic adorned in traditional beads, feathers, and ritualistic robes. This ancient healer serves as a village spiritual guide or wise rishi. Whether performing a sacred dance to summon rain, raising arms in prayer, walking through a forest, or remaining in a meditative idle state, they embody mystical historical traditions.",
+  "category": "character",
+  "tags": [
+    "shaman",
+    "healer",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "dance",
+    "raise arms"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

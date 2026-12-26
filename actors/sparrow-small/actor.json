@@ -1,0 +1,29 @@
+{
+  "actorId": "sparrow-small",
+  "name": "Sparrow",
+  "description": "A tiny, energetic bird with rounded wings and a quick, nervous temperament. Often seen in gardens, urban parks, or near human dwellings, this avian can chirp, flap, glide, or hop between branches. A quintessential symbol of nature in everyday life, adding life to city streets or quiet rural morning settings.",
+  "category": "animal",
+  "tags": [
+    "sparrow",
+    "small",
+    "animal",
+    "birds",
+    "silhouette",
+    "hop",
+    "flap",
+    "chirp"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

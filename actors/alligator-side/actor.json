@@ -1,0 +1,29 @@
+{
+  "actorId": "alligator-side",
+  "name": "Alligator",
+  "description": "A prehistoric-looking crocodilian with a thick, scaly body, powerful tail, and jagged dorsal plates. This swamp predator can crawl on muddy banks, swim_stealth through murky water, or snap_jaw at prey. A classic inhabitant of tropical wetlands, mangroves, or jungle riverbanks, representing the dangerous, ancient reptilian life of the wild.",
+  "category": "animal",
+  "tags": [
+    "alligator",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "idle",
+    "swim stealth",
+    "crawl"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

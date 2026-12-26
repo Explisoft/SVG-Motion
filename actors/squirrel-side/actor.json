@@ -1,0 +1,29 @@
+{
+  "actorId": "squirrel-side",
+  "name": "Squirrel",
+  "description": "A small, nimble rodent with a bushy tail and twitchy, alert movements. Frequently spotted in forests or city parks, this creature can hold nut, hop, idle, or scurry up trees. A lively addition to woodland scenes, autumn park settings, or whimsical stories focused on small-scale forest wildlife and nature.",
+  "category": "animal",
+  "tags": [
+    "squirrel",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "scurry",
+    "hop"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

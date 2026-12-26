@@ -1,0 +1,166 @@
+{
+  "drift_heavy": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "halo",
+      "phase": 0.08,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "outer-ring",
+      "phase": 1.57,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2
+    },
+    {
+      "id": "rays",
+      "phase": 1.43,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.6
+    },
+    {
+      "id": "accent",
+      "phase": 0.14,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.9
+    }
+  ],
+  "lightning_flash": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 5.4,
+      "motion": "pulse",
+      "opacity": 1,
+      "amplitude": 0.12
+    },
+    {
+      "id": "rays",
+      "phase": -0.24,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 5.4,
+      "motion": "pulse",
+      "opacity": 0.95,
+      "amplitude": 0.22
+    },
+    {
+      "id": "accent",
+      "phase": 0.65,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 10.8,
+      "motion": "pulse",
+      "opacity": 1,
+      "amplitude": 0.16
+    },
+    {
+      "id": "halo",
+      "phase": -0.35,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.7,
+      "motion": "pulse",
+      "opacity": 0.72,
+      "amplitude": 0.08
+    }
+  ],
+  "rumble": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 2.4
+    },
+    {
+      "id": "outer-ring",
+      "phase": -0.12,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 2.1
+    },
+    {
+      "id": "rays",
+      "phase": -0.24,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 2.8
+    },
+    {
+      "id": "halo",
+      "phase": -0.18,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 1.2
+    },
+    {
+      "id": "accent",
+      "phase": -0.32,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 4.8,
+      "motion": "swing",
+      "amplitude": 1.7
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "actorId": "lizard-side",
+  "name": "Monitor Lizard",
+  "description": "A scaly monitor lizard with a long, thick tail and low-slung body. This reptile can climb, flick_tongue, idle, or scurry across rocky terrain. Often associated with tropical or desert biomes, it is a cold-blooded creature that adds authentic detail to nature scenes, sometimes referred to as a small saanp-like crawler.",
+  "category": "animal",
+  "tags": [
+    "lizard",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "idle",
+    "scurry",
+    "flick tongue"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,29 @@
+{
+  "actorId": "pig-side",
+  "name": "Pig",
+  "description": "A stout, domestic mammal with a flat snout and curly tail, common in farmyards and rural life. Often called a swine or hog, this animal can idle, snuffle, trot, or walk. It is a staple of kisan farming scenes, pastoral countryside tales, or rustic, agrarian settings across the globe.",
+  "category": "animal",
+  "tags": [
+    "pig",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "walk",
+    "trot"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

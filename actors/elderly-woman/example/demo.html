@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elderly Woman — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Elderly Woman</h2>
+    <div style="font-size:12px;color:#94a3b8;">elderly-woman · v2 · 0 0 180 300</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"idle":[{"id":"torso","phase":0,"pivot":[90,158],"speed":1.3,"motion":"bob","amplitude":0.8},{"id":"head","phase":0.35,"pivot":[93,74],"speed":1.3,"motion":"sway","amplitude":0.55},{"id":"far-arm","phase":0.6,"pivot":[85,85],"speed":1.3,"motion":"sway","amplitude":0.65},{"id":"near-arm","phase":0.85,"pivot":[96,86],"speed":1.3,"motion":"sway","amplitude":0.8}],"nod":[{"id":"head","phase":-1.5708,"pivot":[93,74],"speed":3.4,"motion":"swing","amplitude":8,"baseAngle":8},{"id":"torso","phase":-1.87,"pivot":[90,158],"speed":3.4,"motion":"sway","amplitude":0.65,"baseAngle":0.65}],"sit":[{"id":"near-thigh","pivot":[96,159],"motion":"hold","baseAngle":-87},{"id":"near-shin","pivot":[96,219],"motion":"hold","baseAngle":85},{"id":"far-thigh","pivot":[85,158],"motion":"hold","baseAngle":-85},{"id":"far-shin","pivot":[85,218],"motion":"hold","baseAngle":89},{"id":"near-arm","pivot":[96,86],"motion":"hold","baseAngle":-10},{"id":"near-forearm","pivot":[96,128],"motion":"hold","baseAngle":-36},{"id":"far-arm","pivot":[85,85],"motion":"hold","baseAngle":-8},{"id":"far-forearm","pivot":[85,127],"motion":"hold","baseAngle":-38},{"id":"torso","phase":0,"pivot":[90,158],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"head","pivot":[93,74],"motion":"hold","baseAngle":2}],"walk_slow":[{"id":"near-thigh","phase":0,"pivot":[96,159],"speed":1.6,"motion":"swing","amplitude":9},{"id":"far-thigh","phase":3.14159,"pivot":[85,158],"speed":1.6,"motion":"swing","amplitude":9},{"id":"near-shin","phase":-0.45,"pivot":[96,219],"speed":1.6,"motion":"swing","amplitude":4},{"id":"far-shin","phase":2.69159,"pivot":[85,218],"speed":1.6,"motion":"swing","amplitude":4},{"id":"near-arm","phase":3.14159,"pivot":[96,86],"speed":1.6,"motion":"swing","amplitude":6},{"id":"far-arm","phase":0,"pivot":[85,85],"speed":1.6,"motion":"swing","amplitude":6},{"id":"near-forearm","phase":2.84159,"pivot":[96,128],"speed":1.6,"motion":"swing","amplitude":2.2},{"id":"far-forearm","phase":-0.3,"pivot":[85,127],"speed":1.6,"motion":"swing","amplitude":2.2},{"id":"torso","phase":-1.5708,"pivot":[90,158],"speed":3.2,"motion":"bob","amplitude":1.1}],"wave":[{"id":"near-arm","phase":0,"pivot":[96,86],"speed":3.8,"motion":"swing","amplitude":3,"baseAngle":-130},{"id":"near-forearm","phase":-0.35,"pivot":[99,132],"speed":3.8,"motion":"swing","amplitude":14,"baseAngle":-10},{"id":"torso","phase":0,"pivot":[90,158],"speed":1.3,"motion":"bob","amplitude":0.6}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 180 300\">\u003cg id=\"far-arm\" opacity=\"0.72\">\u003cpath d=\"M98 75 C105 72 111 77 112 85 C114 98 119 113 119 124 C119 131 115 135 109 134 C103 133 100 126 98 119 L89 90 C87 83 91 77 98 75Z\"/>\u003cg id=\"far-forearm\">\u003cpath d=\"M108 121 C112 117 118 119 121 125 C125 134 129 145 135 152 L138 155 Q137 159 130 162 C121 154 114 147 108 138 C104 131 104 125 108 121Z\"/>\u003cpath d=\"M131 153 C135 151 138 154 141 157 L147 162 Q148 165 145 165 L141 163 C142 166 146 169 145 171 Q144 174 140 171 C135 168 131 164 129 160 Q127 155 131 153Z\"/>\u003c/g>\u003c/g>\u003cg id=\"far-thigh\" opacity=\"0.72\">\u003cpath d=\"M80 162 C91 155 101 163 103 175 C106 188 110 204 111 219 C112 227 107 232 100 231 C94 230 90 223 87 216 C82 204 76 188 74 177 Q72 167 80 162Z\"/>\u003cg id=\"far-shin\">\u003cpath d=\"M98 214 C105 210 111 215 112 222 C114 234 112 246 111 259 L111 279 C109 283 102 283 100 279 L98 256 C97 246 93 236 93 226 Q92 218 98 214Z\"/>\u003cg id=\"far-foot\">\u003cpath d=\"M100 274 Q105 277 111 273 C113 277 116 279 122 280 C127 281 131 283 131 287 Q130 290 122 290 L99 290 Q96 290 97 285 Q97 279 100 274Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003cg id=\"near-thigh\">\u003cpath d=\"M67 162 C77 158 88 164 88 177 C88 191 86 206 84 221 C83 229 78 233 71 231 C65 230 63 224 63 218 C61 204 58 188 58 177 Q57 166 67 162Z\"/>\u003cg id=\"near-shin\">\u003cpath d=\"M70 214 C77 210 84 215 84 222 C84 233 80 243 77 254 Q73 268 72 281 Q67 285 61 280 C62 269 61 256 62 244 C63 237 62 232 63 225 Q63 217 70 214Z\"/>\u003cg id=\"near-foot\">\u003cpath d=\"M61 275 Q65 278 72 275 C73 279 78 282 84 282 C91 283 95 285 95 289 Q94 292 86 292 L58 292 Q55 291 57 286 Q57 279 61 275Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003cg id=\"torso\">\u003cpath d=\"M97 61 Q103 58 110 63 L115 74 Q113 76 111 77 C111 84 117 89 118 98 C120 107 115 115 109 121 C105 129 104 142 105 155 Q106 163 108 171 Q104 174 100 174 C100 184 104 195 108 204 C94 209 68 211 48 205 Q52 191 53 176 L48 175 C51 161 51 146 52 133 C52 115 56 97 65 83 C72 72 83 66 95 65Z\"/>\u003c/g>\u003cg id=\"head\">\u003cpath d=\"M94 65 C99 60 101 55 99 49 C94 47 90 42 89 37 C84 40 78 37 77 33 C74 29 76 23 80 21 C81 16 88 15 93 18 C98 10 109 8 119 11 C129 14 134 22 134 31 Q134 35 137 38 Q138 40 135 41 C136 44 139 47 141 49 Q142 52 136 52 L135 56 Q137 57 135 59 L133 60 Q135 64 132 66 C130 69 124 68 120 66 Q116 65 114 72 L111 79 Q101 77 94 65Z\"/>\u003c/g>\u003cg id=\"near-arm\">\u003cpath d=\"M85 76 C93 72 102 78 103 88 C104 101 100 117 97 130 Q96 140 88 140 C80 140 77 134 77 125 C78 111 76 99 78 88 Q79 79 85 76Z\"/>\u003cg id=\"near-forearm\">\u003cpath d=\"M82 125 C88 122 95 125 97 132 C100 143 105 155 112 166 Q109 172 100 174 C91 162 85 151 80 142 C76 135 77 128 82 125Z\"/>\u003cpath d=\"M103 166 C108 163 112 167 114 171 Q116 174 120 177 Q122 180 119 181 Q116 180 114 178 C115 182 118 186 117 188 Q115 191 112 188 C107 184 104 178 101 173 Q99 169 103 166Z\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

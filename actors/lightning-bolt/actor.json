@@ -1,0 +1,28 @@
+{
+  "actorId": "lightning-bolt",
+  "name": "Lightning Bolt",
+  "description": "A jagged, high-voltage electrical discharge featuring a brilliant core and radiating light. Used for stormy weather, magical strikes, or sudden supernatural power. This intense atmospheric phenomenon can flicker, pulse, or strike with lethal speed, evoking the raw energy of a celestial vajra or a sudden, terrifying bolt from the heavens.",
+  "category": "effect",
+  "tags": [
+    "lightning",
+    "bolt",
+    "effect",
+    "space",
+    "silhouette",
+    "strike",
+    "flicker",
+    "pulse"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "rays",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "strike",
+  "version": 2,
+  "tier": "basic"
+}

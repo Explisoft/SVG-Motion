@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sedan Car — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Sedan Car</h2>
+    <div style="font-size:12px;color:#94a3b8;">sedan-car · v2 · 0 0 340 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"brake_dip":[{"id":"wheel-back","phase":0,"pivot":[80,150],"speed":90,"motion":"spin","amplitude":360},{"id":"wheel-front","phase":0,"pivot":[260,150],"speed":90,"motion":"spin","amplitude":360},{"id":"chassis","phase":-1.5708,"pivot":[170,116],"speed":2.6,"motion":"swing","amplitude":1.35,"baseAngle":1.35},{"id":"cabin","phase":-1.5708,"pivot":[170,116],"speed":2.6,"motion":"swing","amplitude":1.35,"baseAngle":1.35},{"id":"lights","phase":-1.5708,"pivot":[170,116],"speed":2.6,"motion":"swing","amplitude":1.35,"baseAngle":1.35},{"id":"exhaust","phase":-1.6708,"pivot":[170,116],"speed":2.6,"motion":"swing","amplitude":1.35,"baseAngle":1.35}],"drive":[{"id":"wheel-back","phase":0,"pivot":[80,150],"speed":190,"motion":"spin","amplitude":360},{"id":"wheel-front","phase":0,"pivot":[260,150],"speed":190,"motion":"spin","amplitude":360},{"id":"chassis","phase":0,"pivot":[170,116],"speed":2.4,"motion":"bob","amplitude":0.8},{"id":"cabin","phase":0,"pivot":[170,94],"speed":2.4,"motion":"bob","amplitude":0.8},{"id":"lights","phase":0,"pivot":[307,109],"speed":1.2,"motion":"pulse","amplitude":0.04},{"id":"exhaust","phase":0.2,"pivot":[33,133],"speed":2.4,"motion":"pulse","amplitude":0.06}],"fast_drive":[{"id":"wheel-back","phase":0,"pivot":[80,150],"speed":360,"motion":"spin","amplitude":360},{"id":"wheel-front","phase":0,"pivot":[260,150],"speed":360,"motion":"spin","amplitude":360},{"id":"chassis","phase":0,"pivot":[170,116],"speed":4.76,"motion":"bob","amplitude":1.2},{"id":"cabin","phase":0,"pivot":[170,94],"speed":4.76,"motion":"bob","amplitude":1.2},{"id":"lights","phase":0,"pivot":[307,109],"speed":2.38,"motion":"pulse","amplitude":0.05},{"id":"exhaust","phase":0.2,"pivot":[33,133],"speed":4.76,"motion":"pulse","amplitude":0.078}],"idle":[{"id":"chassis","phase":0,"pivot":[170,116],"speed":2.6,"motion":"bob","amplitude":0.5},{"id":"cabin","phase":0,"pivot":[170,94],"speed":2.6,"motion":"bob","amplitude":0.5},{"id":"lights","phase":0,"pivot":[307,109],"speed":2.6,"motion":"bob","amplitude":0.5},{"id":"exhaust","phase":0.2,"pivot":[33,133],"speed":2.6,"motion":"sway","amplitude":0.6}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 340 180\">\u003cg id=\"exhaust\" opacity=\"0.72\">\u003cpath d=\"M31 139 C34 139 36 141 36 144 C36 147 33 149 29 149 L11 149 Q8 149 8 146 L8 144 Q8 142 11 142 L20 142 Q24 142 26 139 Z\"/>\u003c/g>\u003cg id=\"wheel-back\">\u003cg transform=\"translate(80 150)\">\u003cpath fill-rule=\"evenodd\" d=\"M0 -22 A22 22 0 1 1 0 22 A22 22 0 1 1 0 -22 Z M-9 -9 Q-5 -14 2 -13 Q4 -13 3 -11 L1 -7 Q0 -5 -2 -6 L-8 -6 Q-11 -6 -9 -9 Z M12 -3 Q15 3 10 9 Q9 11 8 9 L5 5 Q4 4 5 2 L9 -3 Q11 -6 12 -3 Z M-2 13 Q-9 12 -12 6 Q-13 4 -11 4 L-6 4 Q-4 4 -3 6 L0 11 Q1 14 -2 13 Z\"/>\u003c/g>\u003c/g>\u003cg id=\"wheel-front\">\u003cg transform=\"translate(260 150)\">\u003cpath fill-rule=\"evenodd\" d=\"M0 -22 A22 22 0 1 1 0 22 A22 22 0 1 1 0 -22 Z M-9 -9 Q-5 -14 2 -13 Q4 -13 3 -11 L1 -7 Q0 -5 -2 -6 L-8 -6 Q-11 -6 -9 -9 Z M12 -3 Q15 3 10 9 Q9 11 8 9 L5 5 Q4 4 5 2 L9 -3 Q11 -6 12 -3 Z M-2 13 Q-9 12 -12 6 Q-13 4 -11 4 L-6 4 Q-4 4 -3 6 L0 11 Q1 14 -2 13 Z\"/>\u003c/g>\u003c/g>\u003cg id=\"cabin\">\u003cpath fill-rule=\"evenodd\" d=\"M45 106 C66 99 83 78 105 66 C122 56 138 54 159 54 C177 54 188 58 201 67 C216 77 228 89 245 99 L246 105 Z M73 98 C88 87 99 76 114 69 C123 65 132 62 143 62 L137 95 Q108 97 73 98 Z M147 94 L152 61 C172 60 183 64 196 73 Q212 84 225 95 Q189 92 147 94 Z\"/>\u003cpath d=\"M209 96 L212 91 Q208 88 210 85 Q212 82 219 84 Q224 85 224 88 Q224 91 218 92 L217 97 Z\"/>\u003c/g>\u003cg id=\"chassis\">\u003cpath fill-rule=\"evenodd\" d=\"M13 110 Q13 105 18 104 C34 102 49 102 66 100 C107 96 164 94 204 95 C221 95 234 96 246 97 C275 99 300 103 316 110 Q320 112 322 115 Q309 112 294 111 Q298 121 310 123 L326 124 Q330 127 330 133 L329 139 Q328 144 322 145 Q307 148 286 149 C285 134 275 124 260 124 C245 124 235 135 234 150 Q168 152 106 150 C105 135 95 124 80 124 C65 124 55 135 54 149 Q31 148 17 144 Q10 142 10 136 L10 130 Q10 127 13 125 L13 121 Q27 121 34 116 L39 110 Q25 112 13 113 Z M112 109 Q113 107 116 107 L124 107 Q127 107 126 109 Q125 111 122 111 L114 111 Q111 111 112 109 Z M165 107 Q166 105 169 105 L177 105 Q180 105 179 107 Q178 109 175 109 L167 109 Q164 109 165 107 Z M113 142 C144 143 194 142 228 138 C208 143 155 147 113 142 Z\"/>\u003c/g>\u003cg id=\"lights\">\u003cpath d=\"M13 115 Q22 114 33 113 Q29 118 21 119 L13 119 Z M299 114 Q314 115 323 118 L325 122 L313 121 Q304 120 299 114 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

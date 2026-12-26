@@ -1,0 +1,164 @@
+{
+  "flap_fast": [
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        124,
+        96
+      ],
+      "speed": 4,
+      "motion": "flap",
+      "amplitude": 38
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        120,
+        92
+      ],
+      "speed": 4,
+      "motion": "flap",
+      "amplitude": 35
+    },
+    {
+      "id": "body",
+      "phase": 3.14159,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 4,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "tail",
+      "phase": 2.8,
+      "pivot": [
+        100,
+        110
+      ],
+      "speed": 4,
+      "motion": "swing",
+      "amplitude": 5
+    }
+  ],
+  "glide": [
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        124,
+        96
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        120,
+        92
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "tail",
+      "phase": 2.8,
+      "pivot": [
+        100,
+        110
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 5.5
+    }
+  ],
+  "hang_idle": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 1.92,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "tail",
+      "phase": -0.35,
+      "pivot": [
+        100,
+        110
+      ],
+      "speed": 1.92,
+      "motion": "sway",
+      "amplitude": 5.5
+    }
+  ],
+  "swoop": [
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        124,
+        96
+      ],
+      "speed": 2.6,
+      "motion": "flap",
+      "amplitude": 46
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        120,
+        92
+      ],
+      "speed": 2.6,
+      "motion": "flap",
+      "amplitude": 43
+    },
+    {
+      "id": "body",
+      "phase": 3.14159,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 5
+    },
+    {
+      "id": "tail",
+      "phase": 2.8,
+      "pivot": [
+        100,
+        110
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 3
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "actorId": "whirlpool-swirl",
+  "name": "Water Whirlpool",
+  "description": "A deep, rotating vortex of water pulling everything toward a central, dark abyss. Perfect for maritime disasters, magical portals, or mysterious ocean depths. This hypnotic, liquid spiral can pulse, spin_fast, or spin_slow, creating a sense of inescapable suction and danger within the churning, turbulent waters of a vast, unpredictable sea.",
+  "category": "effect",
+  "tags": [
+    "whirlpool",
+    "swirl",
+    "effect",
+    "space",
+    "silhouette",
+    "spin slow",
+    "spin fast",
+    "pulse"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "rays",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "spin_slow",
+  "version": 2,
+  "tier": "basic"
+}

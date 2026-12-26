@@ -1,0 +1,29 @@
+{
+  "actorId": "scooter-moped",
+  "name": "Scooter / Moped",
+  "description": "A compact, lightweight motorized cycle with small wheels and a nimble chassis. Perfect for navigating crowded city streets or narrow alleys. It can idle at a curb, ride through traffic, or zoom quickly around corners. A popular choice for urban commuting, vacation scenes, or fast-paced city life in modern settings.",
+  "category": "vehicle",
+  "tags": [
+    "scooter",
+    "moped",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "ride",
+    "zoom"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "wheel-back",
+    "wheel-front",
+    "exhaust",
+    "chassis",
+    "cabin",
+    "lights"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,27 @@
+{
+  "actorId": "fern-plant",
+  "name": "Forest Fern",
+  "description": "A lush, prehistoric-looking plant with delicate, feathery fronds radiating from a central base. This forest fern thrives in damp, shaded woodland floors. It reacts with an idle breeze or rustle, adding vibrant, organic detail to jungle scenes, fairy-tale glades, or moist, hidden, and verdant forest undergrowth.",
+  "category": "nature",
+  "tags": [
+    "fern",
+    "plant",
+    "nature",
+    "silhouette",
+    "idle breeze",
+    "rustle"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "frond-form",
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "idle_breeze",
+  "version": 2,
+  "tier": "basic"
+}

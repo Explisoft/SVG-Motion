@@ -1,0 +1,29 @@
+{
+  "actorId": "mermaid-swimming",
+  "name": "Mermaid",
+  "description": "A graceful aquatic being with a long, flowing tail and fin, gliding through underwater environments. This mythical creature can dive, float, or swim, bringing oceanic fantasy to life. Perfect for deep-sea adventures, marine folklore, or magical tales, capturing the fluid beauty of a legendary siren or sea-dwelling spirit.",
+  "category": "character",
+  "tags": [
+    "mermaid",
+    "swimming",
+    "character",
+    "devotional",
+    "silhouette",
+    "float",
+    "swim",
+    "wave"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 200",
+  "partIds": [
+    "arm-far",
+    "tail-body",
+    "tail-fin",
+    "torso",
+    "head",
+    "arm-near"
+  ],
+  "defaultAction": "swim",
+  "version": 2,
+  "tier": "basic"
+}

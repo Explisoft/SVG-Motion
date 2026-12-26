@@ -1,0 +1,72 @@
+{
+  "creak_open": [
+    {
+      "id": "detail-moving",
+      "phase": -1.5708,
+      "pivot": [
+        54,
+        148
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 7,
+      "baseAngle": 7
+    },
+    {
+      "id": "main-structure",
+      "phase": -1.82,
+      "pivot": [
+        140,
+        247
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.35
+    }
+  ],
+  "static": [
+    {
+      "id": "main-structure",
+      "pivot": [
+        140,
+        247
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "detail-moving",
+      "pivot": [
+        54,
+        148
+      ],
+      "speed": 0.25,
+      "motion": "pulse",
+      "amplitude": 0.002
+    }
+  ],
+  "sway_wind": [
+    {
+      "id": "main-structure",
+      "phase": 0,
+      "pivot": [
+        140,
+        247
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "detail-moving",
+      "phase": -0.65,
+      "pivot": [
+        54,
+        148
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 5.5,
+      "baseAngle": 2.4
+    }
+  ]
+}

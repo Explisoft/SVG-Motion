@@ -1,0 +1,35 @@
+{
+  "actorId": "silk-road-merchant",
+  "name": "Merchant with Pack",
+  "description": "A weary traveler carrying a heavy pack, dressed in rugged desert-worn garments. This historical figure is perfect for trade route dramas or ancient bazaar settings. The merchant can barter for goods, walk long distances, wave to passing caravans, or simply stand in idle contemplation while resting during a long journey.",
+  "category": "character",
+  "tags": [
+    "silk",
+    "road",
+    "merchant",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

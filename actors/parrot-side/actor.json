@@ -1,0 +1,28 @@
+{
+  "actorId": "parrot-side",
+  "name": "Parrot",
+  "description": "A vibrant, intelligent tropical bird with a curved beak and colorful plumage. Often found in rainforests or as a companion in pirate lore, this avian can flap, fly, perch_idle, or squawk. Its lively presence brings energy to jungle expeditions, island settings, or colorful, exotic village market scenes.",
+  "category": "animal",
+  "tags": [
+    "parrot",
+    "animal",
+    "birds",
+    "silhouette",
+    "perch idle",
+    "squawk",
+    "flap"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

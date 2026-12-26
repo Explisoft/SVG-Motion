@@ -1,0 +1,29 @@
+{
+  "actorId": "sea-turtle",
+  "name": "Sea Turtle",
+  "description": "A graceful marine reptile featuring a heavy, protective shell and broad, paddle-like limbs. This ancient traveler can paddle, surface for air, swim glide, or turn with surprising agility. Ideal for tropical beach, coral reef, or deep-sea documentary contexts, evoking a sense of timeless wisdom in the vast blue ocean.",
+  "category": "animal",
+  "tags": [
+    "sea",
+    "turtle",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "swim glide",
+    "paddle",
+    "surface"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 180",
+  "partIds": [
+    "tail-fin",
+    "fin-far",
+    "body",
+    "head",
+    "jaw",
+    "fin-near"
+  ],
+  "defaultAction": "swim_glide",
+  "version": 2,
+  "tier": "basic"
+}

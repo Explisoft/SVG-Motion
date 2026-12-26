@@ -1,0 +1,146 @@
+{
+  "pulse": [
+    {
+      "id": "core",
+      "phase": 0.6,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 0.7,
+      "motion": "pulse",
+      "opacity": 0.98,
+      "amplitude": 0.08
+    },
+    {
+      "id": "halo",
+      "phase": 0.3,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 0.7,
+      "motion": "pulse",
+      "opacity": 0.68,
+      "amplitude": 0.16
+    },
+    {
+      "id": "rays",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 0.7,
+      "motion": "pulse",
+      "opacity": 0.84,
+      "amplitude": 0.12
+    },
+    {
+      "id": "accent",
+      "phase": 0.7,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.4,
+      "motion": "pulse",
+      "opacity": 0.9,
+      "amplitude": 0.05
+    }
+  ],
+  "spin_slow": [
+    {
+      "id": "halo",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "rays",
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 32,
+      "motion": "spin"
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 32,
+      "motion": "spin"
+    },
+    {
+      "id": "core",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "accent",
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 32,
+      "motion": "spin"
+    }
+  ],
+  "twinkle": [
+    {
+      "id": "halo",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 0.8,
+      "motion": "pulse",
+      "opacity": 0.65,
+      "amplitude": 0.1
+    },
+    {
+      "id": "core",
+      "phase": 0.3,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.6,
+      "motion": "pulse",
+      "amplitude": 0.06
+    },
+    {
+      "id": "rays",
+      "phase": 1.2,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.4,
+      "motion": "pulse",
+      "opacity": 0.85,
+      "amplitude": 0.12
+    },
+    {
+      "id": "accent",
+      "phase": 2.3,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 4,
+      "motion": "pulse",
+      "opacity": 0.9,
+      "amplitude": 0.08
+    }
+  ]
+}

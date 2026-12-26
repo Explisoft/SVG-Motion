@@ -1,0 +1,29 @@
+{
+  "actorId": "crawling-horror",
+  "name": "Crawling Creature",
+  "description": "A grotesque, multi-limbed creature with a low-slung body and predatory posture. This nightmare-inducing monster is designed for horror or fantasy sequences. It can crawl_creep, pounce, rear_up, or scurry, moving with unsettling speed to terrorize victims in dark, claustrophobic environments like abandoned basements or deep, forgotten caves and tunnels.",
+  "category": "character",
+  "tags": [
+    "crawling",
+    "horror",
+    "character",
+    "silhouette",
+    "crawl creep",
+    "scurry",
+    "rear up"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "crawl_creep",
+  "version": 2,
+  "tier": "basic"
+}

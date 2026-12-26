@@ -1,0 +1,29 @@
+{
+  "actorId": "donkey-side",
+  "name": "Donkey",
+  "description": "A sturdy, domestic beast of burden with long ears and a thick tail. Often found in rural farm settings or historical village scenes, this hardy animal is a classic kisan companion. It can bray loudly, remain idle, kick, trot, or walk steadily while carrying heavy loads across dusty paths.",
+  "category": "animal",
+  "tags": [
+    "donkey",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "walk",
+    "trot"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

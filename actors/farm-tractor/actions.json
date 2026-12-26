@@ -1,0 +1,174 @@
+{
+  "chug_drive": [
+    {
+      "id": "wheel-back",
+      "pivot": [
+        88,
+        124
+      ],
+      "speed": 190,
+      "motion": "spin"
+    },
+    {
+      "id": "wheel-front",
+      "pivot": [
+        267,
+        142
+      ],
+      "speed": 190,
+      "motion": "spin"
+    },
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 1.2
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 1.2
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        288,
+        97
+      ],
+      "speed": 2.4,
+      "motion": "pulse",
+      "amplitude": 0.04
+    },
+    {
+      "id": "exhaust",
+      "phase": 0,
+      "pivot": [
+        214,
+        82
+      ],
+      "speed": 2.4,
+      "motion": "pulse",
+      "amplitude": 0.03
+    }
+  ],
+  "idle": [
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "exhaust",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    }
+  ],
+  "puff_smoke": [
+    {
+      "id": "exhaust",
+      "phase": 0.45,
+      "pivot": [
+        214,
+        82
+      ],
+      "speed": 1.6,
+      "motion": "pulse",
+      "amplitude": 0.09
+    },
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 1.6,
+      "motion": "bob",
+      "amplitude": 0.75
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        112
+      ],
+      "speed": 1.6,
+      "motion": "bob",
+      "amplitude": 0.75
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        288,
+        97
+      ],
+      "speed": 1.6,
+      "motion": "bob",
+      "amplitude": 0.75
+    },
+    {
+      "id": "wheel-back",
+      "pivot": [
+        88,
+        124
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "wheel-front",
+      "pivot": [
+        267,
+        142
+      ],
+      "motion": "hold"
+    }
+  ]
+}

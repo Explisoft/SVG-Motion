@@ -1,0 +1,28 @@
+{
+  "actorId": "rooster-side",
+  "name": "Rooster",
+  "description": "A proud, colorful bird with a vibrant comb, wattles, and sharp talons. This domestic fowl can crow, flap, idle, strut, or walk through a farmyard. An iconic symbol of sunrise and rural village life, often seen in kisan settings or rustic agricultural scenes, signaling the start of a new day.",
+  "category": "animal",
+  "tags": [
+    "rooster",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "walk",
+    "strut"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "legs",
+    "body",
+    "head",
+    "wing-near"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

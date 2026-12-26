@@ -1,0 +1,27 @@
+{
+  "actorId": "shooting-star",
+  "name": "Shooting Star",
+  "description": "A brilliant, fleeting streak of light trailing across the night sky, symbolizing luck, wishes, or celestial movement. Ideal for romantic scenes, magical events, or cosmic backgrounds. This luminous traveler can streak_fast or twinkle, capturing the ephemeral beauty of a falling star as it vanishes into the darkness of the cosmos.",
+  "category": "effect",
+  "tags": [
+    "shooting",
+    "star",
+    "effect",
+    "space",
+    "silhouette",
+    "streak fast",
+    "twinkle"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "rays",
+    "outer-ring",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "streak_fast",
+  "version": 2,
+  "tier": "basic"
+}

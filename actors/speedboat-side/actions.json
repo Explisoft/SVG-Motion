@@ -1,0 +1,210 @@
+{
+  "bob": [
+    {
+      "id": "hull",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "cabin",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "windshield",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "outboard",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "wake",
+      "phase": -0.55,
+      "pivot": [
+        41,
+        121
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "spray",
+      "phase": -0.25,
+      "pivot": [
+        282,
+        109
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.8
+    }
+  ],
+  "cruise": [
+    {
+      "id": "hull",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 0.95,
+      "motion": "sway",
+      "amplitude": 1.05
+    },
+    {
+      "id": "cabin",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 0.95,
+      "motion": "sway",
+      "amplitude": 1.05
+    },
+    {
+      "id": "windshield",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 0.95,
+      "motion": "sway",
+      "amplitude": 1.05
+    },
+    {
+      "id": "outboard",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 0.95,
+      "motion": "sway",
+      "amplitude": 1.05
+    },
+    {
+      "id": "spray",
+      "phase": 0,
+      "pivot": [
+        282,
+        109
+      ],
+      "speed": 1.9,
+      "motion": "pulse",
+      "amplitude": 0.11
+    },
+    {
+      "id": "wake",
+      "phase": -0.75,
+      "pivot": [
+        41,
+        121
+      ],
+      "speed": 0.95,
+      "motion": "sway",
+      "amplitude": 2.6
+    }
+  ],
+  "skim_fast": [
+    {
+      "id": "hull",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 1.55,
+      "motion": "sway",
+      "amplitude": 0.7,
+      "baseAngle": -1.6
+    },
+    {
+      "id": "cabin",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 1.55,
+      "motion": "sway",
+      "amplitude": 0.7,
+      "baseAngle": -1.6
+    },
+    {
+      "id": "windshield",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 1.55,
+      "motion": "sway",
+      "amplitude": 0.7,
+      "baseAngle": -1.6
+    },
+    {
+      "id": "outboard",
+      "phase": 1.5708,
+      "pivot": [
+        170,
+        101
+      ],
+      "speed": 1.55,
+      "motion": "sway",
+      "amplitude": 0.7,
+      "baseAngle": -1.6
+    },
+    {
+      "id": "spray",
+      "phase": 0,
+      "pivot": [
+        282,
+        109
+      ],
+      "speed": 3.1,
+      "motion": "pulse",
+      "amplitude": 0.15
+    },
+    {
+      "id": "wake",
+      "phase": -0.85,
+      "pivot": [
+        41,
+        121
+      ],
+      "speed": 1.55,
+      "motion": "sway",
+      "amplitude": 2.8
+    }
+  ]
+}

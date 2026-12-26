@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Storm Cloud with Lightning — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Storm Cloud with Lightning</h2>
+    <div style="font-size:12px;color:#94a3b8;">storm-cloud-lightning · v2 · 0 0 240 240</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"drift_heavy":[{"id":"core","phase":0,"pivot":[120,120],"speed":2.6,"motion":"bob","amplitude":3},{"id":"halo","phase":0.08,"pivot":[120,120],"speed":2.6,"motion":"bob","amplitude":2.8},{"id":"outer-ring","phase":1.57,"pivot":[120,120],"speed":2.6,"motion":"sway","amplitude":2},{"id":"rays","phase":1.43,"pivot":[120,120],"speed":2.6,"motion":"sway","amplitude":1.6},{"id":"accent","phase":0.14,"pivot":[120,120],"speed":2.6,"motion":"bob","amplitude":2.9}],"lightning_flash":[{"id":"core","phase":0,"pivot":[120,120],"speed":5.4,"motion":"pulse","opacity":1,"amplitude":0.12},{"id":"rays","phase":-0.24,"pivot":[120,120],"speed":5.4,"motion":"pulse","opacity":0.95,"amplitude":0.22},{"id":"accent","phase":0.65,"pivot":[120,120],"speed":10.8,"motion":"pulse","opacity":1,"amplitude":0.16},{"id":"halo","phase":-0.35,"pivot":[120,120],"speed":2.7,"motion":"pulse","opacity":0.72,"amplitude":0.08}],"rumble":[{"id":"core","phase":0,"pivot":[120,120],"speed":2.4,"motion":"sway","amplitude":2.4},{"id":"outer-ring","phase":-0.12,"pivot":[120,120],"speed":2.4,"motion":"sway","amplitude":2.1},{"id":"rays","phase":-0.24,"pivot":[120,120],"speed":2.4,"motion":"sway","amplitude":2.8},{"id":"halo","phase":-0.18,"pivot":[120,120],"speed":1.2,"motion":"bob","amplitude":1.2},{"id":"accent","phase":-0.32,"pivot":[120,120],"speed":4.8,"motion":"swing","amplitude":1.7}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 240 240\">\u003cg transform=\"translate(120 120)\">\u003cg id=\"halo\" opacity=\"0.72\">\u003cg id=\"outer-ring\">\u003cpath d=\"M-85-37C-72-70-39-93-3-94C11-94 25-91 37-85C21-90 7-91-7-89C-40-86-68-67-85-37Z M70 60C82 47 89 32 93 15C93 36 85 55 71 69C58 82 42 90 24 93C42 86 57 76 70 60Z\"/>\u003c/g>\u003cpath d=\"M-53-14C-60-22-60-34-53-42C-47-50-37-54-27-52C-20-65-7-72 8-70C25-68 38-56 42-40C56-43 69-35 74-23C78-14 76-5 70 2L-45 4Z\"/>\u003c/g>\u003cg id=\"rays\">\u003cpath d=\"M0 8L32 8L9 43L28 40L-18 94L-6 57L-26 60Z\"/>\u003c/g>\u003cg id=\"core\">\u003cpath d=\"M-68 25C-83 25-94 16-95 3C-97-11-86-24-72-26C-69-38-58-46-46-45C-39-45-33-42-28-38C-22-53-9-61 6-60C25-59 39-45 40-27C46-32 53-34 61-32C71-30 78-22 79-13C90-11 97-3 97 7C97 20 87 28 74 28C62 28 55 26 45 27C31 28 21 33 7 33C-8 33-18 28-32 27C-46 26-57 28-68 25Z\"/>\u003c/g>\u003cg id=\"accent\">\u003cpath d=\"M-48 41C-46 38-42 40-44 43L-56 62C-58 65-62 63-60 60Z M52 38C54 35 58 37 56 40L47 54C45 57 41 55 43 52Z\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "drift_heavy";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

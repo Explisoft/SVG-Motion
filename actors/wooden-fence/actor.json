@@ -1,0 +1,26 @@
+{
+  "actorId": "wooden-fence",
+  "name": "Rustic Fence Segment",
+  "description": "A weathered, rustic picket fence segment constructed from rough-hewn timber planks. Ideal for defining boundaries in farmyards, gardens, or village perimeters. This barrier remains static or can trigger a wind_creak, adding authentic texture to rural settings, homesteads, or kisan fields where livestock and property need clear, simple demarcation.",
+  "category": "building",
+  "tags": [
+    "wooden",
+    "fence",
+    "building",
+    "buildings",
+    "silhouette",
+    "static",
+    "wind creak"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

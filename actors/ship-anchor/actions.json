@@ -1,0 +1,140 @@
+{
+  "drop": [
+    {
+      "id": "base",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 10
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 10
+    },
+    {
+      "id": "moving-part",
+      "phase": -0.04,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 10.6
+    },
+    {
+      "id": "glow",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 10
+    }
+  ],
+  "idle": [
+    {
+      "id": "base",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    },
+    {
+      "id": "moving-part",
+      "phase": -0.1,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.45
+    },
+    {
+      "id": "glow",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    }
+  ],
+  "swing_slow": [
+    {
+      "id": "base",
+      "phase": 0,
+      "pivot": [
+        100,
+        31
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 8
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        31
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 8
+    },
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        31
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 8
+    },
+    {
+      "id": "glow",
+      "phase": 0,
+      "pivot": [
+        100,
+        31
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 8
+    }
+  ]
+}

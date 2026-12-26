@@ -1,0 +1,29 @@
+{
+  "actorId": "gecko-side",
+  "name": "Gecko",
+  "description": "A nimble, lizard-like reptile with sticky toe pads and a long, slender tail. Perfect for tropical or desert environments, this creature can climb vertical surfaces, scurry across walls, jump between branches, or remain perfectly idle. It is a quiet, observant dweller often found in warm, sun-drenched stone ruins or homes.",
+  "category": "animal",
+  "tags": [
+    "gecko",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "idle",
+    "scurry",
+    "climb"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

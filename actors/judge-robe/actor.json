@@ -1,0 +1,31 @@
+{
+  "actorId": "judge-robe",
+  "name": "Judge with Gavel",
+  "description": "A dignified authority figure draped in heavy judicial robes, holding a wooden gavel. Often seen in courtroom dramas or legal proceedings, this character can nod, raise, or strike the gavel to command order. Represents a formal magistrate or legal official, essential for scenes involving justice, trials, or bureaucratic power dynamics.",
+  "category": "character",
+  "tags": [
+    "judge",
+    "robe",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "raise gavel",
+    "strike gavel"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-leg",
+    "near-leg",
+    "far-arm",
+    "torso",
+    "cloak",
+    "head",
+    "near-arm",
+    "prop"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

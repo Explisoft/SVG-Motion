@@ -1,0 +1,27 @@
+{
+  "actorId": "ancient-scroll",
+  "name": "Unrolled Scroll",
+  "description": "An aged parchment tied with twine, appearing as an unrolled scroll filled with mystical secrets. This magical artifact can float and sway in the air before it begins to unroll, revealing hidden knowledge. Ideal for fantasy lore, archaeological discoveries, or a rishi reading forgotten incantations in a dusty, dimly lit library.",
+  "category": "prop",
+  "tags": [
+    "ancient",
+    "scroll",
+    "prop",
+    "props",
+    "silhouette",
+    "unroll",
+    "sway",
+    "float"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "float",
+  "version": 2,
+  "tier": "basic"
+}

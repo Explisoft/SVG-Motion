@@ -1,0 +1,29 @@
+{
+  "actorId": "bison-side",
+  "name": "American Bison",
+  "description": "A massive, shaggy bovine with a heavy head, curved horns, and a thick mane covering its front quarters. This powerful herbivore can graze on open plains, walk steadily, or charge when threatened. A symbol of the vast, untamed prairie, it evokes the spirit of the old frontier and wild grasslands.",
+  "category": "animal",
+  "tags": [
+    "bison",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "walk",
+    "charge"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

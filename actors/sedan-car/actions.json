@@ -1,0 +1,256 @@
+{
+  "brake_dip": [
+    {
+      "id": "wheel-back",
+      "phase": 0,
+      "pivot": [
+        80,
+        150
+      ],
+      "speed": 90,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "wheel-front",
+      "phase": 0,
+      "pivot": [
+        260,
+        150
+      ],
+      "speed": 90,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "chassis",
+      "phase": -1.5708,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 1.35,
+      "baseAngle": 1.35
+    },
+    {
+      "id": "cabin",
+      "phase": -1.5708,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 1.35,
+      "baseAngle": 1.35
+    },
+    {
+      "id": "lights",
+      "phase": -1.5708,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 1.35,
+      "baseAngle": 1.35
+    },
+    {
+      "id": "exhaust",
+      "phase": -1.6708,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 1.35,
+      "baseAngle": 1.35
+    }
+  ],
+  "drive": [
+    {
+      "id": "wheel-back",
+      "phase": 0,
+      "pivot": [
+        80,
+        150
+      ],
+      "speed": 190,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "wheel-front",
+      "phase": 0,
+      "pivot": [
+        260,
+        150
+      ],
+      "speed": 190,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        94
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        307,
+        109
+      ],
+      "speed": 1.2,
+      "motion": "pulse",
+      "amplitude": 0.04
+    },
+    {
+      "id": "exhaust",
+      "phase": 0.2,
+      "pivot": [
+        33,
+        133
+      ],
+      "speed": 2.4,
+      "motion": "pulse",
+      "amplitude": 0.06
+    }
+  ],
+  "fast_drive": [
+    {
+      "id": "wheel-back",
+      "phase": 0,
+      "pivot": [
+        80,
+        150
+      ],
+      "speed": 360,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "wheel-front",
+      "phase": 0,
+      "pivot": [
+        260,
+        150
+      ],
+      "speed": 360,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 4.76,
+      "motion": "bob",
+      "amplitude": 1.2
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        94
+      ],
+      "speed": 4.76,
+      "motion": "bob",
+      "amplitude": 1.2
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        307,
+        109
+      ],
+      "speed": 2.38,
+      "motion": "pulse",
+      "amplitude": 0.05
+    },
+    {
+      "id": "exhaust",
+      "phase": 0.2,
+      "pivot": [
+        33,
+        133
+      ],
+      "speed": 4.76,
+      "motion": "pulse",
+      "amplitude": 0.078
+    }
+  ],
+  "idle": [
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.5
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        94
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.5
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        307,
+        109
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.5
+    },
+    {
+      "id": "exhaust",
+      "phase": 0.2,
+      "pivot": [
+        33,
+        133
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.6
+    }
+  ]
+}

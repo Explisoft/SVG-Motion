@@ -1,0 +1,36 @@
+{
+  "actorId": "medieval-archer",
+  "name": "Longbow Archer",
+  "description": "A focused marksman equipped with a longbow, dressed in historical leather gear. This archer can aim bow or shoot arrow, capturing the tension of a medieval siege or forest hunt. Essential for historical war dramas, fantasy adventures, or castle defense scenes where precision and ranged combat are critical narrative elements.",
+  "category": "character",
+  "tags": [
+    "medieval",
+    "archer",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "aim bow"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "bow",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

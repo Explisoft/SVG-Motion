@@ -1,0 +1,35 @@
+{
+  "actorId": "tribal-chief",
+  "name": "Tribal Chief with Staff",
+  "description": "A commanding leader holding a wooden staff, adorned in traditional tribal regalia. This historical figure represents wisdom and authority within a village or jungle setting. They can chant during rituals, raise_staff to signal the tribe, walk with purpose, or stand in a stoic, idle state of watchful leadership.",
+  "category": "character",
+  "tags": [
+    "tribal",
+    "chief",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "raise staff"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

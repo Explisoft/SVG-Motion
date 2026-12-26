@@ -1,0 +1,107 @@
+{
+  "float": [
+    {
+      "id": "base",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.5
+    },
+    {
+      "id": "moving-part",
+      "phase": -0.35,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2
+    }
+  ],
+  "sway": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2
+    },
+    {
+      "id": "moving-part",
+      "phase": -0.45,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5
+    }
+  ],
+  "unroll": [
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        155,
+        45
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 3
+    },
+    {
+      "id": "body",
+      "phase": -0.18,
+      "pivot": [
+        103,
+        39
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.2
+    },
+    {
+      "id": "base",
+      "phase": -0.38,
+      "pivot": [
+        41,
+        157
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 1.6
+    },
+    {
+      "id": "glow",
+      "phase": -0.38,
+      "pivot": [
+        166,
+        86
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.08
+    }
+  ]
+}

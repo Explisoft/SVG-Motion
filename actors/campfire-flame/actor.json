@@ -1,0 +1,28 @@
+{
+  "actorId": "campfire-flame",
+  "name": "Campfire Flame",
+  "description": "A flickering, warm orange blaze radiating from a central point. This essential light source is perfect for village life, forest campsites, or outdoor gatherings. It supports flicker, flare_up, and embers_rise actions. Whether depicting a cozy evening or a dangerous forest fire, this element provides a classic, organic, and inviting visual centerpiece.",
+  "category": "effect",
+  "tags": [
+    "campfire",
+    "flame",
+    "effect",
+    "space",
+    "silhouette",
+    "flicker",
+    "flare up",
+    "embers rise"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "rays",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "flicker",
+  "version": 2,
+  "tier": "basic"
+}

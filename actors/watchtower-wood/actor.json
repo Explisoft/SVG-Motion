@@ -1,0 +1,27 @@
+{
+  "actorId": "watchtower-wood",
+  "name": "Lookout Watchtower",
+  "description": "A rustic timber lookout post featuring a raised platform and weathered wooden beams. Essential for frontier settings, border outposts, or forest ranger stations. This structure can perform a rhythmic lantern_swing, a subtle flag_wave, or remain static, providing a classic vantage point for guards watching over the wilderness or village outskirts.",
+  "category": "building",
+  "tags": [
+    "watchtower",
+    "wood",
+    "building",
+    "buildings",
+    "silhouette",
+    "lantern swing",
+    "flag wave",
+    "static"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

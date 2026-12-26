@@ -1,0 +1,29 @@
+{
+  "actorId": "dove-peace",
+  "name": "White Dove",
+  "description": "A delicate white bird representing tranquility and purity. Often featured in spiritual or romantic narratives, this avian is a symbol of shanti. It can flap its wings, glide through the air, hover momentarily, or soar high above, adding a serene and poetic atmosphere to any sky-focused cinematic sequence.",
+  "category": "animal",
+  "tags": [
+    "dove",
+    "peace",
+    "animal",
+    "birds",
+    "silhouette",
+    "flap",
+    "glide",
+    "soar"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "soar",
+  "version": 2,
+  "tier": "basic"
+}

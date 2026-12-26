@@ -1,0 +1,35 @@
+{
+  "actorId": "greek-philosopher",
+  "name": "Greek Philosopher",
+  "description": "An elderly scholar wearing traditional robes and a mantle, carrying a scroll. This historical figure embodies wisdom and ancient academia, often seen in a stoic, contemplative pose. He can explain, hold_scroll, idle, think, or walk. A quintessential representation of a sage, thinker, or academic from classical antiquity, perfect for historical scenes.",
+  "category": "character",
+  "tags": [
+    "greek",
+    "philosopher",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "think"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

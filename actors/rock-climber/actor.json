@@ -1,0 +1,35 @@
+{
+  "actorId": "rock-climber",
+  "name": "Rock Climber",
+  "description": "An athletic adventurer equipped with climbing harness, carabiners, and specialized gear. Unlike hikers, this figure is built for verticality and rugged mountain faces. Perfect for extreme sports, wilderness exploration, or mountaineering dramas. Actions include climb, reach, wave, and idle_hang to simulate gripping onto steep, rocky cliffside surfaces.",
+  "category": "character",
+  "tags": [
+    "rock",
+    "climber",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle hang",
+    "climb",
+    "reach"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle_hang",
+  "version": 2,
+  "tier": "basic"
+}

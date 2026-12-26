@@ -1,0 +1,27 @@
+{
+  "actorId": "round-shield",
+  "name": "Battle Shield",
+  "description": "A circular defensive plate crafted from reinforced wood or tempered steel, used by infantry to withstand heavy impact. It features a robust design that can block jolt against incoming strikes or emit a metallic gleam. A vital piece of gear for historical battles, village defense, or protecting a brave kisan.",
+  "category": "prop",
+  "tags": [
+    "round",
+    "shield",
+    "prop",
+    "props",
+    "silhouette",
+    "idle",
+    "block jolt",
+    "gleam"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

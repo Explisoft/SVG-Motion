@@ -1,0 +1,41 @@
+{
+  "chimney_smoke": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.1,
+      "motion": "bob",
+      "opacity": 0.8,
+      "amplitude": 3
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.25,
+      "motion": "pulse",
+      "amplitude": 0.002
+    }
+  ],
+  "warm_glow": [
+    {
+      "id": "detail-moving",
+      "phase": 0,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.2,
+      "motion": "pulse",
+      "opacity": 0.88,
+      "amplitude": 0.1
+    }
+  ]
+}

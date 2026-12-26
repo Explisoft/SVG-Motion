@@ -1,0 +1,30 @@
+{
+  "actorId": "camel-desert",
+  "name": "Desert Camel",
+  "description": "A sturdy, humped desert mammal known for its resilience in arid landscapes. This dromedary is essential for caravan scenes, savanna treks, or Middle Eastern historical settings. It can idle, sit, trot, or walk across dunes. A classic beast of burden, often associated with nomadic life and vast, sun-scorched sandy terrains.",
+  "category": "animal",
+  "tags": [
+    "camel",
+    "desert",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "walk",
+    "trot"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

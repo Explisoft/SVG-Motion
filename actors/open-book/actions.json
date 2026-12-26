@@ -1,0 +1,126 @@
+{
+  "float_bob": [
+    {
+      "id": "base",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.8,
+      "motion": "bob",
+      "amplitude": 4.5
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.8,
+      "motion": "bob",
+      "amplitude": 4.5
+    },
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        147
+      ],
+      "speed": 1.8,
+      "motion": "bob",
+      "amplitude": 4.5
+    },
+    {
+      "id": "glow",
+      "phase": 0.4,
+      "pivot": [
+        100,
+        42
+      ],
+      "speed": 1.8,
+      "motion": "bob",
+      "amplitude": 5.5
+    }
+  ],
+  "glow_pulse": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        147
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        42
+      ],
+      "speed": 3.4,
+      "motion": "pulse",
+      "opacity": 0.85,
+      "amplitude": 0.24
+    }
+  ],
+  "page_flip": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        147
+      ],
+      "speed": 2.8,
+      "motion": "swing",
+      "amplitude": 18,
+      "baseAngle": -16
+    },
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        42
+      ],
+      "speed": 2.8,
+      "motion": "pulse",
+      "opacity": 0.88,
+      "amplitude": 0.16
+    }
+  ]
+}

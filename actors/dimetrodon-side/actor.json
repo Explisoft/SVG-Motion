@@ -1,0 +1,29 @@
+{
+  "actorId": "dimetrodon-side",
+  "name": "Dimetrodon",
+  "description": "A prehistoric reptile featuring a large, iconic dorsal sail and a sprawling, lizard-like posture. This ancient creature is ideal for paleo-documentaries or swampy, humid ecosystems. It can bask in the sun, crawl across rocky terrain, remain idle, or snap its jaws at nearby threats in a primitive, reptilian display.",
+  "category": "animal",
+  "tags": [
+    "dimetrodon",
+    "animal",
+    "prehistoric",
+    "silhouette",
+    "idle",
+    "crawl",
+    "bask"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

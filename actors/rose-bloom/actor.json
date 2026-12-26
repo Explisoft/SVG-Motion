@@ -1,0 +1,26 @@
+{
+  "actorId": "rose-bloom",
+  "name": "Rose Stem",
+  "description": "A delicate, thorny flowering shrub featuring a vibrant, multi-layered blossom atop a slender stem. Symbolizing romance and beauty, this plant can bloom, sway, or drop_petal to signify the passage of time. It is a staple for garden scenes, intimate romantic encounters, or poetic, melancholic visual narratives set in lush, cultivated landscapes.",
+  "category": "nature",
+  "tags": [
+    "rose",
+    "bloom",
+    "nature",
+    "silhouette",
+    "sway",
+    "drop petal"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "branch-left",
+    "branch-right",
+    "canopy-back",
+    "canopy-main"
+  ],
+  "defaultAction": "sway",
+  "version": 2,
+  "tier": "basic"
+}

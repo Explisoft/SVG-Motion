@@ -1,0 +1,28 @@
+{
+  "actorId": "pigeon-side",
+  "name": "Pigeon",
+  "description": "A common, sturdy urban bird with a small head and iridescent neck feathers. Frequently seen in city squares and parks, this pigeon can flap, peck, takeoff, or walk_bob. It is an essential element for bustling metropolitan life, town plazas, or any narrative requiring a realistic, everyday urban atmosphere.",
+  "category": "animal",
+  "tags": [
+    "pigeon",
+    "animal",
+    "birds",
+    "silhouette",
+    "walk bob",
+    "peck",
+    "takeoff"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

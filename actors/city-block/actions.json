@@ -1,0 +1,27 @@
+{
+  "lights_twinkle": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.4,
+      "motion": "pulse",
+      "opacity": 0.9,
+      "amplitude": 0.075
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.25,
+      "motion": "pulse",
+      "amplitude": 0.002
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pickup Truck — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Pickup Truck</h2>
+    <div style="font-size:12px;color:#94a3b8;">pickup-truck · v2 · 0 0 340 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"drive":[{"id":"wheel-back","phase":0,"pivot":[77,146],"speed":190,"motion":"spin","amplitude":360},{"id":"wheel-front","phase":0,"pivot":[264,146],"speed":190,"motion":"spin","amplitude":360},{"id":"chassis","phase":0,"pivot":[170,119],"speed":1.8,"motion":"bob","amplitude":0.85},{"id":"cabin","phase":0,"pivot":[196,98],"speed":1.8,"motion":"bob","amplitude":0.85},{"id":"lights","phase":0,"pivot":[302,107],"speed":1.8,"motion":"pulse","amplitude":0.035},{"id":"exhaust","phase":0.2,"pivot":[55,128],"speed":2.4,"motion":"pulse","amplitude":0.055}],"idle":[{"id":"chassis","phase":0,"pivot":[170,119],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"cabin","phase":0,"pivot":[196,98],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"lights","phase":0,"pivot":[302,107],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"exhaust","phase":0.2,"pivot":[55,128],"speed":2.6,"motion":"sway","amplitude":0.45}],"offroad_bounce":[{"id":"wheel-back","phase":0,"pivot":[77,146],"speed":190,"motion":"spin","amplitude":360},{"id":"wheel-front","phase":0,"pivot":[264,146],"speed":190,"motion":"spin","amplitude":360},{"id":"chassis","phase":0,"pivot":[170,119],"speed":2.1,"motion":"bob","amplitude":3.2},{"id":"cabin","phase":0,"pivot":[196,98],"speed":2.1,"motion":"bob","amplitude":3.2},{"id":"lights","phase":0,"pivot":[302,107],"speed":2.1,"motion":"bob","amplitude":3.2},{"id":"exhaust","phase":-0.12,"pivot":[55,128],"speed":2.1,"motion":"bob","amplitude":3.5}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 340 180\">\u003cg id=\"exhaust\" opacity=\"0.72\">\u003cpath d=\"M61 130 Q59 139 50 141 L24 148 Q21 149 20 146 L19 142 L47 134 Q50 133 51 129 Z\"/>\u003c/g>\u003cg id=\"wheel-back\">\u003cg transform=\"translate(77 146)\">\u003cpath fill-rule=\"evenodd\" d=\"M0 -26 A26 26 0 1 1 0 26 A26 26 0 1 1 0 -26 Z M-8 -13 Q0 -18 8 -13 L5 -8 Q0 -11 -5 -8 Z M13 -8 Q18 0 13 8 L8 5 Q11 0 8 -5 Z M8 13 Q0 18 -8 13 L-5 8 Q0 11 5 8 Z M-13 8 Q-18 0 -13 -8 L-8 -5 Q-11 0 -8 5 Z\"/>\u003c/g>\u003c/g>\u003cg id=\"wheel-front\">\u003cg transform=\"translate(264 146)\">\u003cpath fill-rule=\"evenodd\" d=\"M0 -26 A26 26 0 1 1 0 26 A26 26 0 1 1 0 -26 Z M-8 -13 Q0 -18 8 -13 L5 -8 Q0 -11 -5 -8 Z M13 -8 Q18 0 13 8 L8 5 Q11 0 8 -5 Z M8 13 Q0 18 -8 13 L-5 8 Q0 11 5 8 Z M-13 8 Q-18 0 -13 -8 L-8 -5 Q-11 0 -8 5 Z\"/>\u003c/g>\u003c/g>\u003cg id=\"chassis\">\u003cpath d=\"M18 85 Q18 82 22 82 L120 82 L120 87 L128 87 L128 82 L223 82 C245 82 276 83 300 89 Q312 92 317 98 L294 98 L298 108 Q299 111 303 111 L321 111 L322 122 Q328 123 328 127 L327 134 Q326 138 321 139 L295 143 C293 126 281 115 264 115 C246 115 233 129 233 146 L110 146 L108 143 C106 126 94 115 77 115 C60 115 47 128 46 144 L19 141 Q12 140 11 136 L10 129 Q10 126 14 126 L18 126 L18 112 L29 112 Q32 112 32 109 L32 93 L18 93 Z\"/>\u003cpath d=\"M136 142 L221 142 L219 149 Q218 151 214 151 L142 151 Q138 151 137 148 Z\"/>\u003c/g>\u003cg id=\"cabin\">\u003cpath fill-rule=\"evenodd\" d=\"M124 88 L127 53 Q128 41 131 35 Q133 31 141 30 C156 29 176 29 187 30 Q196 31 202 38 C213 50 224 66 237 79 Q240 82 246 84 L247 88 Z M138 41 Q136 42 136 46 L134 72 L155 72 L157 40 Z M166 40 L164 72 L216 73 Q218 73 216 70 L196 45 Q192 40 185 40 Z\"/>\u003cpath d=\"M212 80 L217 70 L217 64 Q217 61 220 61 L228 62 Q232 63 231 67 L230 71 Q229 73 225 73 L222 73 L219 81 Z\"/>\u003c/g>\u003cg id=\"lights\">\u003cpath d=\"M18 96 L29 96 L29 107 Q29 109 27 109 L17 109 Z M298 100 L317 100 Q320 101 320 104 L321 108 L304 108 Q302 108 301 106 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

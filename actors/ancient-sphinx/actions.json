@@ -1,0 +1,59 @@
+{
+  "sand_drift": [
+    {
+      "id": "base",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 1.92,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "main-structure",
+      "phase": 1.5708,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 1.92,
+      "motion": "sway",
+      "amplitude": 4.5
+    },
+    {
+      "id": "roof-top",
+      "phase": 1.45,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 1.92,
+      "motion": "sway",
+      "amplitude": 4.5
+    },
+    {
+      "id": "detail-moving",
+      "phase": -0.22,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 1.92,
+      "motion": "bob",
+      "amplitude": 2.6
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.45,
+      "motion": "pulse",
+      "amplitude": 0.002
+    }
+  ]
+}

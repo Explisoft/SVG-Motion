@@ -1,0 +1,28 @@
+{
+  "actorId": "constellation-star",
+  "name": "Glowing Star Burst",
+  "description": "A sparkling, multi-pointed stellar burst emitting a rhythmic light. This radiant celestial object is perfect for night skies, magical sequences, or cosmic mapping. It supports pulse, spin_slow, and twinkle actions. Use this to represent a distant sun, a guiding star, or a shimmering point of interest in any nocturnal or space-themed scene.",
+  "category": "effect",
+  "tags": [
+    "constellation",
+    "star",
+    "effect",
+    "space",
+    "silhouette",
+    "twinkle",
+    "spin slow",
+    "pulse"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "rays",
+    "outer-ring",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "twinkle",
+  "version": 2,
+  "tier": "basic"
+}

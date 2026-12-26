@@ -1,0 +1,23 @@
+{
+  "actorId": "human_man",
+  "name": "Default Human",
+  "description": "A generic adult male figure standing upright with neutral posture. This standard human model is versatile for background crowds or everyday storytelling. The character can wave to greet others, making it a foundational element for modern, historical, or urban scenes requiring a simple, recognizable person in a natural standing orientation.",
+  "category": "character",
+  "tags": [
+    "human",
+    "man"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 160 264",
+  "partIds": [
+    "right_leg",
+    "left_leg",
+    "right_arm",
+    "left_arm",
+    "torso",
+    "head"
+  ],
+  "defaultAction": "wave",
+  "version": 3,
+  "tier": "basic"
+}

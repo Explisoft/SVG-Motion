@@ -1,0 +1,29 @@
+{
+  "actorId": "ankylosaurus-side",
+  "name": "Ankylosaurus",
+  "description": "A heavily armored, tank-like dinosaur featuring a low-slung body covered in bony osteoderms and a massive, heavy tail club. It can walk slowly or perform a tail_club_swing to defend against predators. Perfect for Cretaceous period dioramas, prehistoric wilderness settings, or scenes depicting ancient, fortified herbivores roaming the lush, primitive earth.",
+  "category": "animal",
+  "tags": [
+    "ankylosaurus",
+    "animal",
+    "prehistoric",
+    "silhouette",
+    "idle",
+    "walk",
+    "tail club swing"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

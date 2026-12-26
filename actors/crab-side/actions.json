@@ -1,0 +1,233 @@
+{
+  "idle": [
+    {
+      "id": "shell",
+      "pivot": [
+        130,
+        108
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "eyes",
+      "pivot": [
+        130,
+        83
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "claw-right",
+      "phase": 0.35,
+      "pivot": [
+        177,
+        108
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.1
+    },
+    {
+      "id": "claw-left",
+      "phase": 3.25,
+      "pivot": [
+        83,
+        108
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.1
+    }
+  ],
+  "scuttle_side": [
+    {
+      "id": "legs-left",
+      "phase": 0,
+      "pivot": [
+        91,
+        119
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 11
+    },
+    {
+      "id": "legs-right",
+      "phase": 3.14159,
+      "pivot": [
+        169,
+        119
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 11
+    },
+    {
+      "id": "shell",
+      "pivot": [
+        130,
+        108
+      ],
+      "speed": 4,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "eyes",
+      "pivot": [
+        130,
+        83
+      ],
+      "speed": 4,
+      "motion": "bob",
+      "amplitude": 1.5
+    },
+    {
+      "id": "claw-left",
+      "phase": 3.14159,
+      "pivot": [
+        83,
+        108
+      ],
+      "speed": 2,
+      "motion": "sway",
+      "amplitude": 3.5
+    },
+    {
+      "id": "claw-right",
+      "phase": 0,
+      "pivot": [
+        177,
+        108
+      ],
+      "speed": 2,
+      "motion": "sway",
+      "amplitude": 3.5
+    }
+  ],
+  "snap_claws": [
+    {
+      "id": "claw-right",
+      "phase": 0.75,
+      "pivot": [
+        177,
+        108
+      ],
+      "speed": 3.8,
+      "motion": "swing",
+      "amplitude": 24,
+      "baseAngle": -6
+    },
+    {
+      "id": "claw-left",
+      "phase": 3.89159,
+      "pivot": [
+        83,
+        108
+      ],
+      "speed": 3.8,
+      "motion": "swing",
+      "amplitude": 24,
+      "baseAngle": 6
+    },
+    {
+      "id": "shell",
+      "phase": 3.89159,
+      "pivot": [
+        130,
+        108
+      ],
+      "speed": 3.8,
+      "motion": "bob",
+      "amplitude": 1.6
+    },
+    {
+      "id": "eyes",
+      "phase": 3.89159,
+      "pivot": [
+        130,
+        83
+      ],
+      "speed": 3.8,
+      "motion": "bob",
+      "amplitude": 1.6
+    },
+    {
+      "id": "legs-left",
+      "pivot": [
+        91,
+        119
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "legs-right",
+      "pivot": [
+        169,
+        119
+      ],
+      "motion": "hold"
+    }
+  ],
+  "wave_claw": [
+    {
+      "id": "claw-right",
+      "pivot": [
+        177,
+        108
+      ],
+      "speed": 4.5,
+      "motion": "swing",
+      "amplitude": 14,
+      "baseAngle": -18
+    },
+    {
+      "id": "claw-left",
+      "pivot": [
+        83,
+        108
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "shell",
+      "pivot": [
+        130,
+        108
+      ],
+      "speed": 0.8,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "eyes",
+      "pivot": [
+        130,
+        83
+      ],
+      "speed": 0.8,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "legs-left",
+      "pivot": [
+        91,
+        119
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "legs-right",
+      "pivot": [
+        169,
+        119
+      ],
+      "motion": "hold"
+    }
+  ]
+}

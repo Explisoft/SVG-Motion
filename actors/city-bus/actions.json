@@ -1,0 +1,165 @@
+{
+  "drive": [
+    {
+      "id": "wheel-back",
+      "phase": 0,
+      "pivot": [
+        77.5,
+        150.5
+      ],
+      "speed": 190,
+      "motion": "spin"
+    },
+    {
+      "id": "wheel-front",
+      "phase": 0,
+      "pivot": [
+        256.5,
+        150.5
+      ],
+      "speed": 190,
+      "motion": "spin"
+    },
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        128
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        78
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        310,
+        115
+      ],
+      "speed": 1.2,
+      "motion": "pulse",
+      "amplitude": 0.04
+    },
+    {
+      "id": "exhaust",
+      "phase": 1.57,
+      "pivot": [
+        25,
+        130
+      ],
+      "speed": 2,
+      "motion": "pulse",
+      "amplitude": 0.08
+    }
+  ],
+  "idle": [
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        128
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        78
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        310,
+        115
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    }
+  ],
+  "stop": [
+    {
+      "id": "wheel-back",
+      "pivot": [
+        77.5,
+        150.5
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "wheel-front",
+      "pivot": [
+        256.5,
+        150.5
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "chassis",
+      "phase": 0,
+      "pivot": [
+        170,
+        128
+      ],
+      "speed": 0.75,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "cabin",
+      "phase": 0,
+      "pivot": [
+        170,
+        78
+      ],
+      "speed": 0.75,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "lights",
+      "phase": 0,
+      "pivot": [
+        310,
+        115
+      ],
+      "speed": 0.75,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "exhaust",
+      "phase": 1.57,
+      "pivot": [
+        25,
+        130
+      ],
+      "speed": 1.5,
+      "motion": "pulse",
+      "amplitude": 0.045
+    }
+  ]
+}

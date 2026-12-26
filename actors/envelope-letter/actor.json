@@ -1,0 +1,27 @@
+{
+  "actorId": "envelope-letter",
+  "name": "Sealed Letter",
+  "description": "A sealed paper envelope, perhaps containing a secret message or a long-awaited invitation. It can float_bob, flutter, or open_flap to reveal its contents. This classic prop is essential for mystery, romance, or historical dramas, representing communication, hidden truths, or the arrival of life-changing news delivered by a messenger.",
+  "category": "prop",
+  "tags": [
+    "envelope",
+    "letter",
+    "prop",
+    "props",
+    "silhouette",
+    "float bob",
+    "flutter",
+    "open flap"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "float_bob",
+  "version": 2,
+  "tier": "basic"
+}

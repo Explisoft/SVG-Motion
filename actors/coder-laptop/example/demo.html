@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Developer / Hacker — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Developer / Hacker</h2>
+    <div style="font-size:12px;color:#94a3b8;">coder-laptop · v2 · 0 0 180 260</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"idle_sit":[{"id":"torso","phase":0,"pivot":[90,159],"speed":2.6,"motion":"bob","amplitude":1.1},{"id":"head","phase":-0.25,"pivot":[94,86],"speed":2.6,"motion":"sway","amplitude":0.9}],"stretch":[{"id":"near-arm","phase":1.5708,"pivot":[92,103],"speed":2.6,"motion":"swing","amplitude":62,"baseAngle":-62},{"id":"far-arm","phase":1.39,"pivot":[96,101],"speed":2.6,"motion":"swing","amplitude":50,"baseAngle":-50},{"id":"torso","phase":1.43,"pivot":[90,159],"speed":2.6,"motion":"sway","amplitude":2.4,"baseAngle":-2.4},{"id":"head","phase":1.29,"pivot":[94,86],"speed":2.6,"motion":"sway","amplitude":4.2,"baseAngle":-4.2}],"think":[{"id":"near-arm","phase":3.14159,"pivot":[92,103],"speed":2.6,"motion":"swing","amplitude":5.5,"baseAngle":-16},{"id":"head","phase":-0.35,"pivot":[94,86],"speed":2.6,"motion":"sway","amplitude":3.2,"baseAngle":5},{"id":"torso","phase":-0.6,"pivot":[90,159],"speed":2.6,"motion":"bob","amplitude":0.7}],"type":[{"id":"near-arm","phase":0,"pivot":[92,103],"speed":3.2,"motion":"swing","amplitude":4.2},{"id":"far-arm","phase":3.14159,"pivot":[96,101],"speed":3.2,"motion":"swing","amplitude":3.8},{"id":"head","phase":0,"pivot":[94,86],"speed":1.6,"motion":"sway","amplitude":1.6,"baseAngle":3},{"id":"torso","phase":-0.3,"pivot":[90,159],"speed":1.6,"motion":"bob","amplitude":0.65},{"id":"prop","phase":-0.2,"pivot":[135,146],"speed":6.4,"motion":"sway","amplitude":0.35}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 180 260\">\u003cg id=\"far-arm\" opacity=\"0.72\">\u003cpath d=\"M65 84C73 79 80 85 84 94L95 117C97 122 99 124 104 125L135 129C140 128 145 129 149 132L155 138Q156 141 152 140L144 135L150 141Q151 144 147 142L139 138Q135 140 131 138L97 138C89 138 85 135 81 129L62 103C57 96 58 88 65 84Z\"/>\u003c/g>\u003cg id=\"far-leg\" opacity=\"0.72\">\u003cpath d=\"M53 150C68 145 86 151 100 154L122 157C131 158 136 162 136 172C135 188 134 210 137 231L139 235L138 239C142 241 148 243 155 244C161 245 163 248 162 251Q148 253 126 251Q122 250 123 246L123 239L121 237C119 220 115 201 115 181C93 182 73 182 56 177C43 174 41 156 53 150Z\"/>\u003c/g>\u003cg id=\"near-leg\">\u003cpath d=\"M43 149C52 144 65 147 77 151C87 154 100 157 110 160C118 162 122 168 121 177C119 190 114 207 110 231L111 236L108 239C111 241 116 244 122 245C129 246 132 249 130 252L95 252Q90 252 91 247L94 238L92 235C94 217 95 200 98 182C83 182 63 183 46 179C36 177 32 170 34 161Q35 153 43 149Z\"/>\u003c/g>\u003cg id=\"torso\">\u003cpath d=\"M57 69C64 65 72 68 78 75C86 85 88 98 86 109C84 121 81 132 83 142L88 150Q90 153 88 158C76 160 66 161 54 160L36 164Q31 162 32 158C33 147 31 140 31 131C30 112 35 93 43 80Q49 72 57 69Z\"/>\u003c/g>\u003cg id=\"head\">\u003cpath d=\"M54 77C60 69 60 62 55 56L52 59L52 51L48 54C49 49 47 44 48 37L44 40C46 30 51 22 58 18L53 18C61 12 69 11 77 13C85 12 94 17 98 24Q100 28 98 33L94 31C93 35 94 39 95 42L94 45L100 52Q101 54 98 55L95 56L96 59L93 61Q96 62 94 64L93 68Q92 72 87 72L79 71C75 72 74 78 75 83Q61 84 54 77Z\"/>\u003c/g>\u003cg id=\"cloak\">\u003cpath d=\"M65 67C58 65 50 66 44 71C38 77 34 83 28 85Q29 90 36 92L31 96C40 98 50 94 56 89C62 84 66 78 70 76L77 74Q73 69 65 67Z\"/>\u003c/g>\u003cg id=\"prop\">\u003cpath d=\"M80 146Q78 144 82 144L142 146L163 96Q164 93 167 94Q169 95 168 98L148 150Q147 152 143 152L88 151Q84 151 80 146Z\"/>\u003c/g>\u003cg id=\"near-arm\">\u003cpath d=\"M57 82C65 78 73 83 75 92C77 104 80 117 84 127C94 129 104 132 115 134L118 133L121 136Q125 136 129 135Q133 135 137 138L143 143Q144 146 141 145L134 141L138 145Q138 147 135 146L129 142Q125 144 121 142L117 141L115 144C101 143 87 142 76 140C70 139 67 135 64 129C59 119 54 106 51 96C49 90 51 84 57 82Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle_sit";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

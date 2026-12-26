@@ -1,0 +1,26 @@
+{
+  "actorId": "cattail-reeds",
+  "name": "Marsh Reeds",
+  "description": "Tall, slender marsh reeds topped with brown, fuzzy cylindrical spikes. These aquatic plants grow along riverbanks, ponds, or swampy wetlands. They respond to the environment with a breeze wave or soft rustle, essential for peaceful water-side biomes, marshlands, or serene, quiet riverbank morning scenes.",
+  "category": "nature",
+  "tags": [
+    "cattail",
+    "reeds",
+    "nature",
+    "silhouette",
+    "breeze wave",
+    "rustle"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "breeze_wave",
+  "version": 2,
+  "tier": "basic"
+}

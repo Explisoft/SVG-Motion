@@ -1,0 +1,35 @@
+{
+  "actorId": "priest-offering",
+  "name": "Temple Priest",
+  "description": "A traditional temple priest draped in ceremonial robes, often seen performing puja. This figure is essential for devotional scenes, mandir settings, or spiritual rituals. Features include a serene posture and ritualistic hand gestures. Can perform bless, ring_bell, wave_aarti, or remain in a meditative idle state for sacred environments.",
+  "category": "character",
+  "tags": [
+    "priest",
+    "offering",
+    "character",
+    "devotional",
+    "silhouette",
+    "idle",
+    "ring bell",
+    "wave aarti"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,38 @@
+{
+  "moss_sway": [
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2.5
+    },
+    {
+      "id": "glow",
+      "phase": -0.45,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 4
+    }
+  ],
+  "static": [
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 0.4,
+      "motion": "pulse",
+      "amplitude": 0.005
+    }
+  ]
+}

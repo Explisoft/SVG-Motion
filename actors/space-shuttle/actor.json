@@ -1,0 +1,29 @@
+{
+  "actorId": "space-shuttle",
+  "name": "Space Shuttle",
+  "description": "A winged spacecraft designed for orbital missions and atmospheric reentry. Featuring a distinct cockpit and tail-fin, it is perfect for aerospace narratives. This vessel can launch from a pad, glide through the air, or glow intensely during reentry. It represents the bridge between planetary life and the vast, unknown cosmic frontier.",
+  "category": "vehicle",
+  "tags": [
+    "space",
+    "shuttle",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "launch",
+    "glide",
+    "reentry glow"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "fuselage",
+    "exhaust-flame",
+    "wing-far",
+    "tail-fin",
+    "cockpit",
+    "wing-near"
+  ],
+  "defaultAction": "launch",
+  "version": 2,
+  "tier": "basic"
+}

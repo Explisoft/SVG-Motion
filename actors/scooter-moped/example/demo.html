@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scooter / Moped — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Scooter / Moped</h2>
+    <div style="font-size:12px;color:#94a3b8;">scooter-moped · v2 · 0 0 340 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"idle":[{"id":"chassis","phase":0,"pivot":[170,112],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"cabin","phase":0,"pivot":[174,94],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"lights","phase":0,"pivot":[253,67],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"exhaust","phase":0.25,"pivot":[112,128],"speed":2.6,"motion":"sway","amplitude":0.4}],"ride":[{"id":"wheel-back","pivot":[78,142],"speed":190,"motion":"spin"},{"id":"wheel-front","pivot":[262,142],"speed":190,"motion":"spin"},{"id":"chassis","phase":0,"pivot":[170,112],"speed":2.1,"motion":"bob","amplitude":0.9},{"id":"cabin","phase":0,"pivot":[174,94],"speed":2.1,"motion":"bob","amplitude":0.9},{"id":"lights","pivot":[253,67],"speed":1.2,"motion":"pulse","amplitude":0.04},{"id":"exhaust","pivot":[112,128],"speed":2.1,"motion":"pulse","amplitude":0.03}],"zoom":[{"id":"wheel-back","pivot":[78,142],"speed":190,"motion":"spin"},{"id":"wheel-front","pivot":[262,142],"speed":190,"motion":"spin"},{"id":"chassis","phase":0,"pivot":[170,112],"speed":2.4,"motion":"bob","amplitude":1.1},{"id":"cabin","phase":0,"pivot":[174,94],"speed":2.4,"motion":"bob","amplitude":1.1},{"id":"lights","phase":0,"pivot":[253,67],"speed":2.4,"motion":"bob","amplitude":1.1},{"id":"exhaust","phase":-0.25,"pivot":[112,128],"speed":2.4,"motion":"sway","amplitude":1.4}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 340 180\">\u003cdefs>\u003cpath id=\"rim\" fill-rule=\"evenodd\" d=\"M30 0A30 30 0 1 1 -30 0A30 30 0 1 1 30 0ZM19 0A19 19 0 1 0 -19 0A19 19 0 1 0 19 0Z\"/>\u003cpath id=\"spoke\" d=\"M-3-5C-2-10-4-16-7-20L1-21C5-15 5-10 4-5Z\"/>\u003c/defs>\u003cg id=\"wheel-back\">\u003cg transform=\"translate(78 142)\">\u003cuse href=\"#rim\"/>\u003cuse href=\"#spoke\"/>\u003cuse href=\"#spoke\" transform=\"rotate(72)\"/>\u003cuse href=\"#spoke\" transform=\"rotate(144)\"/>\u003cuse href=\"#spoke\" transform=\"rotate(216)\"/>\u003cuse href=\"#spoke\" transform=\"rotate(288)\"/>\u003ccircle r=\"8\"/>\u003c/g>\u003c/g>\u003cg id=\"wheel-front\">\u003cg transform=\"translate(262 142)\">\u003cuse href=\"#rim\"/>\u003cuse href=\"#spoke\"/>\u003cuse href=\"#spoke\" transform=\"rotate(72)\"/>\u003cuse href=\"#spoke\" transform=\"rotate(144)\"/>\u003cuse href=\"#spoke\" transform=\"rotate(216)\"/>\u003cuse href=\"#spoke\" transform=\"rotate(288)\"/>\u003ccircle r=\"8\"/>\u003c/g>\u003c/g>\u003cg id=\"exhaust\" opacity=\"0.72\">\u003cpath d=\"M139 130C141 141 133 149 121 151L77 156C70 157 64 155 60 151L38 151Q34 151 33 147L31 142Q31 140 34 140L59 142Q62 139 69 139L113 137C119 137 122 134 121 129Z\"/>\u003c/g>\u003cg id=\"chassis\">\u003cpath fill-rule=\"evenodd\" d=\"M32 122C34 108 44 97 59 90C68 85 74 82 82 76L135 77C137 84 133 92 128 98C123 104 122 111 129 114C139 118 177 118 190 115C199 113 205 106 209 98C215 84 217 69 216 56Q216 52 221 51L232 50C236 66 246 84 248 98C249 105 245 111 238 115L218 126C208 132 198 135 181 135L136 135C125 135 120 137 113 139C108 124 99 115 83 112C65 109 49 115 39 127Q35 131 31 129Q29 127 32 122ZM51 108C60 100 72 96 84 95Q87 95 85 97C75 99 63 103 53 109Q50 111 51 108ZM60 109C68 103 79 100 90 100Q92 100 90 102L62 110Q59 112 60 109Z\"/>\u003cpath d=\"M234 100Q239 96 243 102L266 138C270 145 261 150 257 144L233 112Q229 106 234 100Z\"/>\u003cpath d=\"M224 121C230 105 246 97 262 98C279 99 293 108 300 122Q302 127 298 125C285 116 273 111 260 111C246 111 237 115 227 123Q222 126 224 121Z\"/>\u003c/g>\u003cg id=\"cabin\">\u003cpath d=\"M55 77C54 72 59 68 66 68C80 67 94 70 108 71C120 72 128 69 139 70C146 71 148 75 145 79C142 83 135 84 127 84L71 84C63 84 57 82 55 77Z\"/>\u003cpath d=\"M220 60L214 48L202 46L193 48Q189 48 188 45Q187 42 191 41L204 38L215 40C220 34 229 32 239 33Q243 33 243 37L242 47C236 49 231 53 231 59Z\"/>\u003cpath d=\"M219 41Q219 31 211 23C207 24 200 21 198 17Q196 12 201 11C208 10 216 15 216 19Q216 21 214 22Q222 30 223 40Z\"/>\u003c/g>\u003cg id=\"lights\">\u003cpath d=\"M240 33C245 31 249 32 251 36C253 40 252 44 250 47C247 50 242 49 239 47Q242 40 240 33Z\"/>\u003cpath d=\"M39 101Q42 96 50 94L53 98L43 106Q39 107 38 105Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

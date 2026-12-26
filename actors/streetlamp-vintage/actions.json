@@ -1,0 +1,63 @@
+{
+  "glow_steady": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        70
+      ],
+      "speed": 1.2,
+      "motion": "pulse",
+      "opacity": 0.92,
+      "amplitude": 0.04
+    }
+  ],
+  "light_flicker": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        70
+      ],
+      "speed": 11,
+      "motion": "pulse",
+      "opacity": 0.78,
+      "amplitude": 0.15
+    }
+  ],
+  "sway_wind": [
+    {
+      "id": "main-structure",
+      "phase": 0,
+      "pivot": [
+        140,
+        240
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "detail-moving",
+      "phase": -0.12,
+      "pivot": [
+        140,
+        70
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "roof-top",
+      "phase": -0.24,
+      "pivot": [
+        140,
+        46
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    }
+  ]
+}

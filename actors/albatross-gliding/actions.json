@@ -1,0 +1,143 @@
+{
+  "bank": [
+    {
+      "id": "wing-far",
+      "phase": 3.14159,
+      "pivot": [
+        117,
+        97
+      ],
+      "speed": 2.28,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": -6
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        120,
+        101
+      ],
+      "speed": 2.28,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 8
+    },
+    {
+      "id": "body",
+      "phase": -0.15,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 2.28,
+      "motion": "sway",
+      "amplitude": 2,
+      "baseAngle": 2
+    },
+    {
+      "id": "tail",
+      "phase": 2.8,
+      "pivot": [
+        87,
+        106
+      ],
+      "speed": 2.28,
+      "motion": "sway",
+      "amplitude": 2.8
+    }
+  ],
+  "flap": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        117,
+        97
+      ],
+      "speed": 5.2,
+      "motion": "flap",
+      "amplitude": 24
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        120,
+        101
+      ],
+      "speed": 5.2,
+      "motion": "flap",
+      "amplitude": 30
+    },
+    {
+      "id": "body",
+      "phase": 3.14159,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 5.2,
+      "motion": "bob",
+      "amplitude": 2.5
+    },
+    {
+      "id": "tail",
+      "phase": 2.8,
+      "pivot": [
+        87,
+        106
+      ],
+      "speed": 5.2,
+      "motion": "sway",
+      "amplitude": 2
+    }
+  ],
+  "glide": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        117,
+        97
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 4.5
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        120,
+        101
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 4.5
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        120,
+        102
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "tail",
+      "phase": 0.6,
+      "pivot": [
+        87,
+        106
+      ],
+      "speed": 1.84,
+      "motion": "sway",
+      "amplitude": 4.5
+    }
+  ]
+}

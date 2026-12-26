@@ -1,0 +1,31 @@
+{
+  "actorId": "shadow-stalker",
+  "name": "Tall Shadow Figure",
+  "description": "An unsettling, elongated humanoid figure draped in a dark, tattered cloak. This ominous entity evokes pure horror, perfect for haunted graveyards or psychological thrillers. It can creep silently through the darkness, lean in to whisper, stand still like a bhoot, or fade_pulse into the surrounding gloom to terrify unsuspecting victims.",
+  "category": "character",
+  "tags": [
+    "shadow",
+    "stalker",
+    "character",
+    "horror",
+    "silhouette",
+    "stand still",
+    "creep",
+    "lean in"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "torso",
+    "head",
+    "prop",
+    "cloak",
+    "near-arm"
+  ],
+  "defaultAction": "stand_still",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,57 @@
+{
+  "crumble_shake": [
+    {
+      "id": "base",
+      "pivot": [
+        140,
+        246
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "main-structure",
+      "phase": 0,
+      "pivot": [
+        140,
+        230
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 5.5
+    },
+    {
+      "id": "roof-top",
+      "phase": -0.24,
+      "pivot": [
+        140,
+        58
+      ],
+      "speed": 3.2,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "detail-moving",
+      "phase": -0.48,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 6.4,
+      "motion": "swing",
+      "amplitude": 5.5
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.6,
+      "motion": "pulse",
+      "amplitude": 0.003
+    }
+  ]
+}

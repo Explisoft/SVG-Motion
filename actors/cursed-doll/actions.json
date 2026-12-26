@@ -1,0 +1,181 @@
+{
+  "idle_tilt": [
+    {
+      "id": "torso",
+      "phase": 0,
+      "pivot": [
+        90,
+        163
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.7
+    },
+    {
+      "id": "head",
+      "phase": 0.35,
+      "pivot": [
+        90,
+        99
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.1
+    },
+    {
+      "id": "far-arm",
+      "phase": 0.5,
+      "pivot": [
+        114,
+        110
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "near-arm",
+      "phase": 3.55,
+      "pivot": [
+        111,
+        110
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.8
+    }
+  ],
+  "turn": [
+    {
+      "id": "head",
+      "pivot": [
+        90,
+        55.5
+      ],
+      "speed": 2,
+      "motion": "sway",
+      "amplitude": 14,
+      "baseAngle": 0
+    },
+    {
+      "id": "torso",
+      "pivot": [
+        90,
+        163
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "far-leg",
+      "pivot": [
+        79,
+        163
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "near-leg",
+      "pivot": [
+        71,
+        181
+      ],
+      "motion": "hold"
+    }
+  ],
+  "walk_stiff": [
+    {
+      "id": "far-leg",
+      "phase": 0,
+      "pivot": [
+        79,
+        163
+      ],
+      "speed": 1.2,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "near-leg",
+      "phase": 3.14159,
+      "pivot": [
+        71,
+        181
+      ],
+      "speed": 1.2,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "far-arm",
+      "phase": 3.14159,
+      "pivot": [
+        114,
+        110
+      ],
+      "speed": 1.2,
+      "motion": "swing",
+      "amplitude": 6
+    },
+    {
+      "id": "near-arm",
+      "phase": 0,
+      "pivot": [
+        111,
+        110
+      ],
+      "speed": 1.2,
+      "motion": "swing",
+      "amplitude": 6
+    },
+    {
+      "id": "torso",
+      "phase": 0,
+      "pivot": [
+        90,
+        163
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 1.1
+    }
+  ],
+  "wave_eerie": [
+    {
+      "id": "near-arm",
+      "pivot": [
+        111,
+        110
+      ],
+      "speed": 1.2,
+      "motion": "swing",
+      "amplitude": 15,
+      "baseAngle": -130
+    },
+    {
+      "id": "torso",
+      "pivot": [
+        90,
+        163
+      ],
+      "speed": 0.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    },
+    {
+      "id": "far-leg",
+      "pivot": [
+        79,
+        163
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "near-leg",
+      "pivot": [
+        71,
+        181
+      ],
+      "motion": "hold"
+    }
+  ]
+}

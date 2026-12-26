@@ -1,0 +1,26 @@
+{
+  "actorId": "city-block",
+  "name": "City Skyline Cluster",
+  "description": "A dense cluster of modern skyscrapers and urban architecture forming a sprawling metropolis skyline. These buildings can remain static or feature lights_twinkle during twilight hours. Ideal for establishing shots of bustling urban life, futuristic sci-fi settings, or the overwhelming scale of a massive, glowing, sleepless concrete jungle at night.",
+  "category": "building",
+  "tags": [
+    "city",
+    "block",
+    "building",
+    "buildings",
+    "silhouette",
+    "static",
+    "lights twinkle"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "main-structure",
+    "roof-top",
+    "detail-moving",
+    "base"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

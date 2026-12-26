@@ -1,0 +1,35 @@
+{
+  "actorId": "mechanic-wrench",
+  "name": "Mechanic with Wrench",
+  "description": "A hardworking laborer dressed in rugged attire, equipped with a handheld wrench. This everyday character can turn wrench or wipe brow, perfect for workshop, garage, or industrial scenes. Represents a skilled kisan or technician fixing machinery, adding authentic grit and realism to modern-day settings or blue-collar narrative environments.",
+  "category": "character",
+  "tags": [
+    "mechanic",
+    "wrench",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "turn wrench"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

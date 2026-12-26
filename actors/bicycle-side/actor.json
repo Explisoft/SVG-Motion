@@ -1,0 +1,29 @@
+{
+  "actorId": "bicycle-side",
+  "name": "Bicycle",
+  "description": "A two-wheeled human-powered transport featuring a frame, handlebars, and pedals. Ideal for village life or urban commuting. It can sit in a stationary idle pose, perform a standard roll, or accelerate into a fast_roll to depict a cyclist speeding down a path or racing through a busy neighborhood street.",
+  "category": "vehicle",
+  "tags": [
+    "bicycle",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "roll",
+    "fast roll"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "rim-unit",
+    "wheel-back",
+    "wheel-front",
+    "chassis",
+    "cabin",
+    "lights",
+    "exhaust"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

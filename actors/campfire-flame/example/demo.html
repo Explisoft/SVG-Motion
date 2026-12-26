@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campfire Flame — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Campfire Flame</h2>
+    <div style="font-size:12px;color:#94a3b8;">campfire-flame · v2 · 0 0 240 240</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"embers_rise":[{"id":"halo","phase":0.6,"pivot":[120,120],"speed":1.8,"motion":"pulse","opacity":0.56,"amplitude":0.055},{"id":"outer-ring","phase":0.9,"pivot":[120,120],"speed":1.8,"motion":"pulse","opacity":0.74,"amplitude":0.025},{"id":"rays","phase":3.14159,"pivot":[120,120],"speed":1.8,"motion":"bob","opacity":0.83,"amplitude":4},{"id":"core","phase":1.2,"pivot":[120,120],"speed":3.6,"motion":"pulse","opacity":1,"amplitude":0.045},{"id":"accent","phase":2.55,"pivot":[120,120],"speed":1.8,"motion":"bob","opacity":0.94,"amplitude":10}],"flare_up":[{"id":"halo","phase":0,"pivot":[120,120],"speed":2.6,"motion":"pulse","opacity":0.72,"amplitude":0.18},{"id":"outer-ring","phase":0.35,"pivot":[120,120],"speed":2.6,"motion":"pulse","opacity":0.84,"amplitude":0.12},{"id":"rays","phase":1.1,"pivot":[120,120],"speed":7.8,"motion":"pulse","opacity":0.95,"amplitude":0.26},{"id":"core","phase":1.6,"pivot":[120,120],"speed":7.8,"motion":"pulse","opacity":1,"amplitude":0.2},{"id":"accent","phase":2.3,"pivot":[120,120],"speed":13,"motion":"pulse","opacity":0.98,"amplitude":0.23}],"flicker":[{"id":"halo","phase":0.4,"pivot":[120,120],"speed":3.2,"motion":"pulse","opacity":0.58,"amplitude":0.07},{"id":"outer-ring","phase":0.8,"pivot":[120,120],"speed":4.6,"motion":"pulse","opacity":0.76,"amplitude":0.04},{"id":"rays","phase":1.7,"pivot":[120,120],"speed":8.7,"motion":"pulse","opacity":0.85,"amplitude":0.12},{"id":"core","phase":0,"pivot":[120,120],"speed":9.4,"motion":"pulse","opacity":1,"amplitude":0.09},{"id":"accent","phase":2.4,"pivot":[120,120],"speed":12.3,"motion":"pulse","opacity":0.92,"amplitude":0.14}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 240 240\">\u003cg transform=\"translate(120 140)\">\u003cg id=\"halo\" opacity=\"0.72\">\u003cg id=\"outer-ring\">\u003cpath d=\"M-4 92C-41 92-68 72-70 41C-72 19-59 1-61-23C-50-16-45-5-44 7C-44-12-38-31-23-50C-7-71 3-90-1-113C21-96 30-74 25-51C22-36 24-26 32-19C45-30 52-44 51-62C72-44 72-18 63 5C58 19 58 32 64 42C64 71 37 92-4 92Z\"/>\u003c/g>\u003cg id=\"rays\">\u003cpath d=\"M-32 84C-64 82-84 61-86 38C-87 25-84 12-90 0C-75 8-70 21-62 28C-54 35-45 33-38 41C-28 51-25 69-32 84Z\"/>\u003cpath d=\"M31 83C50 77 57 61 57 43C56 28 61 20 70 11C77 4 82-4 82-14C94 4 85 23 83 37C80 63 65 80 41 85Z\"/>\u003c/g>\u003c/g>\u003cg id=\"core\">\u003cpath d=\"M-2 92C-31 92-52 76-56 54C-61 32-47 16-50-3C-38 4-37 21-26 26C-30 6-22-10-10-26C1-41 8-54 7-71C24-53 19-33 12-16C6 0 8 11 19 20C29 12 35 0 34-13C49 0 51 16 45 33C41 44 42 51 46 56C54 49 59 40 60 30C69 61 48 92-2 92Z\"/>\u003c/g>\u003cg id=\"accent\">\u003cpath d=\"M-46-45C-55-50-55-59-49-67C-45-72-43-76-44-81C-32-72-34-61-40-54C-43-50-45-48-46-45Z\"/>\u003cpath d=\"M38-80C34-86 36-93 42-98C46-101 48-105 48-109C56-100 52-92 46-87Z\"/>\u003cpath d=\"M-20-109C-26-112-26-118-23-122C-21-124-21-127-22-129C-14-125-13-119-17-114Z\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "flicker";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>18-Wheeler Cargo Truck — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">18-Wheeler Cargo Truck</h2>
+    <div style="font-size:12px;color:#94a3b8;">semi-truck · v2 · 0 0 340 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"highway_drive":[{"id":"wheel-back","phase":0,"pivot":[223.5,159.5],"speed":360,"motion":"spin","amplitude":360},{"id":"wheel-front","phase":0,"pivot":[310.5,159.5],"speed":360,"motion":"spin","amplitude":360},{"id":"chassis","phase":0,"pivot":[170,126],"speed":2.4,"motion":"bob","amplitude":0.65},{"id":"cabin","phase":0,"pivot":[258,118],"speed":2.4,"motion":"bob","amplitude":0.65},{"id":"lights","phase":0,"pivot":[258,118],"speed":1.5,"motion":"pulse","amplitude":0.025},{"id":"exhaust","phase":0,"pivot":[258,118],"speed":2.4,"motion":"pulse","amplitude":0.015}],"idle":[{"id":"cabin","phase":0,"pivot":[258,118],"speed":2.6,"motion":"bob","amplitude":0.55},{"id":"lights","phase":0,"pivot":[258,118],"speed":2.6,"motion":"bob","amplitude":0.55},{"id":"exhaust","phase":0,"pivot":[258,118],"speed":2.6,"motion":"bob","amplitude":0.55}],"rumble":[{"id":"wheel-back","pivot":[223.5,159.5],"motion":"hold"},{"id":"wheel-front","pivot":[310.5,159.5],"motion":"hold"},{"id":"chassis","phase":0,"pivot":[170,126],"speed":3.2,"motion":"bob","amplitude":2.8},{"id":"cabin","phase":-0.12,"pivot":[258,118],"speed":3.2,"motion":"bob","amplitude":2.8},{"id":"lights","phase":-0.12,"pivot":[258,118],"speed":3.2,"motion":"bob","amplitude":2.8},{"id":"exhaust","phase":-0.22,"pivot":[258,118],"speed":3.2,"motion":"bob","amplitude":2.8}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 340 180\">\u003cg id=\"exhaust\" opacity=\"0.72\">\u003cpath d=\"M233 129V83.5Q233 80 231 78L230 77V72L233.7 74Q237 76 237 81.5V129Z\"/>\u003c/g>\u003cg id=\"chassis\">\u003cpath fill-rule=\"evenodd\" d=\"M8 66H222Q225 66 225 69V128Q225 131 222 131H8Q5 131 5 128V69Q5 66 8 66ZM9 126V127.5H221V126Z\"/>\u003cpath d=\"M6 130H221V135H203L198 138H190L185 134H147L118 143H71L66 138H14V151L11 154H8V137H6Z M11 138H71L75 142V153H71Q67 145 57 145Q49 145 43 151Q37 145 30 145Q18 145 14 155H11Z M151 134H156L155 147H158V150H148V147H151Z\"/>\u003cpath d=\"M180 142Q181 139 186 139H204L209 136H226L230 139H286L297 143H328V151H324Q320 145 311 145Q300 145 296 156H243L238 153Q233 145 224 145Q216 145 211 151Q206 145 198 145Q188 145 183 153H179Z\"/>\u003cpath d=\"M245 144H267Q271 144 271 148V154Q271 158 267 158H245Q241 158 241 154V148Q241 144 245 144Z M275 150H290L287 157H275Q273 157 273 155V152Q273 150 275 150Z\"/>\u003cpath fill-rule=\"evenodd\" d=\"M42 160A12 12 0 1 1 18 160A12 12 0 1 1 42 160ZM33 160A3 3 0 1 0 27 160A3 3 0 1 0 33 160ZM68 160A12 12 0 1 1 44 160A12 12 0 1 1 68 160ZM59 160A3 3 0 1 0 53 160A3 3 0 1 0 59 160ZM210 160A12 12 0 1 1 186 160A12 12 0 1 1 210 160ZM201 160A3 3 0 1 0 195 160A3 3 0 1 0 201 160Z\"/>\u003c/g>\u003cg id=\"wheel-back\">\u003cpath fill-rule=\"evenodd\" d=\"M236 160A12 12 0 1 1 212 160A12 12 0 1 1 236 160ZM227 160A3 3 0 1 0 221 160A3 3 0 1 0 227 160ZM225 154A1 1 0 1 0 223 154A1 1 0 1 0 225 154ZM225 166A1 1 0 1 0 223 166A1 1 0 1 0 225 166Z\"/>\u003c/g>\u003cg id=\"cabin\">\u003cpath fill-rule=\"evenodd\" d=\"M237 138V82Q237 76 243 76C258 76 268 83 276 94L288 111Q290 114 295 115L319 120Q327 122 330 127L332 131L326 130Q323 130 323 133L324 136Q325 138 332 138V146Q332 149 335 149V154H326C323 146 318 142 311 142C301 142 295 147 292 155H289L292 147H275V142H242Q237 142 237 138ZM260 98V111Q260 113 262 113H282L272 99Q270 96 267 96H262Q260 96 260 98ZM242 88V94H252V90Q252 88 250 88ZM261 118V120H267V118Z\"/>\u003cpath d=\"M283 113L289 110V105Q289 103 291 103H293V112H291L286 116Z\"/>\u003c/g>\u003cg id=\"lights\">\u003cpath d=\"M326 132L332 133L333 136L327 135.5Q325 135 325 133.5Q325 132 326 132Z M259 84Q259 82 261 82Q264 82 265 85L265.5 86Z\"/>\u003c/g>\u003cg id=\"wheel-front\">\u003cpath fill-rule=\"evenodd\" d=\"M323 160A12 12 0 1 1 299 160A12 12 0 1 1 323 160ZM314 160A3 3 0 1 0 308 160A3 3 0 1 0 314 160ZM312 154A1 1 0 1 0 310 154A1 1 0 1 0 312 154ZM312 166A1 1 0 1 0 310 166A1 1 0 1 0 312 166Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

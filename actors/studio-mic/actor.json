@@ -1,0 +1,27 @@
+{
+  "actorId": "studio-mic",
+  "name": "Studio Microphone",
+  "description": "A professional-grade condenser microphone mounted on a stand, capturing crisp audio for broadcasts or musical performances. It can sway slightly, emit a rhythmic wave pulse, or remain idle during a broadcast. This modern essential is perfect for newsrooms, recording studios, or live stage settings where every word matters.",
+  "category": "prop",
+  "tags": [
+    "studio",
+    "mic",
+    "prop",
+    "props",
+    "silhouette",
+    "idle",
+    "wave pulse",
+    "sway"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

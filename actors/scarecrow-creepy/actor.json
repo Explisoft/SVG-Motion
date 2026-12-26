@@ -1,0 +1,31 @@
+{
+  "actorId": "scarecrow-creepy",
+  "name": "Scarecrow",
+  "description": "A tattered, straw-filled figure mounted on a wooden frame, wearing worn-out farm clothes. Perfect for horror, eerie rural landscapes, or spooky autumn harvest scenes. Unlike living characters, this entity features unnatural, jerky movements. Can perform sway_wind, turn_head, twitch, or drop_down to add a chilling, supernatural presence to any field.",
+  "category": "character",
+  "tags": [
+    "scarecrow",
+    "creepy",
+    "character",
+    "horror",
+    "silhouette",
+    "sway wind",
+    "twitch",
+    "turn head"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "prop",
+    "far-leg",
+    "far-arm",
+    "near-leg",
+    "torso",
+    "cloak",
+    "head",
+    "near-arm"
+  ],
+  "defaultAction": "sway_wind",
+  "version": 2,
+  "tier": "basic"
+}

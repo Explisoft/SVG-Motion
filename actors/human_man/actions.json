@@ -1,0 +1,15 @@
+{
+  "wave": [
+    {
+      "id": "right_arm",
+      "pivot": [
+        55,
+        78
+      ],
+      "speed": 3.5,
+      "motion": "swing",
+      "amplitude": 16,
+      "baseAngle": 145
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "actorId": "haloed-prophet",
+  "name": "Haloed Prophet / Saint",
+  "description": "A serene, saintly figure adorned with a glowing halo and holding a staff. This devotional character radiates peace and holiness, typical of religious art or historical epics. He can bless, idle, raise_staff, or walk. Often associated with a rishi or holy man, this figure represents divine guidance and spiritual authority.",
+  "category": "character",
+  "tags": [
+    "haloed",
+    "prophet",
+    "character",
+    "devotional",
+    "silhouette",
+    "idle",
+    "walk",
+    "raise staff"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

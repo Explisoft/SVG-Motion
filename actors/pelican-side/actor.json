@@ -1,0 +1,28 @@
+{
+  "actorId": "pelican-side",
+  "name": "Pelican",
+  "description": "A large water bird with a distinctive throat pouch used for catching fish. Often seen near coastal harbors or lakes, this avian can dive, flap, glide, or scoop prey from the water. Its unique anatomy makes it a recognizable fixture in maritime environments, fishing village scenes, or serene coastal landscapes.",
+  "category": "animal",
+  "tags": [
+    "pelican",
+    "animal",
+    "birds",
+    "silhouette",
+    "glide",
+    "flap",
+    "dive"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,35 @@
+{
+  "actorId": "hiker-backpack",
+  "name": "Mountain Hiker with Poles",
+  "description": "An adventurous explorer equipped with a sturdy backpack and trekking poles. Dressed in modern outdoor gear, this character is ready for mountain trails or wilderness treks. They can climb, idle, look_far, rest, or walk. A relatable figure for travel, nature documentaries, or outdoor survival stories, embodying the spirit of a kisan or wanderer.",
+  "category": "character",
+  "tags": [
+    "hiker",
+    "backpack",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "climb"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

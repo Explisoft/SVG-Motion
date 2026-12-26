@@ -1,0 +1,36 @@
+{
+  "actorId": "lantern-keeper",
+  "name": "Creepy Lantern Keeper",
+  "description": "A hunched, eerie figure carrying a glowing lantern, perfect for horror, gothic, or dark fantasy settings. With a distinct walk limp and the ability to point or swing lantern, this mysterious watchman evokes a sense of dread or suspense while navigating foggy, dimly lit environments or haunted, ancient village pathways.",
+  "category": "character",
+  "tags": [
+    "lantern",
+    "keeper",
+    "character",
+    "horror",
+    "silhouette",
+    "idle",
+    "walk limp",
+    "swing lantern"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm",
+    "flame"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

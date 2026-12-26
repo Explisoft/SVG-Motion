@@ -1,0 +1,224 @@
+{
+  "glide": [
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 8
+    },
+    {
+      "id": "exhaust-flame",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 8
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 8
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 8
+    },
+    {
+      "id": "cockpit",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 8
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 8
+    }
+  ],
+  "launch": [
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 12,
+      "motion": "swing",
+      "amplitude": 2.2,
+      "baseAngle": -22
+    },
+    {
+      "id": "exhaust-flame",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 12,
+      "motion": "swing",
+      "amplitude": 2.2,
+      "baseAngle": -22
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 12,
+      "motion": "swing",
+      "amplitude": 2.2,
+      "baseAngle": -22
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 12,
+      "motion": "swing",
+      "amplitude": 2.2,
+      "baseAngle": -22
+    },
+    {
+      "id": "cockpit",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 12,
+      "motion": "swing",
+      "amplitude": 2.2,
+      "baseAngle": -22
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 12,
+      "motion": "swing",
+      "amplitude": 2.2,
+      "baseAngle": -22
+    }
+  ],
+  "reentry_glow": [
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 9,
+      "motion": "swing",
+      "amplitude": 4.5,
+      "baseAngle": 18
+    },
+    {
+      "id": "exhaust-flame",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 9,
+      "motion": "swing",
+      "amplitude": 4.5,
+      "baseAngle": 18
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 9,
+      "motion": "swing",
+      "amplitude": 4.5,
+      "baseAngle": 18
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 9,
+      "motion": "swing",
+      "amplitude": 4.5,
+      "baseAngle": 18
+    },
+    {
+      "id": "cockpit",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 9,
+      "motion": "swing",
+      "amplitude": 4.5,
+      "baseAngle": 18
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        90
+      ],
+      "speed": 9,
+      "motion": "swing",
+      "amplitude": 4.5,
+      "baseAngle": 18
+    }
+  ]
+}

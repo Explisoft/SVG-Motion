@@ -1,0 +1,29 @@
+{
+  "actorId": "kangaroo-hop",
+  "name": "Kangaroo",
+  "description": "A large marsupial with powerful hind legs, a thick tail for balance, and a pouch. Iconic to the Australian outback. This animal can hop, sprint_hop, box, or stand idle. A unique, bipedal creature that represents the vast, arid landscapes of the southern hemisphere, often seen moving with rhythmic, high-energy leaps across open plains.",
+  "category": "animal",
+  "tags": [
+    "kangaroo",
+    "hop",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "sprint hop"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

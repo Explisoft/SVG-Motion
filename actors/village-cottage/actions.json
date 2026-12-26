@@ -1,0 +1,62 @@
+{
+  "door_open": [
+    {
+      "id": "detail-moving",
+      "phase": -1.5708,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.6,
+      "motion": "flap",
+      "amplitude": 28,
+      "baseAngle": 28
+    },
+    {
+      "id": "main-structure",
+      "phase": -1.79,
+      "pivot": [
+        140,
+        220
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.22
+    }
+  ],
+  "smoke_puff": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.14
+    },
+    {
+      "id": "main-structure",
+      "phase": 0.35,
+      "pivot": [
+        140,
+        220
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.25
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.25,
+      "motion": "pulse",
+      "amplitude": 0.002
+    }
+  ]
+}

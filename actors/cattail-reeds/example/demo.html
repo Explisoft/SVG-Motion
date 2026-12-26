@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marsh Reeds — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Marsh Reeds</h2>
+    <div style="font-size:12px;color:#94a3b8;">cattail-reeds · v2 · 0 0 220 280</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"breeze_wave":[{"id":"trunk","phase":0,"pivot":[110,264],"speed":2.2,"motion":"swing","amplitude":4},{"id":"branch-left","phase":-0.45,"pivot":[107,164],"speed":2.2,"motion":"swing","amplitude":7},{"id":"branch-right","phase":-0.9,"pivot":[113,164],"speed":2.2,"motion":"swing","amplitude":8.399999999999999},{"id":"canopy-back","phase":-1.35,"pivot":[109,164],"speed":2.2,"motion":"swing","amplitude":4.199999999999999},{"id":"canopy-main","phase":-1.8,"pivot":[110,164],"speed":2.2,"motion":"swing","amplitude":5.6}],"rustle":[{"id":"trunk","phase":0,"pivot":[110,264],"speed":1.8,"motion":"swing","amplitude":1.5},{"id":"branch-left","phase":0.25,"pivot":[107,164],"speed":3.6,"motion":"swing","amplitude":5},{"id":"branch-right","phase":-0.4,"pivot":[113,164],"speed":3.6,"motion":"swing","amplitude":6},{"id":"canopy-back","phase":-0.65,"pivot":[109,164],"speed":3.6,"motion":"swing","amplitude":3},{"id":"canopy-main","phase":-0.95,"pivot":[110,164],"speed":3.6,"motion":"swing","amplitude":4}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 220 280\">\u003cg id=\"trunk\">\u003cg id=\"canopy-back\" opacity=\"0.72\">\u003cpath d=\"M104 266C97 231 82 202 60 181C45 167 28 157 12 152C33 154 54 165 72 182C95 204 108 234 116 265Z\"/>\u003cpath d=\"M104 265C96 217 94 169 79 125C74 110 69 98 62 86C78 102 89 127 97 156C108 194 111 230 115 265Z\"/>\u003cpath d=\"M112 266C115 228 123 186 137 155C145 137 153 123 155 107C158 125 151 145 145 164C134 198 126 233 123 266Z\"/>\u003cpath d=\"M116 266C131 229 152 202 174 187C188 177 201 173 214 173C194 180 179 192 165 208C148 228 137 249 130 266Z\"/>\u003c/g>\u003cg id=\"branch-left\">\u003cpath d=\"M103 265C92 219 71 167 51 123C48 124 46 122 44 118L31 85C29 80 29 77 32 75C30 69 28 62 27 55C31 61 33 68 36 74C40 73 42 76 44 81L57 113C59 118 58 121 55 123C76 168 98 216 111 264Z\"/>\u003c/g>\u003cg id=\"branch-right\">\u003cpath d=\"M113 265C129 224 148 167 164 101C161 99 161 96 162 92L171 54C172 50 174 47 177 47C179 39 180 32 183 25C183 33 182 40 181 48C185 50 185 53 184 58L175 96C174 100 172 102 168 102C154 167 137 224 122 265Z\"/>\u003c/g>\u003cg id=\"canopy-main\">\u003cpath d=\"M107 266C109 207 106 134 101 85C97 84 96 81 96 77L93 39C93 34 94 30 98 29C97 21 97 14 98 6C100 14 100 21 101 28C106 29 108 32 108 38L111 75C112 81 110 84 106 85C112 143 117 212 116 266Z\"/>\u003cpath d=\"M105 267C91 233 73 208 48 190C32 179 19 176 6 177C21 171 40 176 58 188C84 205 103 233 116 266Z\"/>\u003cpath d=\"M108 267C106 220 93 186 78 160C92 173 105 195 113 217C119 236 121 251 121 266Z\"/>\u003cpath d=\"M112 267C123 216 144 175 169 148C180 136 190 127 197 115C194 131 183 145 173 159C152 188 135 227 125 267Z\"/>\u003c/g>\u003cpath d=\"M87 271C91 269 97 269 96 264C95 254 88 243 82 235C94 243 101 252 106 260C105 243 101 229 97 216C108 231 114 247 116 260C120 247 128 234 139 223C131 238 127 251 125 259C140 240 156 229 172 226C155 236 140 252 133 264C130 269 137 269 141 271C126 273 100 273 87 271Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "breeze_wave";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

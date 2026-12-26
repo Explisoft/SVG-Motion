@@ -1,0 +1,28 @@
+{
+  "actorId": "storm-cloud-lightning",
+  "name": "Storm Cloud with Lightning",
+  "description": "A heavy, dark, and ominous cumulonimbus formation crackling with internal electrical energy. Essential for dramatic weather, tense atmospheres, or moody landscapes. This brooding mass can drift_heavy, rumble with low-frequency thunder, or unleash a sudden lightning_flash, perfect for setting a dark, foreboding tone in any cinematic or storytelling environment.",
+  "category": "effect",
+  "tags": [
+    "storm",
+    "cloud",
+    "lightning",
+    "effect",
+    "space",
+    "silhouette",
+    "drift heavy",
+    "lightning flash"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "rays",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "drift_heavy",
+  "version": 2,
+  "tier": "basic"
+}

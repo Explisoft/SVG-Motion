@@ -1,0 +1,88 @@
+{
+  "roll": [
+    {
+      "id": "body",
+      "pivot": [
+        110.5,
+        109
+      ],
+      "speed": 140,
+      "motion": "spin"
+    },
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 1
+    },
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1,
+      "motion": "pulse",
+      "amplitude": 0.012
+    }
+  ],
+  "rumble": [
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 3,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 6,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "body",
+      "phase": -0.35,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 6,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 3,
+      "motion": "pulse",
+      "amplitude": 0.08
+    }
+  ],
+  "static": [
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 0.4,
+      "motion": "pulse",
+      "amplitude": 0.008
+    }
+  ]
+}

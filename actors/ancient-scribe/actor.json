@@ -1,0 +1,31 @@
+{
+  "actorId": "ancient-scribe",
+  "name": "Scribe Writing Scroll",
+  "description": "A scholarly figure in traditional robes, hunched over a desk to record history on parchment. Perfect for historical, monastic, or palace settings. The scribe can idle_sit, think, unroll_scroll, or write, capturing the quiet intensity of a rishi or scholar documenting ancient knowledge in a dimly lit, candle-filled study.",
+  "category": "character",
+  "tags": [
+    "ancient",
+    "scribe",
+    "character",
+    "historical",
+    "silhouette",
+    "idle sit",
+    "write",
+    "unroll scroll"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "torso",
+    "cloak",
+    "head",
+    "prop",
+    "near-arm"
+  ],
+  "defaultAction": "idle_sit",
+  "version": 2,
+  "tier": "basic"
+}

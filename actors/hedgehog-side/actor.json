@@ -1,0 +1,29 @@
+{
+  "actorId": "hedgehog-side",
+  "name": "Hedgehog",
+  "description": "A small, spiny mammal with a rounded body and short legs. This prickly creature is perfect for garden scenes or forest floor environments. It can sniff the air, waddle across paths, or curl up into a protective ball when threatened. Often seen in rural folklore as a shy, nocturnal woodland dweller.",
+  "category": "animal",
+  "tags": [
+    "hedgehog",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "waddle",
+    "curl up"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

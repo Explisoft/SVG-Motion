@@ -1,0 +1,35 @@
+{
+  "actorId": "police-officer",
+  "name": "Police Officer",
+  "description": "A uniformed law enforcement officer wearing a peaked cap and utility belt. Distinct from security guards or military personnel, this figure represents modern urban authority. Use for crime scenes, traffic control, or city patrols. Capable of performing a halt_signal, salute, or patrolling via walk, run, and idle stances.",
+  "category": "character",
+  "tags": [
+    "police",
+    "officer",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

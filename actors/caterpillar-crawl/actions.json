@@ -1,0 +1,210 @@
+{
+  "curl": [
+    {
+      "id": "tail-seg",
+      "phase": -1.57,
+      "pivot": [
+        76,
+        92
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 19,
+      "baseAngle": 19
+    },
+    {
+      "id": "mid-seg-1",
+      "phase": 1.45,
+      "pivot": [
+        81,
+        91
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 1.5
+    },
+    {
+      "id": "mid-seg-2",
+      "phase": 1.32,
+      "pivot": [
+        134,
+        88
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "front-seg",
+      "phase": 1.2,
+      "pivot": [
+        187,
+        88
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 8,
+      "baseAngle": -8
+    },
+    {
+      "id": "head",
+      "phase": 1.05,
+      "pivot": [
+        228,
+        83
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 18,
+      "baseAngle": -18
+    },
+    {
+      "id": "antennae",
+      "phase": 0.78,
+      "pivot": [
+        250,
+        58
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": -6
+    }
+  ],
+  "idle": [
+    {
+      "id": "tail-seg",
+      "phase": 0.12,
+      "pivot": [
+        76,
+        92
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 0.6
+    },
+    {
+      "id": "mid-seg-1",
+      "phase": 0,
+      "pivot": [
+        81,
+        91
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "mid-seg-2",
+      "phase": -0.08,
+      "pivot": [
+        134,
+        88
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "front-seg",
+      "phase": -0.16,
+      "pivot": [
+        187,
+        88
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "head",
+      "phase": -0.28,
+      "pivot": [
+        228,
+        83
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 0.7
+    },
+    {
+      "id": "antennae",
+      "phase": -0.48,
+      "pivot": [
+        250,
+        58
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 1.2
+    }
+  ],
+  "inch_crawl": [
+    {
+      "id": "tail-seg",
+      "phase": 0,
+      "pivot": [
+        76,
+        92
+      ],
+      "speed": 1.25,
+      "motion": "swing",
+      "amplitude": 5
+    },
+    {
+      "id": "mid-seg-1",
+      "phase": 0,
+      "pivot": [
+        81,
+        91
+      ],
+      "speed": 1.25,
+      "motion": "bob",
+      "amplitude": 7
+    },
+    {
+      "id": "mid-seg-2",
+      "phase": -0.55,
+      "pivot": [
+        134,
+        88
+      ],
+      "speed": 1.25,
+      "motion": "bob",
+      "amplitude": 8
+    },
+    {
+      "id": "front-seg",
+      "phase": -1.1,
+      "pivot": [
+        187,
+        88
+      ],
+      "speed": 1.25,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "head",
+      "phase": -1.4,
+      "pivot": [
+        228,
+        83
+      ],
+      "speed": 1.25,
+      "motion": "swing",
+      "amplitude": 4
+    },
+    {
+      "id": "antennae",
+      "phase": -1.8,
+      "pivot": [
+        250,
+        58
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 6
+    }
+  ]
+}

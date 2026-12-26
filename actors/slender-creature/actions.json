@@ -1,0 +1,257 @@
+{
+  "head_tilt": [
+    {
+      "id": "head",
+      "phase": 4.71239,
+      "pivot": [
+        90,
+        58
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 9,
+      "baseAngle": 9
+    },
+    {
+      "id": "torso",
+      "phase": 1.3708,
+      "pivot": [
+        90,
+        154
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.8,
+      "baseAngle": -0.8
+    },
+    {
+      "id": "far-arm",
+      "phase": 1.05,
+      "pivot": [
+        81,
+        73
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "near-arm",
+      "phase": 0.95,
+      "pivot": [
+        99,
+        74
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.85
+    }
+  ],
+  "idle_sway": [
+    {
+      "id": "torso",
+      "phase": 0,
+      "pivot": [
+        90,
+        154
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.7
+    },
+    {
+      "id": "head",
+      "phase": 0.4,
+      "pivot": [
+        90,
+        58
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "far-arm",
+      "phase": 2.8,
+      "pivot": [
+        81,
+        73
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.7
+    },
+    {
+      "id": "near-arm",
+      "phase": 0.7,
+      "pivot": [
+        99,
+        74
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.85
+    }
+  ],
+  "reach": [
+    {
+      "id": "near-arm",
+      "phase": 1.5708,
+      "pivot": [
+        99,
+        74
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 34,
+      "baseAngle": -44
+    },
+    {
+      "id": "near-forearm",
+      "pivot": [
+        86,
+        124
+      ],
+      "motion": "hold",
+      "baseAngle": 0
+    },
+    {
+      "id": "torso",
+      "phase": 4.81239,
+      "pivot": [
+        90,
+        154
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2.2,
+      "baseAngle": 2.2
+    },
+    {
+      "id": "head",
+      "phase": 1.7208,
+      "pivot": [
+        90,
+        58
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.1
+    },
+    {
+      "id": "far-arm",
+      "phase": 4.56239,
+      "pivot": [
+        81,
+        73
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 4,
+      "baseAngle": 4
+    }
+  ],
+  "walk_eerie": [
+    {
+      "id": "far-thigh",
+      "phase": 3.14159,
+      "pivot": [
+        85,
+        155
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 16
+    },
+    {
+      "id": "near-thigh",
+      "phase": 0,
+      "pivot": [
+        55,
+        147
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 16
+    },
+    {
+      "id": "far-shin",
+      "phase": 2.74159,
+      "pivot": [
+        84,
+        221
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 6,
+      "baseAngle": 6
+    },
+    {
+      "id": "near-shin",
+      "phase": -0.4,
+      "pivot": [
+        96,
+        221
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 6,
+      "baseAngle": 6
+    },
+    {
+      "id": "far-arm",
+      "phase": 0,
+      "pivot": [
+        81,
+        73
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 9
+    },
+    {
+      "id": "near-arm",
+      "phase": 3.14159,
+      "pivot": [
+        99,
+        74
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 9
+    },
+    {
+      "id": "far-forearm",
+      "phase": -0.35,
+      "pivot": [
+        76,
+        126
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 3
+    },
+    {
+      "id": "near-forearm",
+      "phase": 2.79159,
+      "pivot": [
+        104,
+        127
+      ],
+      "speed": 1,
+      "motion": "swing",
+      "amplitude": 3
+    },
+    {
+      "id": "torso",
+      "phase": 1.5708,
+      "pivot": [
+        90,
+        154
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 1.2
+    }
+  ]
+}

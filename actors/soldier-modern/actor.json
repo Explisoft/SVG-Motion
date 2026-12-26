@@ -1,0 +1,35 @@
+{
+  "actorId": "soldier-modern",
+  "name": "Modern Soldier",
+  "description": "A tactical combatant dressed in camouflage fatigues, helmet, and body armor. This professional warrior is essential for modern military dramas or war simulations. The soldier can march in formation, run across the battlefield, crouch for cover, salute a superior officer, or remain in a disciplined idle stance while on guard duty.",
+  "category": "character",
+  "tags": [
+    "soldier",
+    "modern",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "march",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

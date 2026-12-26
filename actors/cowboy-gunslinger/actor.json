@@ -1,0 +1,35 @@
+{
+  "actorId": "cowboy-gunslinger",
+  "name": "Cowboy",
+  "description": "A classic Western outlaw or sheriff wearing a wide-brimmed hat and holstered sidearm. This historical figure fits dusty frontier town narratives. The character can idle, quick_draw, run, tip_hat, or walk, embodying the tension and rugged individualism of the American Old West in a dry, sun-baked landscape or desert canyon.",
+  "category": "character",
+  "tags": [
+    "cowboy",
+    "gunslinger",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

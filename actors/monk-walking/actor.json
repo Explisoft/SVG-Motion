@@ -1,0 +1,35 @@
+{
+  "actorId": "monk-walking",
+  "name": "Saffron Monk / Bhikshu",
+  "description": "A peaceful bhikshu dressed in traditional saffron robes, moving with a calm, deliberate gait. This spiritual practitioner can bow or pray, embodying humility and devotion. Often seen in monastery or forest settings, this character represents a serene seeker of truth, perfect for narratives centered on meditation, wisdom, and inner peace.",
+  "category": "character",
+  "tags": [
+    "monk",
+    "walking",
+    "character",
+    "devotional",
+    "silhouette",
+    "idle",
+    "walk calm",
+    "bow"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

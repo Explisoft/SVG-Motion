@@ -1,0 +1,28 @@
+{
+  "actorId": "crab-side",
+  "name": "Crab",
+  "description": "A hard-shelled crustacean with prominent pincers and sideways movement. This sea creature can idle, scuttle_side, snap_claws, or wave_claw. Found on beaches, tide pools, or ocean floors, it is a classic coastal inhabitant, often used to add detail to maritime scenes, tropical shorelines, or underwater environments near the rocky coast.",
+  "category": "animal",
+  "tags": [
+    "crab",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "idle",
+    "scuttle side",
+    "snap claws"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 260 200",
+  "partIds": [
+    "legs-right",
+    "legs-left",
+    "claw-right",
+    "claw-left",
+    "eyes",
+    "shell"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

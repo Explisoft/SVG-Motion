@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boulder Rock — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Boulder Rock</h2>
+    <div style="font-size:12px;color:#94a3b8;">boulder-roll · v2 · 0 0 200 200</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"roll":[{"id":"body","pivot":[110.5,109],"speed":140,"motion":"spin"},{"id":"base","pivot":[100,100],"speed":2,"motion":"bob","amplitude":1},{"id":"glow","pivot":[100,100],"speed":1,"motion":"pulse","amplitude":0.012}],"rumble":[{"id":"moving-part","pivot":[100,100],"speed":3,"motion":"sway","amplitude":5.5},{"id":"base","pivot":[100,100],"speed":6,"motion":"bob","amplitude":2.8},{"id":"body","phase":-0.35,"pivot":[100,100],"speed":6,"motion":"bob","amplitude":2.8},{"id":"glow","pivot":[100,100],"speed":3,"motion":"pulse","amplitude":0.08}],"static":[{"id":"glow","pivot":[100,100],"speed":0.4,"motion":"pulse","amplitude":0.008}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 200 200\">\u003cg id=\"moving-part\">\u003cg id=\"base\" opacity=\"0.72\">\u003cpath d=\"M44 55 C39 58 33 65 30 72 L20 97 Q17 104 19 113 L24 132 Q25 136 29 139 L44 153 Q49 162 57 165 L77 172 Q84 175 93 174 L113 172 L89 151 L65 127 L57 99 L64 77 L73 54 Z\"/>\u003c/g>\u003cg id=\"glow\" fill-opacity=\"0.55\">\u003cpath d=\"M43 58 Q47 49 57 42 L78 31 Q84 28 91 29 L104 30 Q108 31 112 28 Q116 25 122 28 L142 36 Q148 39 156 51 L146 61 L119 65 L89 53 L60 69 Z\"/>\u003c/g>\u003cg id=\"body\">\u003cpath d=\"M43 58 Q47 54 54 54 C69 54 81 47 91 46 Q95 45 100 48 L118 55 Q124 57 130 54 L143 47 Q148 44 153 48 C159 53 164 60 167 69 L170 81 Q171 84 175 87 Q179 89 179 96 L182 113 Q183 119 179 125 L168 141 Q165 146 160 148 L153 151 Q149 153 147 157 Q143 164 134 166 L115 172 Q106 175 97 173 L80 168 Q75 167 72 161 L60 144 Q57 140 55 132 L49 113 Q47 108 50 101 L57 83 Q59 78 55 74 L49 68 Q51 75 49 80 L45 87 Q46 78 43 72 L40 66 Q39 62 43 58 Z\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "static";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

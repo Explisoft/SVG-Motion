@@ -1,0 +1,97 @@
+{
+  "flare": [
+    {
+      "id": "flame",
+      "phase": 0,
+      "pivot": [
+        100,
+        133
+      ],
+      "speed": 6,
+      "motion": "pulse",
+      "amplitude": 0.22
+    },
+    {
+      "id": "glow",
+      "phase": -0.25,
+      "pivot": [
+        100,
+        120
+      ],
+      "speed": 2,
+      "motion": "pulse",
+      "opacity": 0.85,
+      "amplitude": 0.3
+    }
+  ],
+  "flicker": [
+    {
+      "id": "flame",
+      "phase": 0,
+      "pivot": [
+        100,
+        133
+      ],
+      "speed": 9.2,
+      "motion": "pulse",
+      "amplitude": 0.1
+    },
+    {
+      "id": "glow",
+      "phase": 0.45,
+      "pivot": [
+        100,
+        120
+      ],
+      "speed": 7.6,
+      "motion": "pulse",
+      "amplitude": 0.075
+    }
+  ],
+  "swing_slow": [
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        20
+      ],
+      "speed": 0.8,
+      "motion": "swing",
+      "amplitude": 8
+    },
+    {
+      "id": "body",
+      "phase": -0.35,
+      "pivot": [
+        100,
+        62
+      ],
+      "speed": 0.8,
+      "motion": "swing",
+      "amplitude": 1.4
+    },
+    {
+      "id": "flame",
+      "phase": 2.8,
+      "pivot": [
+        100,
+        133
+      ],
+      "speed": 0.8,
+      "motion": "sway",
+      "amplitude": 2.5
+    },
+    {
+      "id": "glow",
+      "phase": 0.4,
+      "pivot": [
+        100,
+        120
+      ],
+      "speed": 1.6,
+      "motion": "pulse",
+      "amplitude": 0.035
+    }
+  ]
+}

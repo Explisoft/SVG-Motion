@@ -1,0 +1,29 @@
+{
+  "actorId": "hyena-side",
+  "name": "Hyena",
+  "description": "A wild scavenger with a sloping back, coarse fur, and powerful jaws. Known for its distinct loping gait, this predator is a staple of African savanna nights. It can idle, lope, run, or snarl. Often associated with eerie, dark, or tense wilderness encounters, it embodies the cunning and resilience of desert survivors.",
+  "category": "animal",
+  "tags": [
+    "hyena",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "lope",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

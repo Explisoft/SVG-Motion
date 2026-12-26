@@ -1,0 +1,35 @@
+{
+  "actorId": "photographer-camera",
+  "name": "Photographer",
+  "description": "A focused visual storyteller equipped with a professional DSLR camera and gear. This character is ideal for documentary, journalism, or travel scenes. The photographer can aim_camera to capture moments, crouch_snap for low-angle shots, idle while scouting, or walk through diverse environments to document the world’s beauty and chaos.",
+  "category": "character",
+  "tags": [
+    "photographer",
+    "camera",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "aim camera"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

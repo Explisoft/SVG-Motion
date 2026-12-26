@@ -1,0 +1,4304 @@
+{
+  "updatedAt": "2026-12-26T16:12:21.577Z",
+  "count": 178,
+  "tier": "basic",
+  "actors": [
+    {
+      "actorId": "albatross-gliding",
+      "name": "Albatross",
+      "description": "A massive oceanic seabird with elongated, narrow wings designed for effortless soaring over vast waves. This majestic wanderer can bank, flap, or glide across coastal winds. Essential for maritime vistas, nautical adventure, or lonely open-sea scenes, it captures the essence of a wandering spirit above the deep blue salt water.",
+      "category": "animal",
+      "tags": [
+        "albatross",
+        "gliding",
+        "animal",
+        "birds",
+        "silhouette",
+        "glide",
+        "bank",
+        "flap"
+      ],
+      "actions": [
+        "bank",
+        "flap",
+        "glide"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/albatross-gliding"
+    },
+    {
+      "actorId": "alligator-side",
+      "name": "Alligator",
+      "description": "A prehistoric-looking crocodilian with a thick, scaly body, powerful tail, and jagged dorsal plates. This swamp predator can crawl on muddy banks, swim_stealth through murky water, or snap_jaw at prey. A classic inhabitant of tropical wetlands, mangroves, or jungle riverbanks, representing the dangerous, ancient reptilian life of the wild.",
+      "category": "animal",
+      "tags": [
+        "alligator",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle",
+        "swim stealth",
+        "crawl"
+      ],
+      "actions": [
+        "crawl",
+        "idle",
+        "snap_jaw",
+        "swim_stealth"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/alligator-side"
+    },
+    {
+      "actorId": "ambulance-van",
+      "name": "Ambulance",
+      "description": "A boxy, high-clearance emergency vehicle equipped with flashing roof lights and medical markings. Essential for urban rescue and hospital drama sequences. It can remain in an idle_flash state, perform a high-speed rush through traffic, or navigate city streets with a drive_siren action to signal an urgent medical emergency.",
+      "category": "vehicle",
+      "tags": [
+        "ambulance",
+        "van",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle flash",
+        "drive siren",
+        "rush"
+      ],
+      "actions": [
+        "drive_siren",
+        "idle_flash",
+        "rush"
+      ],
+      "defaultAction": "idle_flash",
+      "version": 2,
+      "path": "actors/ambulance-van"
+    },
+    {
+      "actorId": "ancient-pillar",
+      "name": "Broken Temple Pillar",
+      "description": "A weathered, crumbling stone column from a forgotten mandir or classical ruin. This relic of antiquity can remain static or perform a dramatic crumble_shake as if collapsing from age or earthquake. Essential for archaeological expeditions, historical fantasy, or scenes depicting the slow decay of once-great civilizations throughout the ages.",
+      "category": "building",
+      "tags": [
+        "ancient",
+        "pillar",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "crumble shake"
+      ],
+      "actions": [
+        "crumble_shake",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/ancient-pillar"
+    },
+    {
+      "actorId": "ancient-scribe",
+      "name": "Scribe Writing Scroll",
+      "description": "A scholarly figure in traditional robes, hunched over a desk to record history on parchment. Perfect for historical, monastic, or palace settings. The scribe can idle_sit, think, unroll_scroll, or write, capturing the quiet intensity of a rishi or scholar documenting ancient knowledge in a dimly lit, candle-filled study.",
+      "category": "character",
+      "tags": [
+        "ancient",
+        "scribe",
+        "character",
+        "historical",
+        "silhouette",
+        "idle sit",
+        "write",
+        "unroll scroll"
+      ],
+      "actions": [
+        "idle_sit",
+        "think",
+        "unroll_scroll",
+        "write"
+      ],
+      "defaultAction": "idle_sit",
+      "version": 2,
+      "path": "actors/ancient-scribe"
+    },
+    {
+      "actorId": "ancient-scroll",
+      "name": "Unrolled Scroll",
+      "description": "An aged parchment tied with twine, appearing as an unrolled scroll filled with mystical secrets. This magical artifact can float and sway in the air before it begins to unroll, revealing hidden knowledge. Ideal for fantasy lore, archaeological discoveries, or a rishi reading forgotten incantations in a dusty, dimly lit library.",
+      "category": "prop",
+      "tags": [
+        "ancient",
+        "scroll",
+        "prop",
+        "props",
+        "silhouette",
+        "unroll",
+        "sway",
+        "float"
+      ],
+      "actions": [
+        "float",
+        "sway",
+        "unroll"
+      ],
+      "defaultAction": "float",
+      "version": 2,
+      "path": "actors/ancient-scroll"
+    },
+    {
+      "actorId": "ancient-sphinx",
+      "name": "Sphinx Silhouette",
+      "description": "A monumental stone guardian featuring the body of a lion and a human face, deeply rooted in desert sands. This enigmatic statue can remain static or watch as sand_drift swirls around its base. A timeless symbol of mystery, desert lore, and secret histories hidden within the vast, shifting golden dunes.",
+      "category": "building",
+      "tags": [
+        "ancient",
+        "sphinx",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "sand drift"
+      ],
+      "actions": [
+        "sand_drift",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/ancient-sphinx"
+    },
+    {
+      "actorId": "ankylosaurus-side",
+      "name": "Ankylosaurus",
+      "description": "A heavily armored, tank-like dinosaur featuring a low-slung body covered in bony osteoderms and a massive, heavy tail club. It can walk slowly or perform a tail_club_swing to defend against predators. Perfect for Cretaceous period dioramas, prehistoric wilderness settings, or scenes depicting ancient, fortified herbivores roaming the lush, primitive earth.",
+      "category": "animal",
+      "tags": [
+        "ankylosaurus",
+        "animal",
+        "prehistoric",
+        "silhouette",
+        "idle",
+        "walk",
+        "tail club swing"
+      ],
+      "actions": [
+        "idle",
+        "tail_club_swing",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/ankylosaurus-side"
+    },
+    {
+      "actorId": "ant-worker",
+      "name": "Worker Ant",
+      "description": "A tiny, industrious insect with a segmented body, six legs, and sensitive antennae. This worker can march in lines, scurry across dirt, or carry_leaf back to the colony. Iconic for nature documentaries, forest floor perspectives, or microscopic views of complex insect societies, often seen working tirelessly in the garden soil.",
+      "category": "animal",
+      "tags": [
+        "ant",
+        "worker",
+        "animal",
+        "insects",
+        "silhouette",
+        "idle",
+        "march",
+        "scurry"
+      ],
+      "actions": [
+        "carry_leaf",
+        "idle",
+        "march",
+        "scurry"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/ant-worker"
+    },
+    {
+      "actorId": "archaeopteryx-side",
+      "name": "Archaeopteryx",
+      "description": "A transitional avian dinosaur featuring primitive feathers, a long bony tail, and sharp teeth. It can run on the ground, perform a flap_hop, or glide between ancient trees. A fascinating subject for paleontological scenes, representing the early evolution of flight in the Jurassic era, bridging the gap between reptiles and birds.",
+      "category": "animal",
+      "tags": [
+        "archaeopteryx",
+        "animal",
+        "prehistoric",
+        "silhouette",
+        "run",
+        "flap hop",
+        "glide"
+      ],
+      "actions": [
+        "flap_hop",
+        "glide",
+        "run"
+      ],
+      "defaultAction": "run",
+      "version": 2,
+      "path": "actors/archaeopteryx-side"
+    },
+    {
+      "actorId": "bamboo-cluster",
+      "name": "Bamboo Stalks",
+      "description": "A vertical grove of segmented green stalks, dense and slender. These bamboo plants evoke a serene Asian garden or jungle edge. They perform a gentle sway or wind bend, ideal for peaceful nature scenes or tranquil forest settings where the breeze rustles through the hollow, tall wooden stems.",
+      "category": "nature",
+      "tags": [
+        "bamboo",
+        "cluster",
+        "nature",
+        "silhouette",
+        "gentle sway",
+        "wind bend"
+      ],
+      "actions": [
+        "gentle_sway",
+        "wind_bend"
+      ],
+      "defaultAction": "gentle_sway",
+      "version": 2,
+      "path": "actors/bamboo-cluster"
+    },
+    {
+      "actorId": "bat-flying",
+      "name": "Bat",
+      "description": "A nocturnal mammal with leathery, membrane-covered wings and small, pointed ears. This creature can hang_idle in caves, flap_fast through the night, or swoop down to hunt insects. Often associated with gothic horror, haunted ruins, or twilight forest biomes, it is the quintessential winged dweller of the dark, mysterious night.",
+      "category": "animal",
+      "tags": [
+        "bat",
+        "flying",
+        "animal",
+        "birds",
+        "silhouette",
+        "flap fast",
+        "glide",
+        "hang idle"
+      ],
+      "actions": [
+        "flap_fast",
+        "glide",
+        "hang_idle",
+        "swoop"
+      ],
+      "defaultAction": "flap_fast",
+      "version": 2,
+      "path": "actors/bat-flying"
+    },
+    {
+      "actorId": "beaker-flask",
+      "name": "Bubbling Chemistry Flask",
+      "description": "A glass laboratory beaker containing a mysterious, glowing liquid. This chemistry flask can bubble_rise, swirl, or glow_pulse with vibrant energy. Essential for mad scientist scenes, alchemical experiments, or magical potion brewing, it adds a dynamic, volatile atmosphere to any research desk or dark, cluttered dungeon workspace filled with bubbling concoctions.",
+      "category": "prop",
+      "tags": [
+        "beaker",
+        "flask",
+        "prop",
+        "props",
+        "silhouette",
+        "bubble rise",
+        "swirl",
+        "glow pulse"
+      ],
+      "actions": [
+        "bubble_rise",
+        "glow_pulse",
+        "swirl"
+      ],
+      "defaultAction": "bubble_rise",
+      "version": 2,
+      "path": "actors/beaker-flask"
+    },
+    {
+      "actorId": "beetle-scarab",
+      "name": "Beetle / Scarab",
+      "description": "A sturdy, iridescent insect with a hard, polished exoskeleton and segmented legs. This beetle can crawl along the ground, open_wings to take flight, or remain in an idle state. Historically significant as a sacred scarab in ancient desert lore, it is also a common sight in garden ecosystems and arid sandy biomes.",
+      "category": "animal",
+      "tags": [
+        "beetle",
+        "scarab",
+        "animal",
+        "insects",
+        "silhouette",
+        "idle",
+        "crawl",
+        "open wings"
+      ],
+      "actions": [
+        "crawl",
+        "fly",
+        "idle",
+        "open_wings"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/beetle-scarab"
+    },
+    {
+      "actorId": "bicycle-side",
+      "name": "Bicycle",
+      "description": "A two-wheeled human-powered transport featuring a frame, handlebars, and pedals. Ideal for village life or urban commuting. It can sit in a stationary idle pose, perform a standard roll, or accelerate into a fast_roll to depict a cyclist speeding down a path or racing through a busy neighborhood street.",
+      "category": "vehicle",
+      "tags": [
+        "bicycle",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "roll",
+        "fast roll"
+      ],
+      "actions": [
+        "fast_roll",
+        "idle",
+        "roll"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/bicycle-side"
+    },
+    {
+      "actorId": "bison-side",
+      "name": "American Bison",
+      "description": "A massive, shaggy bovine with a heavy head, curved horns, and a thick mane covering its front quarters. This powerful herbivore can graze on open plains, walk steadily, or charge when threatened. A symbol of the vast, untamed prairie, it evokes the spirit of the old frontier and wild grasslands.",
+      "category": "animal",
+      "tags": [
+        "bison",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "walk",
+        "charge"
+      ],
+      "actions": [
+        "charge",
+        "graze",
+        "idle",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/bison-side"
+    },
+    {
+      "actorId": "blacksmith-hammer",
+      "name": "Blacksmith",
+      "description": "A rugged, muscular craftsman wearing a leather apron, standing before a glowing forge. Essential for medieval armories, village smithies, or industrial revolution scenes. The blacksmith can idle, raise_hammer, strike_anvil, or wipe_brow, bringing the rhythmic, sparks-flying energy of metalwork and traditional craftsmanship to life in any historical drama.",
+      "category": "character",
+      "tags": [
+        "blacksmith",
+        "hammer",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "raise hammer",
+        "strike anvil"
+      ],
+      "actions": [
+        "idle",
+        "raise_hammer",
+        "strike_anvil",
+        "wipe_brow"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/blacksmith-hammer"
+    },
+    {
+      "actorId": "boulder-roll",
+      "name": "Boulder Rock",
+      "description": "A heavy, jagged stone mass with a rough, weathered texture. This rock sits firmly in the landscape, ready to roll or rumble during a landslide or earthquake. It is a classic geological element for mountain paths, canyon trails, or dramatic terrain shifts in high-stakes adventure or survival stories.",
+      "category": "nature",
+      "tags": [
+        "boulder",
+        "roll",
+        "nature",
+        "silhouette",
+        "static",
+        "rumble"
+      ],
+      "actions": [
+        "roll",
+        "rumble",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/boulder-roll"
+    },
+    {
+      "actorId": "bow-arrow-prop",
+      "name": "Bow & Arrow",
+      "description": "A traditional wooden longbow paired with a sharp, feathered arrow. This weapon can idle, draw_string, or release with precision. A staple for historical epics, woodland hunters, or ancient warriors, it captures the tension of a hunt or the focus of a skilled archer preparing to strike in a high-stakes battle.",
+      "category": "prop",
+      "tags": [
+        "bow",
+        "arrow",
+        "prop",
+        "props",
+        "silhouette",
+        "idle",
+        "draw string",
+        "release"
+      ],
+      "actions": [
+        "draw_string",
+        "idle",
+        "release"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/bow-arrow-prop"
+    },
+    {
+      "actorId": "burning-torch",
+      "name": "Wooden Torch",
+      "description": "A rough-hewn wooden torch topped with a vibrant, flickering flame. It can sway gently or wave_fire, casting warm light on stone walls. This essential tool for explorers and dungeon crawlers provides a sense of danger and discovery, illuminating dark corridors in medieval castles or ancient, forgotten subterranean ruins.",
+      "category": "prop",
+      "tags": [
+        "burning",
+        "torch",
+        "prop",
+        "props",
+        "silhouette",
+        "flicker",
+        "sway",
+        "wave fire"
+      ],
+      "actions": [
+        "flicker",
+        "sway",
+        "wave_fire"
+      ],
+      "defaultAction": "flicker",
+      "version": 2,
+      "path": "actors/burning-torch"
+    },
+    {
+      "actorId": "bush-shrub",
+      "name": "Leafy Bush",
+      "description": "A rounded, leafy green shrub with dense foliage and small branches. This common undergrowth provides natural cover in forests or gardens. It can perform an idle rustle or a sudden shake alert, making it perfect for hiding spots where a creature might be lurking in the dense, tangled greenery.",
+      "category": "nature",
+      "tags": [
+        "bush",
+        "shrub",
+        "nature",
+        "silhouette",
+        "idle rustle",
+        "shake alert"
+      ],
+      "actions": [
+        "idle_rustle",
+        "shake_alert"
+      ],
+      "defaultAction": "idle_rustle",
+      "version": 2,
+      "path": "actors/bush-shrub"
+    },
+    {
+      "actorId": "businessman-briefcase",
+      "name": "Businessman with Briefcase",
+      "description": "A professional in a sharp suit carrying a leather briefcase, representing the modern corporate world. Ideal for urban cityscapes, office environments, or commute scenes. This character can check_watch, idle, run, walk, or wave, capturing the frantic pace of contemporary life or the structured routine of a typical city worker.",
+      "category": "character",
+      "tags": [
+        "businessman",
+        "briefcase",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "check_watch",
+        "idle",
+        "run",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/businessman-briefcase"
+    },
+    {
+      "actorId": "camel-desert",
+      "name": "Desert Camel",
+      "description": "A sturdy, humped desert mammal known for its resilience in arid landscapes. This dromedary is essential for caravan scenes, savanna treks, or Middle Eastern historical settings. It can idle, sit, trot, or walk across dunes. A classic beast of burden, often associated with nomadic life and vast, sun-scorched sandy terrains.",
+      "category": "animal",
+      "tags": [
+        "camel",
+        "desert",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "walk",
+        "trot"
+      ],
+      "actions": [
+        "idle",
+        "sit",
+        "trot",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/camel-desert"
+    },
+    {
+      "actorId": "campfire-flame",
+      "name": "Campfire Flame",
+      "description": "A flickering, warm orange blaze radiating from a central point. This essential light source is perfect for village life, forest campsites, or outdoor gatherings. It supports flicker, flare_up, and embers_rise actions. Whether depicting a cozy evening or a dangerous forest fire, this element provides a classic, organic, and inviting visual centerpiece.",
+      "category": "effect",
+      "tags": [
+        "campfire",
+        "flame",
+        "effect",
+        "space",
+        "silhouette",
+        "flicker",
+        "flare up",
+        "embers rise"
+      ],
+      "actions": [
+        "embers_rise",
+        "flare_up",
+        "flicker"
+      ],
+      "defaultAction": "flicker",
+      "version": 2,
+      "path": "actors/campfire-flame"
+    },
+    {
+      "actorId": "caterpillar-crawl",
+      "name": "Caterpillar",
+      "description": "A segmented, worm-like larva with a soft body and tiny legs. Frequently found on leaves or branches, this creature can curl, idle, or inch_crawl. It is a staple in nature documentaries and children's fables, representing the early stages of life before metamorphosis into a winged insect within lush, green environments.",
+      "category": "animal",
+      "tags": [
+        "caterpillar",
+        "crawl",
+        "animal",
+        "insects",
+        "silhouette",
+        "inch crawl",
+        "idle",
+        "curl"
+      ],
+      "actions": [
+        "curl",
+        "idle",
+        "inch_crawl"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/caterpillar-crawl"
+    },
+    {
+      "actorId": "cattail-reeds",
+      "name": "Marsh Reeds",
+      "description": "Tall, slender marsh reeds topped with brown, fuzzy cylindrical spikes. These aquatic plants grow along riverbanks, ponds, or swampy wetlands. They respond to the environment with a breeze wave or soft rustle, essential for peaceful water-side biomes, marshlands, or serene, quiet riverbank morning scenes.",
+      "category": "nature",
+      "tags": [
+        "cattail",
+        "reeds",
+        "nature",
+        "silhouette",
+        "breeze wave",
+        "rustle"
+      ],
+      "actions": [
+        "breeze_wave",
+        "rustle"
+      ],
+      "defaultAction": "breeze_wave",
+      "version": 2,
+      "path": "actors/cattail-reeds"
+    },
+    {
+      "actorId": "chameleon-branch",
+      "name": "Chameleon",
+      "description": "A specialized lizard with a prehensile tail and rotating eyes, perfectly adapted for life in trees. This reptile can creep, idle_sway, or perform a tongue_strike to catch prey. Often featured in tropical rainforest scenes, it is a master of camouflage and patience, embodying the quiet, watchful nature of jungle predators.",
+      "category": "animal",
+      "tags": [
+        "chameleon",
+        "branch",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle sway",
+        "creep",
+        "tongue strike"
+      ],
+      "actions": [
+        "creep",
+        "idle_sway",
+        "tongue_strike"
+      ],
+      "defaultAction": "idle_sway",
+      "version": 2,
+      "path": "actors/chameleon-branch"
+    },
+    {
+      "actorId": "chef-side",
+      "name": "Chef with Hat",
+      "description": "A professional culinary expert wearing a tall white toque and apron. Ideal for busy restaurant kitchens, cooking shows, or bustling market scenes. The chef can idle, stir, toss_pan, walk, or wave, bringing the energetic, aromatic, and fast-paced environment of professional food preparation to any modern or domestic story setting.",
+      "category": "character",
+      "tags": [
+        "chef",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "stir"
+      ],
+      "actions": [
+        "idle",
+        "stir",
+        "toss_pan",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/chef-side"
+    },
+    {
+      "actorId": "city-block",
+      "name": "City Skyline Cluster",
+      "description": "A dense cluster of modern skyscrapers and urban architecture forming a sprawling metropolis skyline. These buildings can remain static or feature lights_twinkle during twilight hours. Ideal for establishing shots of bustling urban life, futuristic sci-fi settings, or the overwhelming scale of a massive, glowing, sleepless concrete jungle at night.",
+      "category": "building",
+      "tags": [
+        "city",
+        "block",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "lights twinkle"
+      ],
+      "actions": [
+        "lights_twinkle",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/city-block"
+    },
+    {
+      "actorId": "city-bus",
+      "name": "City Bus",
+      "description": "A large, rectangular public transport vehicle with wide windows and passenger doors. Designed for urban commuting and transit routes. It can wait in an idle state at a stop, drive along city avenues, or execute a stop action to pick up passengers in a busy metropolitan or suburban environment.",
+      "category": "vehicle",
+      "tags": [
+        "city",
+        "bus",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "drive",
+        "stop"
+      ],
+      "actions": [
+        "drive",
+        "idle",
+        "stop"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/city-bus"
+    },
+    {
+      "actorId": "cloaked-cultist",
+      "name": "Hooded Cultist with Torch",
+      "description": "A mysterious hooded figure draped in heavy robes, clutching a glowing torch. This ominous character fits horror or occult rituals perfectly. With a slow, deliberate posture, the cultist can chant, idle, march_slow, or raise_torch, evoking a dark, eerie atmosphere suitable for secret gatherings or ancient, shadow-filled underground chamber settings.",
+      "category": "character",
+      "tags": [
+        "cloaked",
+        "cultist",
+        "character",
+        "horror",
+        "silhouette",
+        "idle",
+        "march slow",
+        "raise torch"
+      ],
+      "actions": [
+        "chant",
+        "idle",
+        "march_slow",
+        "raise_torch"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/cloaked-cultist"
+    },
+    {
+      "actorId": "clock-gear",
+      "name": "Mechanical Gear",
+      "description": "A complex brass mechanical gear representing the intricate inner workings of a clock. It can spin_fast, spin_slow, or tick with rhythmic precision. This industrial component is vital for steampunk aesthetics, time-travel narratives, or showing the passage of hours in a workshop, emphasizing the relentless, grinding nature of passing time.",
+      "category": "prop",
+      "tags": [
+        "clock",
+        "gear",
+        "prop",
+        "props",
+        "silhouette",
+        "spin slow",
+        "spin fast",
+        "tick"
+      ],
+      "actions": [
+        "spin_fast",
+        "spin_slow",
+        "tick"
+      ],
+      "defaultAction": "spin_slow",
+      "version": 2,
+      "path": "actors/clock-gear"
+    },
+    {
+      "actorId": "cloud-fluffy",
+      "name": "Fluffy Cloud",
+      "description": "A soft, voluminous cumulus formation drifting across the horizon. This meteorological element adds depth to outdoor scenes, from sunny meadows to dramatic weather transitions. It supports bob, drift, and expand actions. Ideal for establishing a peaceful mood, a bright day, or a changing sky in landscape-focused storytelling or serene nature-based cinematography.",
+      "category": "effect",
+      "tags": [
+        "cloud",
+        "fluffy",
+        "effect",
+        "space",
+        "silhouette",
+        "drift",
+        "bob",
+        "expand"
+      ],
+      "actions": [
+        "bob",
+        "drift",
+        "expand"
+      ],
+      "defaultAction": "drift",
+      "version": 2,
+      "path": "actors/cloud-fluffy"
+    },
+    {
+      "actorId": "coder-laptop",
+      "name": "Developer / Hacker",
+      "description": "A focused developer or hacker hunched over a laptop, capturing the essence of modern digital work. Ideal for office, bedroom, or tech-noir settings. This character can idle_sit, stretch, think, or type, representing the intense concentration of a programmer or cyber-criminal working late into the night on complex software projects.",
+      "category": "character",
+      "tags": [
+        "coder",
+        "laptop",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle sit",
+        "type",
+        "think"
+      ],
+      "actions": [
+        "idle_sit",
+        "stretch",
+        "think",
+        "type"
+      ],
+      "defaultAction": "idle_sit",
+      "version": 2,
+      "path": "actors/coder-laptop"
+    },
+    {
+      "actorId": "comet-tail",
+      "name": "Comet with Glowing Tail",
+      "description": "A brilliant, icy celestial body streaking across the dark void with a trailing luminous wake. Synonymous with shooting stars or meteors, this space effect supports glide, pulse_tail, and streak actions. It is an iconic visual for cosmic events, omens in historical dramas, or high-stakes science fiction sequences set in deep space.",
+      "category": "effect",
+      "tags": [
+        "comet",
+        "tail",
+        "effect",
+        "space",
+        "silhouette",
+        "glide",
+        "pulse tail",
+        "streak"
+      ],
+      "actions": [
+        "glide",
+        "pulse_tail",
+        "streak"
+      ],
+      "defaultAction": "glide",
+      "version": 2,
+      "path": "actors/comet-tail"
+    },
+    {
+      "actorId": "constellation-star",
+      "name": "Glowing Star Burst",
+      "description": "A sparkling, multi-pointed stellar burst emitting a rhythmic light. This radiant celestial object is perfect for night skies, magical sequences, or cosmic mapping. It supports pulse, spin_slow, and twinkle actions. Use this to represent a distant sun, a guiding star, or a shimmering point of interest in any nocturnal or space-themed scene.",
+      "category": "effect",
+      "tags": [
+        "constellation",
+        "star",
+        "effect",
+        "space",
+        "silhouette",
+        "twinkle",
+        "spin slow",
+        "pulse"
+      ],
+      "actions": [
+        "pulse",
+        "spin_slow",
+        "twinkle"
+      ],
+      "defaultAction": "twinkle",
+      "version": 2,
+      "path": "actors/constellation-star"
+    },
+    {
+      "actorId": "construction-worker",
+      "name": "Construction Worker",
+      "description": "A rugged laborer wearing protective gear, essential for urban development or industrial scenes. This character can carry_beam, hammer, idle, walk, or wave. Whether building a skyscraper or working as a kisan on a rural project, this figure represents the grit and physical effort required in everyday hard-labor environments.",
+      "category": "character",
+      "tags": [
+        "construction",
+        "worker",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "hammer"
+      ],
+      "actions": [
+        "carry_beam",
+        "hammer",
+        "idle",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/construction-worker"
+    },
+    {
+      "actorId": "cowboy-gunslinger",
+      "name": "Cowboy",
+      "description": "A classic Western outlaw or sheriff wearing a wide-brimmed hat and holstered sidearm. This historical figure fits dusty frontier town narratives. The character can idle, quick_draw, run, tip_hat, or walk, embodying the tension and rugged individualism of the American Old West in a dry, sun-baked landscape or desert canyon.",
+      "category": "character",
+      "tags": [
+        "cowboy",
+        "gunslinger",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "idle",
+        "quick_draw",
+        "run",
+        "tip_hat",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/cowboy-gunslinger"
+    },
+    {
+      "actorId": "crab-side",
+      "name": "Crab",
+      "description": "A hard-shelled crustacean with prominent pincers and sideways movement. This sea creature can idle, scuttle_side, snap_claws, or wave_claw. Found on beaches, tide pools, or ocean floors, it is a classic coastal inhabitant, often used to add detail to maritime scenes, tropical shorelines, or underwater environments near the rocky coast.",
+      "category": "animal",
+      "tags": [
+        "crab",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle",
+        "scuttle side",
+        "snap claws"
+      ],
+      "actions": [
+        "idle",
+        "scuttle_side",
+        "snap_claws",
+        "wave_claw"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/crab-side"
+    },
+    {
+      "actorId": "crawling-horror",
+      "name": "Crawling Creature",
+      "description": "A grotesque, multi-limbed creature with a low-slung body and predatory posture. This nightmare-inducing monster is designed for horror or fantasy sequences. It can crawl_creep, pounce, rear_up, or scurry, moving with unsettling speed to terrorize victims in dark, claustrophobic environments like abandoned basements or deep, forgotten caves and tunnels.",
+      "category": "character",
+      "tags": [
+        "crawling",
+        "horror",
+        "character",
+        "silhouette",
+        "crawl creep",
+        "scurry",
+        "rear up"
+      ],
+      "actions": [
+        "crawl_creep",
+        "pounce",
+        "rear_up",
+        "scurry"
+      ],
+      "defaultAction": "crawl_creep",
+      "version": 2,
+      "path": "actors/crawling-horror"
+    },
+    {
+      "actorId": "crescent-moon",
+      "name": "Crescent Moon",
+      "description": "A slender, curved lunar phase glowing against the night sky. This iconic celestial body is essential for nocturnal settings, romantic scenes, or cultural storytelling involving the chand. It supports drift, glow_pulse, and rise actions. Its presence adds a serene, mysterious, or melancholic mood to any outdoor night sequence or fantasy world.",
+      "category": "effect",
+      "tags": [
+        "crescent",
+        "moon",
+        "effect",
+        "space",
+        "silhouette",
+        "glow pulse",
+        "drift",
+        "rise"
+      ],
+      "actions": [
+        "drift",
+        "glow_pulse",
+        "rise"
+      ],
+      "defaultAction": "glow_pulse",
+      "version": 2,
+      "path": "actors/crescent-moon"
+    },
+    {
+      "actorId": "crow-flying",
+      "name": "Crow",
+      "description": "A dark, intelligent scavenger bird with broad wings and a sharp beak. This avian can caw_perch, flap, glide, or hop_ground. Frequently seen in eerie graveyards, urban rooftops, or ominous forest settings, it is a classic omen in folklore, often used to signal mystery, change, or the presence of a dark, watchful observer.",
+      "category": "animal",
+      "tags": [
+        "crow",
+        "flying",
+        "animal",
+        "birds",
+        "silhouette",
+        "flap",
+        "glide",
+        "caw perch"
+      ],
+      "actions": [
+        "caw_perch",
+        "flap",
+        "glide",
+        "hop_ground"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/crow-flying"
+    },
+    {
+      "actorId": "cursed-doll",
+      "name": "Haunted Doll",
+      "description": "A small, uncanny toy with stiff joints and an unsettling, fixed expression. This horror-themed character is perfect for supernatural hauntings. It can idle_tilt, turn, walk_stiff, or wave_eerie, moving with a jerky, unnatural rhythm that creates immediate tension in a dark nursery or an abandoned, dusty attic full of forgotten secrets.",
+      "category": "character",
+      "tags": [
+        "cursed",
+        "doll",
+        "character",
+        "horror",
+        "silhouette",
+        "idle tilt",
+        "walk stiff",
+        "wave eerie"
+      ],
+      "actions": [
+        "idle_tilt",
+        "turn",
+        "walk_stiff",
+        "wave_eerie"
+      ],
+      "defaultAction": "idle_tilt",
+      "version": 2,
+      "path": "actors/cursed-doll"
+    },
+    {
+      "actorId": "desert-cactus",
+      "name": "Saguaro Cactus",
+      "description": "A tall, iconic saguaro cactus with thick, prickly arms reaching toward the sun. This succulent defines arid desert biomes and dry, sandy landscapes. It exhibits a heat shimmer, idle state, or slight sway, capturing the harsh, sun-drenched beauty of a vast, lonely, and scorching wilderness environment.",
+      "category": "nature",
+      "tags": [
+        "desert",
+        "cactus",
+        "nature",
+        "silhouette",
+        "idle",
+        "heat shimmer",
+        "slight sway"
+      ],
+      "actions": [
+        "heat_shimmer",
+        "idle",
+        "slight_sway"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/desert-cactus"
+    },
+    {
+      "actorId": "devotee-praying",
+      "name": "Praying Devotee",
+      "description": "A humble figure captured in a moment of deep spiritual connection. Often seen in a mandir or quiet sanctuary, this character can bow, kneel, pray, or stand_namaste. The posture is serene and respectful, reflecting a life of faith, meditation, and devotion within a peaceful, traditional, or culturally rich environment.",
+      "category": "character",
+      "tags": [
+        "devotee",
+        "praying",
+        "character",
+        "devotional",
+        "silhouette",
+        "pray",
+        "bow",
+        "kneel"
+      ],
+      "actions": [
+        "bow",
+        "kneel",
+        "pray",
+        "stand_namaste"
+      ],
+      "defaultAction": "pray",
+      "version": 2,
+      "path": "actors/devotee-praying"
+    },
+    {
+      "actorId": "dimetrodon-side",
+      "name": "Dimetrodon",
+      "description": "A prehistoric reptile featuring a large, iconic dorsal sail and a sprawling, lizard-like posture. This ancient creature is ideal for paleo-documentaries or swampy, humid ecosystems. It can bask in the sun, crawl across rocky terrain, remain idle, or snap its jaws at nearby threats in a primitive, reptilian display.",
+      "category": "animal",
+      "tags": [
+        "dimetrodon",
+        "animal",
+        "prehistoric",
+        "silhouette",
+        "idle",
+        "crawl",
+        "bask"
+      ],
+      "actions": [
+        "bask",
+        "crawl",
+        "idle",
+        "snap"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/dimetrodon-side"
+    },
+    {
+      "actorId": "donkey-side",
+      "name": "Donkey",
+      "description": "A sturdy, domestic beast of burden with long ears and a thick tail. Often found in rural farm settings or historical village scenes, this hardy animal is a classic kisan companion. It can bray loudly, remain idle, kick, trot, or walk steadily while carrying heavy loads across dusty paths.",
+      "category": "animal",
+      "tags": [
+        "donkey",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "walk",
+        "trot"
+      ],
+      "actions": [
+        "bray",
+        "idle",
+        "kick",
+        "trot",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/donkey-side"
+    },
+    {
+      "actorId": "dove-peace",
+      "name": "White Dove",
+      "description": "A delicate white bird representing tranquility and purity. Often featured in spiritual or romantic narratives, this avian is a symbol of shanti. It can flap its wings, glide through the air, hover momentarily, or soar high above, adding a serene and poetic atmosphere to any sky-focused cinematic sequence.",
+      "category": "animal",
+      "tags": [
+        "dove",
+        "peace",
+        "animal",
+        "birds",
+        "silhouette",
+        "flap",
+        "glide",
+        "soar"
+      ],
+      "actions": [
+        "flap",
+        "glide",
+        "hover",
+        "soar"
+      ],
+      "defaultAction": "soar",
+      "version": 2,
+      "path": "actors/dove-peace"
+    },
+    {
+      "actorId": "duck-side",
+      "name": "Duck",
+      "description": "A classic waterfowl with a rounded body, flat bill, and webbed feet. Frequently seen in ponds, lakes, or rural farmyards. This bird can flap its wings, quack, swim across the water, or waddle on land, providing a charming and authentic touch to pastoral scenes or tranquil, water-based landscapes.",
+      "category": "animal",
+      "tags": [
+        "duck",
+        "animal",
+        "birds",
+        "silhouette",
+        "swim",
+        "waddle",
+        "quack"
+      ],
+      "actions": [
+        "flap",
+        "quack",
+        "swim",
+        "waddle"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/duck-side"
+    },
+    {
+      "actorId": "early-woman-gatherer",
+      "name": "Prehistoric Gatherer",
+      "description": "A primitive human figure dressed in simple furs or natural fibers, embodying the dawn of civilization. This character can carry_basket, forage, idle, look_around, and walk. Essential for historical documentaries or prehistoric survival narratives, depicting the daily life of a dedicated kisan ancestor searching for food in ancient landscapes.",
+      "category": "character",
+      "tags": [
+        "early",
+        "woman",
+        "gatherer",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk"
+      ],
+      "actions": [
+        "carry_basket",
+        "forage",
+        "idle",
+        "look_around",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/early-woman-gatherer"
+    },
+    {
+      "actorId": "egyptian-worker",
+      "name": "Pyramid Builder",
+      "description": "A rugged laborer clad in simple linen, built for heavy manual tasks under the desert sun. This character can carry_block, idle, pull_rope, and walk. Essential for depicting the monumental construction of pyramids or temples, showcasing the tireless effort of ancient builders in historical dramas or educational historical content.",
+      "category": "character",
+      "tags": [
+        "egyptian",
+        "worker",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "pull rope"
+      ],
+      "actions": [
+        "carry_block",
+        "idle",
+        "pull_rope",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/egyptian-worker"
+    },
+    {
+      "actorId": "elderly-man",
+      "name": "Elderly Man with Cane",
+      "description": "A gentle, stooped grandfather figure leaning on a wooden cane, reflecting a lifetime of experience. This character can idle, point, sit, walk_slow, and wave. Ideal for heartwarming everyday scenes, family dramas, or village life narratives, capturing the quiet dignity of an elder passing time in a peaceful home setting.",
+      "category": "character",
+      "tags": [
+        "elderly",
+        "man",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk slow",
+        "wave"
+      ],
+      "actions": [
+        "idle",
+        "point",
+        "sit",
+        "walk_slow",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/elderly-man"
+    },
+    {
+      "actorId": "elderly-woman",
+      "name": "Elderly Woman",
+      "description": "A kind, graceful grandmother figure with a modest appearance, often seen in domestic or community settings. This character can idle, nod, sit, walk_slow, and wave. Perfect for nostalgic storytelling, intergenerational family dramas, or village life scenes, evoking the warmth and wisdom of a matriarch in her twilight years.",
+      "category": "character",
+      "tags": [
+        "elderly",
+        "woman",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk slow",
+        "wave"
+      ],
+      "actions": [
+        "idle",
+        "nod",
+        "sit",
+        "walk_slow",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/elderly-woman"
+    },
+    {
+      "actorId": "envelope-letter",
+      "name": "Sealed Letter",
+      "description": "A sealed paper envelope, perhaps containing a secret message or a long-awaited invitation. It can float_bob, flutter, or open_flap to reveal its contents. This classic prop is essential for mystery, romance, or historical dramas, representing communication, hidden truths, or the arrival of life-changing news delivered by a messenger.",
+      "category": "prop",
+      "tags": [
+        "envelope",
+        "letter",
+        "prop",
+        "props",
+        "silhouette",
+        "float bob",
+        "flutter",
+        "open flap"
+      ],
+      "actions": [
+        "float_bob",
+        "flutter",
+        "open_flap"
+      ],
+      "defaultAction": "float_bob",
+      "version": 2,
+      "path": "actors/envelope-letter"
+    },
+    {
+      "actorId": "explorer-compass",
+      "name": "Victorian Explorer",
+      "description": "A Victorian-era adventurer dressed in rugged field gear, equipped with a classic pith helmet and map. This character can idle, point, raise_lantern, and walk. Ideal for historical expeditions, colonial-era discovery narratives, or steampunk adventures where a brave soul navigates uncharted territories using primitive tools and an inquisitive spirit.",
+      "category": "character",
+      "tags": [
+        "explorer",
+        "compass",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "point"
+      ],
+      "actions": [
+        "idle",
+        "point",
+        "raise_lantern",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/explorer-compass"
+    },
+    {
+      "actorId": "factory-smokestack",
+      "name": "Industrial Factory",
+      "description": "A gritty industrial complex featuring tall chimneys and heavy machinery. This site of labor can remain static, emit a thick smoke_billow, or release a sudden steam_puff. Essential for depicting the dawn of the industrial age, urban decay, or the relentless, smog-filled atmosphere of a busy, hard-working manufacturing district.",
+      "category": "building",
+      "tags": [
+        "factory",
+        "smokestack",
+        "building",
+        "buildings",
+        "silhouette",
+        "smoke billow",
+        "steam puff",
+        "static"
+      ],
+      "actions": [
+        "smoke_billow",
+        "static",
+        "steam_puff"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/factory-smokestack"
+    },
+    {
+      "actorId": "fallen-log",
+      "name": "Hollow Forest Log",
+      "description": "A decaying, moss-covered hollow tree trunk lying horizontally on the forest floor. This weathered wood provides a home for fungi and insects in damp, ancient woodlands. It stays static or features a moss sway, serving as a rustic, grounded detail for deep forest trails and overgrown, natural pathways.",
+      "category": "nature",
+      "tags": [
+        "fallen",
+        "log",
+        "nature",
+        "silhouette",
+        "static",
+        "moss sway"
+      ],
+      "actions": [
+        "moss_sway",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/fallen-log"
+    },
+    {
+      "actorId": "farm-tractor",
+      "name": "Farm Tractor",
+      "description": "A rugged, heavy-duty agricultural machine with large rear tires and a sturdy chassis. Essential for rural kisan life and field work. It can sit in an idle state, perform a steady chug_drive through muddy fields, or release a puff_smoke from its exhaust pipe while working on a farm or harvest.",
+      "category": "vehicle",
+      "tags": [
+        "farm",
+        "tractor",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "chug drive",
+        "puff smoke"
+      ],
+      "actions": [
+        "chug_drive",
+        "idle",
+        "puff_smoke"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/farm-tractor"
+    },
+    {
+      "actorId": "farmer-side",
+      "name": "Farmer with Straw Hat",
+      "description": "A hardworking agriculturalist wearing a wide-brimmed straw hat, representing the backbone of rural society. This character can dig, idle, sow, walk, and wave. Perfect for pastoral settings, agrarian lifestyle documentaries, or village life dramas, capturing the essential labor of a kisan tending to his fields under the morning sun.",
+      "category": "character",
+      "tags": [
+        "farmer",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "dig"
+      ],
+      "actions": [
+        "dig",
+        "idle",
+        "sow",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/farmer-side"
+    },
+    {
+      "actorId": "fern-plant",
+      "name": "Forest Fern",
+      "description": "A lush, prehistoric-looking plant with delicate, feathery fronds radiating from a central base. This forest fern thrives in damp, shaded woodland floors. It reacts with an idle breeze or rustle, adding vibrant, organic detail to jungle scenes, fairy-tale glades, or moist, hidden, and verdant forest undergrowth.",
+      "category": "nature",
+      "tags": [
+        "fern",
+        "plant",
+        "nature",
+        "silhouette",
+        "idle breeze",
+        "rustle"
+      ],
+      "actions": [
+        "idle_breeze",
+        "rustle"
+      ],
+      "defaultAction": "idle_breeze",
+      "version": 2,
+      "path": "actors/fern-plant"
+    },
+    {
+      "actorId": "firefly-bug",
+      "name": "Firefly",
+      "description": "A tiny, bioluminescent insect with delicate wings and a glowing abdomen. Often called a lightning bug, this creature adds a magical, nocturnal touch to forest scenes. It can dart through the dark, float gently between trees, or emit a rhythmic glow_pulse, perfect for capturing the wonder of a quiet summer night.",
+      "category": "animal",
+      "tags": [
+        "firefly",
+        "bug",
+        "animal",
+        "insects",
+        "silhouette",
+        "float",
+        "glow pulse",
+        "dart"
+      ],
+      "actions": [
+        "dart",
+        "float",
+        "glow_pulse"
+      ],
+      "defaultAction": "float",
+      "version": 2,
+      "path": "actors/firefly-bug"
+    },
+    {
+      "actorId": "frog-side",
+      "name": "Frog",
+      "description": "A small, moist-skinned amphibian with powerful hind legs for jumping. Often associated with ponds, swamps, or rainy village scenes, this creature can hop across lily pads, swim underwater, idle_croak in the evening, or use a tongue_snap to catch insects. It is a classic symbol of marshy, humid ecosystems.",
+      "category": "animal",
+      "tags": [
+        "frog",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle croak",
+        "hop",
+        "swim"
+      ],
+      "actions": [
+        "hop",
+        "idle_croak",
+        "swim",
+        "tongue_snap"
+      ],
+      "defaultAction": "swim",
+      "version": 2,
+      "path": "actors/frog-side"
+    },
+    {
+      "actorId": "gecko-side",
+      "name": "Gecko",
+      "description": "A nimble, lizard-like reptile with sticky toe pads and a long, slender tail. Perfect for tropical or desert environments, this creature can climb vertical surfaces, scurry across walls, jump between branches, or remain perfectly idle. It is a quiet, observant dweller often found in warm, sun-drenched stone ruins or homes.",
+      "category": "animal",
+      "tags": [
+        "gecko",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle",
+        "scurry",
+        "climb"
+      ],
+      "actions": [
+        "climb",
+        "idle",
+        "jump",
+        "scurry"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/gecko-side"
+    },
+    {
+      "actorId": "goblin-sneaky",
+      "name": "Goblin",
+      "description": "A small, hunched creature with pointed ears and a mischievous, hunched gait. This sneaky scavenger is typical of dark fantasy forests or dungeon caves. It can cackle, idle, jump, scurry, or sneak. A classic pest or monster, often found in groups, reflecting the archetype of a cave-dwelling imp, gremlin, or troll.",
+      "category": "character",
+      "tags": [
+        "goblin",
+        "sneaky",
+        "character",
+        "horror",
+        "silhouette",
+        "idle",
+        "sneak",
+        "scurry"
+      ],
+      "actions": [
+        "cackle",
+        "idle",
+        "jump",
+        "scurry",
+        "sneak"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/goblin-sneaky"
+    },
+    {
+      "actorId": "grasshopper-side",
+      "name": "Grasshopper",
+      "description": "A small, jumping insect with long hind legs and textured wings, often found in fields and meadows. This creature can walk through tall grass, remain idle, or perform a big_jump to escape predators. It is a classic sound and sight of summer, representing agricultural life and vibrant, sun-drenched outdoor scenes.",
+      "category": "animal",
+      "tags": [
+        "grasshopper",
+        "animal",
+        "insects",
+        "silhouette",
+        "idle",
+        "walk",
+        "big jump"
+      ],
+      "actions": [
+        "big_jump",
+        "idle",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/grasshopper-side"
+    },
+    {
+      "actorId": "graveyard-gate",
+      "name": "Wrought-Iron Gate",
+      "description": "A heavy, rusted wrought-iron portal featuring intricate metalwork and pointed finials. Perfect for spooky cemetery scenes or haunted mansion entrances. This barrier can creak_open to reveal hidden paths, remain static for ominous atmosphere, or sway_wind during stormy nights. It evokes a chilling, gothic aesthetic for any eerie graveyard setting.",
+      "category": "building",
+      "tags": [
+        "graveyard",
+        "gate",
+        "building",
+        "buildings",
+        "silhouette",
+        "creak open",
+        "sway wind",
+        "static"
+      ],
+      "actions": [
+        "creak_open",
+        "static",
+        "sway_wind"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/graveyard-gate"
+    },
+    {
+      "actorId": "greek-philosopher",
+      "name": "Greek Philosopher",
+      "description": "An elderly scholar wearing traditional robes and a mantle, carrying a scroll. This historical figure embodies wisdom and ancient academia, often seen in a stoic, contemplative pose. He can explain, hold_scroll, idle, think, or walk. A quintessential representation of a sage, thinker, or academic from classical antiquity, perfect for historical scenes.",
+      "category": "character",
+      "tags": [
+        "greek",
+        "philosopher",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "think"
+      ],
+      "actions": [
+        "explain",
+        "hold_scroll",
+        "idle",
+        "think",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/greek-philosopher"
+    },
+    {
+      "actorId": "haloed-prophet",
+      "name": "Haloed Prophet / Saint",
+      "description": "A serene, saintly figure adorned with a glowing halo and holding a staff. This devotional character radiates peace and holiness, typical of religious art or historical epics. He can bless, idle, raise_staff, or walk. Often associated with a rishi or holy man, this figure represents divine guidance and spiritual authority.",
+      "category": "character",
+      "tags": [
+        "haloed",
+        "prophet",
+        "character",
+        "devotional",
+        "silhouette",
+        "idle",
+        "walk",
+        "raise staff"
+      ],
+      "actions": [
+        "bless",
+        "idle",
+        "raise_staff",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/haloed-prophet"
+    },
+    {
+      "actorId": "hanging-lantern",
+      "name": "Oil Lantern",
+      "description": "A rustic oil lantern suspended by a chain, casting a warm, flickering glow. It can flare, flicker, or swing_slow in the dark. A quintessential light source for medieval streets, haunted graveyards, or cozy porches, it creates a moody, atmospheric ambiance perfect for nocturnal scenes and mysterious, shadowy evening storytelling.",
+      "category": "prop",
+      "tags": [
+        "hanging",
+        "lantern",
+        "prop",
+        "props",
+        "silhouette",
+        "swing slow",
+        "flicker",
+        "flare"
+      ],
+      "actions": [
+        "flare",
+        "flicker",
+        "swing_slow"
+      ],
+      "defaultAction": "swing_slow",
+      "version": 2,
+      "path": "actors/hanging-lantern"
+    },
+    {
+      "actorId": "hawk-side",
+      "name": "Hawk",
+      "description": "A sharp-eyed bird of prey with broad wings and a hooked beak, soaring high above the landscape. This avian hunter can flap its wings, hover in the breeze, soar gracefully, or dive at high speeds to catch prey. It is a symbol of keen vision and freedom in rugged, mountainous wilderness.",
+      "category": "animal",
+      "tags": [
+        "hawk",
+        "animal",
+        "birds",
+        "silhouette",
+        "soar",
+        "flap",
+        "dive"
+      ],
+      "actions": [
+        "dive",
+        "flap",
+        "hover",
+        "soar"
+      ],
+      "defaultAction": "soar",
+      "version": 2,
+      "path": "actors/hawk-side"
+    },
+    {
+      "actorId": "hedgehog-side",
+      "name": "Hedgehog",
+      "description": "A small, spiny mammal with a rounded body and short legs. This prickly creature is perfect for garden scenes or forest floor environments. It can sniff the air, waddle across paths, or curl up into a protective ball when threatened. Often seen in rural folklore as a shy, nocturnal woodland dweller.",
+      "category": "animal",
+      "tags": [
+        "hedgehog",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "waddle",
+        "curl up"
+      ],
+      "actions": [
+        "curl_up",
+        "idle",
+        "sniff",
+        "waddle"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/hedgehog-side"
+    },
+    {
+      "actorId": "hen-pecking",
+      "name": "Hen",
+      "description": "A domestic fowl with rounded plumage, a small comb, and sturdy legs. This bird is essential for farmyard settings, village life, or kisan homesteads. It can walk through dirt, peck at grains, flap its wings, or remain idle. A classic symbol of rural simplicity, often found scratching the earth for food.",
+      "category": "animal",
+      "tags": [
+        "hen",
+        "pecking",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "actions": [
+        "flap",
+        "idle",
+        "peck",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/hen-pecking"
+    },
+    {
+      "actorId": "hiker-backpack",
+      "name": "Mountain Hiker with Poles",
+      "description": "An adventurous explorer equipped with a sturdy backpack and trekking poles. Dressed in modern outdoor gear, this character is ready for mountain trails or wilderness treks. They can climb, idle, look_far, rest, or walk. A relatable figure for travel, nature documentaries, or outdoor survival stories, embodying the spirit of a kisan or wanderer.",
+      "category": "character",
+      "tags": [
+        "hiker",
+        "backpack",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "climb"
+      ],
+      "actions": [
+        "climb",
+        "idle",
+        "look_far",
+        "rest",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/hiker-backpack"
+    },
+    {
+      "actorId": "honeybee-side",
+      "name": "Honeybee",
+      "description": "A small, fuzzy flying insect with distinct yellow and black stripes and delicate wings. Essential for meadows, gardens, or floral pollination scenes. This worker bee can hover_buzz, fly through the air, or bob near blossoms. A vital part of nature, representing industrious activity in sunny, blooming, and vibrant outdoor landscapes.",
+      "category": "animal",
+      "tags": [
+        "honeybee",
+        "animal",
+        "insects",
+        "silhouette",
+        "hover buzz",
+        "fly",
+        "bob"
+      ],
+      "actions": [
+        "bob",
+        "fly",
+        "hover_buzz"
+      ],
+      "defaultAction": "hover_buzz",
+      "version": 2,
+      "path": "actors/honeybee-side"
+    },
+    {
+      "actorId": "human_man",
+      "name": "Default Human",
+      "description": "A generic adult male figure standing upright with neutral posture. This standard human model is versatile for background crowds or everyday storytelling. The character can wave to greet others, making it a foundational element for modern, historical, or urban scenes requiring a simple, recognizable person in a natural standing orientation.",
+      "category": "character",
+      "tags": [
+        "human",
+        "man"
+      ],
+      "actions": [
+        "wave"
+      ],
+      "defaultAction": "wave",
+      "version": 3,
+      "path": "actors/human_man"
+    },
+    {
+      "actorId": "hummingbird-hover",
+      "name": "Hummingbird",
+      "description": "A tiny, iridescent bird with rapid wing beats and a long, slender beak. Perfect for vibrant garden scenes, tropical biomes, or close-up nature shots. It can hover_fast, dart between flowers, or sip nectar. Its frantic energy and metallic sheen make it an iconic, jewel-like visitor in lush, colorful, and sun-drenched floral environments.",
+      "category": "animal",
+      "tags": [
+        "hummingbird",
+        "hover",
+        "animal",
+        "birds",
+        "silhouette",
+        "hover fast",
+        "dart",
+        "sip"
+      ],
+      "actions": [
+        "dart",
+        "hover_fast",
+        "sip"
+      ],
+      "defaultAction": "hover_fast",
+      "version": 2,
+      "path": "actors/hummingbird-hover"
+    },
+    {
+      "actorId": "hyena-side",
+      "name": "Hyena",
+      "description": "A wild scavenger with a sloping back, coarse fur, and powerful jaws. Known for its distinct loping gait, this predator is a staple of African savanna nights. It can idle, lope, run, or snarl. Often associated with eerie, dark, or tense wilderness encounters, it embodies the cunning and resilience of desert survivors.",
+      "category": "animal",
+      "tags": [
+        "hyena",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "lope",
+        "run"
+      ],
+      "actions": [
+        "idle",
+        "lope",
+        "run",
+        "snarl"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/hyena-side"
+    },
+    {
+      "actorId": "ivy-vine",
+      "name": "Hanging Vine",
+      "description": "A trailing, leafy green climbing plant that hangs gracefully from walls or branches. These vines add a wild, overgrown aesthetic to ruins, old stone buildings, or dense forest canopies. They perform a sway slow or swing motion, ideal for creating a sense of age, neglect, or natural, untamed beauty.",
+      "category": "nature",
+      "tags": [
+        "ivy",
+        "vine",
+        "nature",
+        "silhouette",
+        "sway slow",
+        "swing"
+      ],
+      "actions": [
+        "sway_slow",
+        "swing"
+      ],
+      "defaultAction": "sway_slow",
+      "version": 2,
+      "path": "actors/ivy-vine"
+    },
+    {
+      "actorId": "jackal-side",
+      "name": "Jackal",
+      "description": "A slender, agile wild canine with pointed ears and a bushy tail. Frequently featured in fables and jungle tales as a clever, opportunistic scavenger. It can trot, run, idle, or howl at the moon. Often referred to as a gidar, it is a classic inhabitant of scrublands, dry forests, and nocturnal wilderness settings.",
+      "category": "animal",
+      "tags": [
+        "jackal",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "trot",
+        "run"
+      ],
+      "actions": [
+        "howl",
+        "idle",
+        "run",
+        "trot"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/jackal-side"
+    },
+    {
+      "actorId": "jaguar-side",
+      "name": "Jaguar",
+      "description": "A powerful, spotted big cat with a muscular frame and a broad head. The apex predator of dense rainforests and jungle biomes. It can prowl silently, run, idle, or roar. This elusive hunter is a symbol of raw jungle strength, often depicted stalking through dark, humid, and mysterious tropical foliage with intense focus.",
+      "category": "animal",
+      "tags": [
+        "jaguar",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "prowl",
+        "run"
+      ],
+      "actions": [
+        "idle",
+        "prowl",
+        "roar",
+        "run"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/jaguar-side"
+    },
+    {
+      "actorId": "judge-robe",
+      "name": "Judge with Gavel",
+      "description": "A dignified authority figure draped in heavy judicial robes, holding a wooden gavel. Often seen in courtroom dramas or legal proceedings, this character can nod, raise, or strike the gavel to command order. Represents a formal magistrate or legal official, essential for scenes involving justice, trials, or bureaucratic power dynamics.",
+      "category": "character",
+      "tags": [
+        "judge",
+        "robe",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "raise gavel",
+        "strike gavel"
+      ],
+      "actions": [
+        "idle",
+        "nod",
+        "raise_gavel",
+        "strike_gavel"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/judge-robe"
+    },
+    {
+      "actorId": "kangaroo-hop",
+      "name": "Kangaroo",
+      "description": "A large marsupial with powerful hind legs, a thick tail for balance, and a pouch. Iconic to the Australian outback. This animal can hop, sprint_hop, box, or stand idle. A unique, bipedal creature that represents the vast, arid landscapes of the southern hemisphere, often seen moving with rhythmic, high-energy leaps across open plains.",
+      "category": "animal",
+      "tags": [
+        "kangaroo",
+        "hop",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "sprint hop"
+      ],
+      "actions": [
+        "box",
+        "hop",
+        "idle",
+        "sprint_hop"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/kangaroo-hop"
+    },
+    {
+      "actorId": "lantern-keeper",
+      "name": "Creepy Lantern Keeper",
+      "description": "A hunched, eerie figure carrying a glowing lantern, perfect for horror, gothic, or dark fantasy settings. With a distinct walk limp and the ability to point or swing lantern, this mysterious watchman evokes a sense of dread or suspense while navigating foggy, dimly lit environments or haunted, ancient village pathways.",
+      "category": "character",
+      "tags": [
+        "lantern",
+        "keeper",
+        "character",
+        "horror",
+        "silhouette",
+        "idle",
+        "walk limp",
+        "swing lantern"
+      ],
+      "actions": [
+        "idle",
+        "point",
+        "swing_lantern",
+        "walk_limp"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/lantern-keeper"
+    },
+    {
+      "actorId": "lightning-bolt",
+      "name": "Lightning Bolt",
+      "description": "A jagged, high-voltage electrical discharge featuring a brilliant core and radiating light. Used for stormy weather, magical strikes, or sudden supernatural power. This intense atmospheric phenomenon can flicker, pulse, or strike with lethal speed, evoking the raw energy of a celestial vajra or a sudden, terrifying bolt from the heavens.",
+      "category": "effect",
+      "tags": [
+        "lightning",
+        "bolt",
+        "effect",
+        "space",
+        "silhouette",
+        "strike",
+        "flicker",
+        "pulse"
+      ],
+      "actions": [
+        "flicker",
+        "pulse",
+        "strike"
+      ],
+      "defaultAction": "strike",
+      "version": 2,
+      "path": "actors/lightning-bolt"
+    },
+    {
+      "actorId": "lizard-side",
+      "name": "Monitor Lizard",
+      "description": "A scaly monitor lizard with a long, thick tail and low-slung body. This reptile can climb, flick_tongue, idle, or scurry across rocky terrain. Often associated with tropical or desert biomes, it is a cold-blooded creature that adds authentic detail to nature scenes, sometimes referred to as a small saanp-like crawler.",
+      "category": "animal",
+      "tags": [
+        "lizard",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle",
+        "scurry",
+        "flick tongue"
+      ],
+      "actions": [
+        "climb",
+        "flick_tongue",
+        "idle",
+        "scurry"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/lizard-side"
+    },
+    {
+      "actorId": "log-cabin",
+      "name": "Forest Log Cabin",
+      "description": "A rustic, hand-hewn wooden dwelling with a shingled roof and stone chimney. This cozy forest retreat features chimney_smoke rising into the trees and a warm lantern_flicker inside. It is the quintessential home for mountain explorers, wilderness survival stories, or quiet, isolated woodland life far from modern civilization.",
+      "category": "building",
+      "tags": [
+        "log",
+        "cabin",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "chimney smoke",
+        "lantern flicker"
+      ],
+      "actions": [
+        "chimney_smoke",
+        "lantern_flicker",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/log-cabin"
+    },
+    {
+      "actorId": "mechanic-wrench",
+      "name": "Mechanic with Wrench",
+      "description": "A hardworking laborer dressed in rugged attire, equipped with a handheld wrench. This everyday character can turn wrench or wipe brow, perfect for workshop, garage, or industrial scenes. Represents a skilled kisan or technician fixing machinery, adding authentic grit and realism to modern-day settings or blue-collar narrative environments.",
+      "category": "character",
+      "tags": [
+        "mechanic",
+        "wrench",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "turn wrench"
+      ],
+      "actions": [
+        "idle",
+        "turn_wrench",
+        "walk",
+        "wipe_brow"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/mechanic-wrench"
+    },
+    {
+      "actorId": "medieval-archer",
+      "name": "Longbow Archer",
+      "description": "A focused marksman equipped with a longbow, dressed in historical leather gear. This archer can aim bow or shoot arrow, capturing the tension of a medieval siege or forest hunt. Essential for historical war dramas, fantasy adventures, or castle defense scenes where precision and ranged combat are critical narrative elements.",
+      "category": "character",
+      "tags": [
+        "medieval",
+        "archer",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "aim bow"
+      ],
+      "actions": [
+        "aim_bow",
+        "idle",
+        "shoot_arrow",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/medieval-archer"
+    },
+    {
+      "actorId": "medieval-peasant",
+      "name": "Peasant with Lantern",
+      "description": "A humble villager carrying a lantern, dressed in simple period-appropriate clothing. This character can carry hay, run, or walk, reflecting the daily life of a commoner in a medieval setting. Ideal for village scenes, night-time exploration, or historical dramas depicting the struggles and routines of the working class.",
+      "category": "character",
+      "tags": [
+        "medieval",
+        "peasant",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "carry_hay",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/medieval-peasant"
+    },
+    {
+      "actorId": "mermaid-swimming",
+      "name": "Mermaid",
+      "description": "A graceful aquatic being with a long, flowing tail and fin, gliding through underwater environments. This mythical creature can dive, float, or swim, bringing oceanic fantasy to life. Perfect for deep-sea adventures, marine folklore, or magical tales, capturing the fluid beauty of a legendary siren or sea-dwelling spirit.",
+      "category": "character",
+      "tags": [
+        "mermaid",
+        "swimming",
+        "character",
+        "devotional",
+        "silhouette",
+        "float",
+        "swim",
+        "wave"
+      ],
+      "actions": [
+        "dive",
+        "float",
+        "swim",
+        "wave"
+      ],
+      "defaultAction": "swim",
+      "version": 2,
+      "path": "actors/mermaid-swimming"
+    },
+    {
+      "actorId": "microscope-lab",
+      "name": "Lab Microscope",
+      "description": "A precise scientific instrument with adjustable lenses and a sturdy metal frame, essential for modern research or detective investigations. It allows for detailed focus adjust actions to examine specimens. This clinical tool is a staple in laboratories, medical thrillers, or high-stakes science fiction scenes requiring intense, quiet discovery.",
+      "category": "prop",
+      "tags": [
+        "microscope",
+        "lab",
+        "prop",
+        "props",
+        "silhouette",
+        "idle",
+        "focus adjust",
+        "glow"
+      ],
+      "actions": [
+        "focus_adjust",
+        "glow",
+        "idle"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/microscope-lab"
+    },
+    {
+      "actorId": "monk-walking",
+      "name": "Saffron Monk / Bhikshu",
+      "description": "A peaceful bhikshu dressed in traditional saffron robes, moving with a calm, deliberate gait. This spiritual practitioner can bow or pray, embodying humility and devotion. Often seen in monastery or forest settings, this character represents a serene seeker of truth, perfect for narratives centered on meditation, wisdom, and inner peace.",
+      "category": "character",
+      "tags": [
+        "monk",
+        "walking",
+        "character",
+        "devotional",
+        "silhouette",
+        "idle",
+        "walk calm",
+        "bow"
+      ],
+      "actions": [
+        "bow",
+        "idle",
+        "pray",
+        "walk_calm"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/monk-walking"
+    },
+    {
+      "actorId": "mosquito-side",
+      "name": "Mosquito",
+      "description": "A tiny, buzzing insect with delicate wings and a slender abdomen. This pest can dart, hover_buzz, or swoop. Often associated with humid evenings or swampy biomes, it is a common nuisance in nature. Its erratic movement adds realism to outdoor scenes, representing the persistent, small-scale challenges of the wild.",
+      "category": "animal",
+      "tags": [
+        "mosquito",
+        "animal",
+        "insects",
+        "silhouette",
+        "hover buzz",
+        "dart",
+        "swoop"
+      ],
+      "actions": [
+        "dart",
+        "hover_buzz",
+        "swoop"
+      ],
+      "defaultAction": "hover_buzz",
+      "version": 2,
+      "path": "actors/mosquito-side"
+    },
+    {
+      "actorId": "moth-night",
+      "name": "Night Moth",
+      "description": "A nocturnal insect with broad, dusty wings and a fuzzy thorax. This creature can circle_lamp, flutter, or glide through the darkness. Often seen near light sources at night, it is a quintessential inhabitant of haunted graveyards or quiet evening settings, adding a mysterious, ethereal quality to night-time storytelling.",
+      "category": "animal",
+      "tags": [
+        "moth",
+        "night",
+        "animal",
+        "insects",
+        "silhouette",
+        "flutter",
+        "circle lamp",
+        "glide"
+      ],
+      "actions": [
+        "circle_lamp",
+        "flutter",
+        "glide"
+      ],
+      "defaultAction": "flutter",
+      "version": 2,
+      "path": "actors/moth-night"
+    },
+    {
+      "actorId": "mouse-tiny",
+      "name": "Field Mouse",
+      "description": "A small, timid rodent with a thin tail, rounded ears, and a twitching nose. This field mouse can hop, idle, scurry, or sniff. Often found in domestic or rural settings, it is a humble creature that brings life to village life or forest floor scenes, representing the smallest, overlooked wildlife.",
+      "category": "animal",
+      "tags": [
+        "mouse",
+        "tiny",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "scurry",
+        "sniff"
+      ],
+      "actions": [
+        "hop",
+        "idle",
+        "scurry",
+        "sniff"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/mouse-tiny"
+    },
+    {
+      "actorId": "mummy-wrapped",
+      "name": "Egyptian Mummy",
+      "description": "An ancient, linen-swathed figure evoking classic horror and tomb-raiding adventures. This undead entity features a tattered, bandaged physique with a stiff, unnatural posture. Perfect for desert excavations or cursed crypts, it can fall, idle, reach out, or shamble forward like a restless bhoot seeking to haunt the living.",
+      "category": "character",
+      "tags": [
+        "mummy",
+        "wrapped",
+        "character",
+        "horror",
+        "silhouette",
+        "idle",
+        "shamble",
+        "reach"
+      ],
+      "actions": [
+        "fall",
+        "idle",
+        "reach",
+        "shamble"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/mummy-wrapped"
+    },
+    {
+      "actorId": "mushroom-cluster",
+      "name": "Forest Mushrooms",
+      "description": "A dense, organic grouping of forest fungi with rounded caps and thick stalks. Often found in damp, shaded woodland biomes, these mushrooms can bob gently or release a mystical spore_pulse. Ideal for fairy-tale settings, dark fantasy undergrowth, or macro-cinematography of the forest floor where hidden, magical life thrives in the shadows.",
+      "category": "nature",
+      "tags": [
+        "mushroom",
+        "cluster",
+        "nature",
+        "silhouette",
+        "idle",
+        "spore pulse",
+        "bob"
+      ],
+      "actions": [
+        "bob",
+        "idle",
+        "spore_pulse"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/mushroom-cluster"
+    },
+    {
+      "actorId": "news-reporter",
+      "name": "Reporter with Mic",
+      "description": "A professional broadcast journalist holding a handheld microphone, dressed in sharp business attire. This character is essential for media scenes, press conferences, or breaking news reports. The reporter can idle, point toward events, speak_mic to deliver headlines, or walk through a busy city street to cover the latest story.",
+      "category": "character",
+      "tags": [
+        "news",
+        "reporter",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "speak mic"
+      ],
+      "actions": [
+        "idle",
+        "point",
+        "speak_mic",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/news-reporter"
+    },
+    {
+      "actorId": "nurse-side",
+      "name": "Nurse",
+      "description": "A dedicated healthcare professional wearing a crisp medical uniform and cap. This character represents compassion and clinical care in hospital wards or emergency clinics. The nurse can carry medical supplies, idle at a station, run to assist patients, walk down corridors, or wave to offer comfort to those in need.",
+      "category": "character",
+      "tags": [
+        "nurse",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "carry",
+        "idle",
+        "run",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/nurse-side"
+    },
+    {
+      "actorId": "open-book",
+      "name": "Open Book / Tome",
+      "description": "A weathered tome with thick, parchment pages spread wide, containing ancient spells or forgotten history. It can float bob, perform a page flip, or emit a soft glow pulse. Often found in libraries, studies, or held by a scholarly rishi, this prop represents the weight of accumulated human knowledge.",
+      "category": "prop",
+      "tags": [
+        "open",
+        "book",
+        "prop",
+        "props",
+        "silhouette",
+        "page flip",
+        "float bob",
+        "glow pulse"
+      ],
+      "actions": [
+        "float_bob",
+        "glow_pulse",
+        "page_flip"
+      ],
+      "defaultAction": "float_bob",
+      "version": 2,
+      "path": "actors/open-book"
+    },
+    {
+      "actorId": "ostrich-run",
+      "name": "Ostrich",
+      "description": "A flightless, long-necked desert bird with powerful legs designed for high-speed travel. This tall avian, known as a ratite, thrives in savanna landscapes. It can idle, peck, sprint, or walk with rhythmic grace. A classic symbol of the wild plains, frequently appearing in nature films or rustic rural storytelling.",
+      "category": "animal",
+      "tags": [
+        "ostrich",
+        "run",
+        "animal",
+        "birds",
+        "silhouette",
+        "idle",
+        "walk",
+        "sprint"
+      ],
+      "actions": [
+        "idle",
+        "peck",
+        "sprint",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/ostrich-run"
+    },
+    {
+      "actorId": "parasaurolophus-side",
+      "name": "Parasaurolophus",
+      "description": "A prehistoric herbivore recognized by the long, tubular crest extending from the back of its skull. This dinosaur, often found in lush Cretaceous landscapes, can call, idle, run, or walk. It is a staple for paleontological scenes, evoking the ancient majesty of a world long before human history.",
+      "category": "animal",
+      "tags": [
+        "parasaurolophus",
+        "animal",
+        "prehistoric",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "call",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/parasaurolophus-side"
+    },
+    {
+      "actorId": "parrot-side",
+      "name": "Parrot",
+      "description": "A vibrant, intelligent tropical bird with a curved beak and colorful plumage. Often found in rainforests or as a companion in pirate lore, this avian can flap, fly, perch_idle, or squawk. Its lively presence brings energy to jungle expeditions, island settings, or colorful, exotic village market scenes.",
+      "category": "animal",
+      "tags": [
+        "parrot",
+        "animal",
+        "birds",
+        "silhouette",
+        "perch idle",
+        "squawk",
+        "flap"
+      ],
+      "actions": [
+        "flap",
+        "fly",
+        "perch_idle",
+        "squawk"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/parrot-side"
+    },
+    {
+      "actorId": "pelican-side",
+      "name": "Pelican",
+      "description": "A large water bird with a distinctive throat pouch used for catching fish. Often seen near coastal harbors or lakes, this avian can dive, flap, glide, or scoop prey from the water. Its unique anatomy makes it a recognizable fixture in maritime environments, fishing village scenes, or serene coastal landscapes.",
+      "category": "animal",
+      "tags": [
+        "pelican",
+        "animal",
+        "birds",
+        "silhouette",
+        "glide",
+        "flap",
+        "dive"
+      ],
+      "actions": [
+        "dive",
+        "flap",
+        "glide",
+        "scoop"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/pelican-side"
+    },
+    {
+      "actorId": "penguin-waddle",
+      "name": "Penguin",
+      "description": "A flightless, aquatic bird with a tuxedo-like appearance, perfectly adapted for icy Antarctic biomes. This charming creature can belly_slide, flap, idle, swim, or waddle across frozen terrain. It is a beloved subject for polar adventures, winter-themed stories, and heartwarming wildlife documentaries set in the coldest regions of Earth.",
+      "category": "animal",
+      "tags": [
+        "penguin",
+        "waddle",
+        "animal",
+        "birds",
+        "silhouette",
+        "idle",
+        "belly slide"
+      ],
+      "actions": [
+        "belly_slide",
+        "flap",
+        "idle",
+        "swim",
+        "waddle"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/penguin-waddle"
+    },
+    {
+      "actorId": "phoenix-bird",
+      "name": "Mythical Phoenix",
+      "description": "A legendary firebird with radiant plumage and a long, flowing tail. This mythical entity symbolizes rebirth and eternal flames, perfect for epic fantasy or devotional narratives. The bird can flap its wings, glide through the air, rise_flame from ashes, or soar high, casting a brilliant light over any mystical landscape.",
+      "category": "character",
+      "tags": [
+        "phoenix",
+        "bird",
+        "character",
+        "devotional",
+        "silhouette",
+        "soar",
+        "flap",
+        "rise flame"
+      ],
+      "actions": [
+        "flap",
+        "glide",
+        "rise_flame",
+        "soar"
+      ],
+      "defaultAction": "soar",
+      "version": 2,
+      "path": "actors/phoenix-bird"
+    },
+    {
+      "actorId": "photographer-camera",
+      "name": "Photographer",
+      "description": "A focused visual storyteller equipped with a professional DSLR camera and gear. This character is ideal for documentary, journalism, or travel scenes. The photographer can aim_camera to capture moments, crouch_snap for low-angle shots, idle while scouting, or walk through diverse environments to document the world’s beauty and chaos.",
+      "category": "character",
+      "tags": [
+        "photographer",
+        "camera",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "aim camera"
+      ],
+      "actions": [
+        "aim_camera",
+        "crouch_snap",
+        "idle",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/photographer-camera"
+    },
+    {
+      "actorId": "pickup-truck",
+      "name": "Pickup Truck",
+      "description": "A robust utility vehicle with a heavy-duty chassis, cabin, and rear bed. Built for hauling gear or navigating rough terrain, it excels in rural or industrial settings. It can idle in a driveway, drive along dirt roads, or endure an offroad bounce. A staple for kisan farm life or adventure.",
+      "category": "vehicle",
+      "tags": [
+        "pickup",
+        "truck",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "drive",
+        "offroad bounce"
+      ],
+      "actions": [
+        "drive",
+        "idle",
+        "offroad_bounce"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/pickup-truck"
+    },
+    {
+      "actorId": "pig-side",
+      "name": "Pig",
+      "description": "A stout, domestic mammal with a flat snout and curly tail, common in farmyards and rural life. Often called a swine or hog, this animal can idle, snuffle, trot, or walk. It is a staple of kisan farming scenes, pastoral countryside tales, or rustic, agrarian settings across the globe.",
+      "category": "animal",
+      "tags": [
+        "pig",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "walk",
+        "trot"
+      ],
+      "actions": [
+        "idle",
+        "snuffle",
+        "trot",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/pig-side"
+    },
+    {
+      "actorId": "pigeon-side",
+      "name": "Pigeon",
+      "description": "A common, sturdy urban bird with a small head and iridescent neck feathers. Frequently seen in city squares and parks, this pigeon can flap, peck, takeoff, or walk_bob. It is an essential element for bustling metropolitan life, town plazas, or any narrative requiring a realistic, everyday urban atmosphere.",
+      "category": "animal",
+      "tags": [
+        "pigeon",
+        "animal",
+        "birds",
+        "silhouette",
+        "walk bob",
+        "peck",
+        "takeoff"
+      ],
+      "actions": [
+        "flap",
+        "peck",
+        "takeoff",
+        "walk_bob"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/pigeon-side"
+    },
+    {
+      "actorId": "pilgrim-lantern",
+      "name": "Pilgrim with Oil Lamp",
+      "description": "A humble traveler dressed in traditional robes, carrying a glowing oil lamp. This figure evokes themes of faith, long journeys, and nocturnal devotion. Often seen near a mandir or sacred path, the pilgrim can idle in contemplation, pray, raise_lamp to light the darkness, or walk slowly toward a distant spiritual goal.",
+      "category": "character",
+      "tags": [
+        "pilgrim",
+        "lantern",
+        "character",
+        "devotional",
+        "silhouette",
+        "idle",
+        "walk",
+        "raise lamp"
+      ],
+      "actions": [
+        "idle",
+        "pray",
+        "raise_lamp",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/pilgrim-lantern"
+    },
+    {
+      "actorId": "pine-tree",
+      "name": "Pine / Evergreen Tree",
+      "description": "A conical, evergreen conifer featuring dense, needle-covered branches. Essential for boreal forests, mountain slopes, and winter landscapes, this tree maintains its form through a strong_wind or performs a snow_shake to shed winter frost. It brings a crisp, alpine aesthetic to wilderness scenes, holiday settings, or high-altitude coniferous woodland environments.",
+      "category": "nature",
+      "tags": [
+        "pine",
+        "tree",
+        "nature",
+        "silhouette",
+        "idle breeze",
+        "strong wind",
+        "snow shake"
+      ],
+      "actions": [
+        "idle_breeze",
+        "snow_shake",
+        "strong_wind"
+      ],
+      "defaultAction": "idle_breeze",
+      "version": 2,
+      "path": "actors/pine-tree"
+    },
+    {
+      "actorId": "police-officer",
+      "name": "Police Officer",
+      "description": "A uniformed law enforcement officer wearing a peaked cap and utility belt. Distinct from security guards or military personnel, this figure represents modern urban authority. Use for crime scenes, traffic control, or city patrols. Capable of performing a halt_signal, salute, or patrolling via walk, run, and idle stances.",
+      "category": "character",
+      "tags": [
+        "police",
+        "officer",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "halt_signal",
+        "idle",
+        "run",
+        "salute",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/police-officer"
+    },
+    {
+      "actorId": "praying-mantis",
+      "name": "Praying Mantis",
+      "description": "A predatory insect with elongated forelegs held in a prayer-like position, known for its stillness and sudden, lethal strikes. This mantis can idle_sway, stalk, or strike. It is a fascinating subject for macro nature cinematography, bringing a sense of alien precision to garden, forest, or jungle-based storytelling sequences.",
+      "category": "animal",
+      "tags": [
+        "praying",
+        "mantis",
+        "animal",
+        "insects",
+        "silhouette",
+        "idle sway",
+        "stalk",
+        "strike"
+      ],
+      "actions": [
+        "idle_sway",
+        "stalk",
+        "strike"
+      ],
+      "defaultAction": "idle_sway",
+      "version": 2,
+      "path": "actors/praying-mantis"
+    },
+    {
+      "actorId": "priest-offering",
+      "name": "Temple Priest",
+      "description": "A traditional temple priest draped in ceremonial robes, often seen performing puja. This figure is essential for devotional scenes, mandir settings, or spiritual rituals. Features include a serene posture and ritualistic hand gestures. Can perform bless, ring_bell, wave_aarti, or remain in a meditative idle state for sacred environments.",
+      "category": "character",
+      "tags": [
+        "priest",
+        "offering",
+        "character",
+        "devotional",
+        "silhouette",
+        "idle",
+        "ring bell",
+        "wave aarti"
+      ],
+      "actions": [
+        "bless",
+        "idle",
+        "ring_bell",
+        "wave_aarti"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/priest-offering"
+    },
+    {
+      "actorId": "propeller-plane",
+      "name": "Vintage Propeller Plane",
+      "description": "A vintage-style aircraft featuring a singular nose-mounted propeller, fixed wings, and a classic fuselage. Evokes nostalgia for early aviation, bush piloting, or wartime reconnaissance. It can glide over landscapes, buzz low over fields, cruise through the clouds, or perform a short takeoff. Perfect for historical dramas or adventurous island exploration.",
+      "category": "vehicle",
+      "tags": [
+        "propeller",
+        "plane",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "cruise",
+        "takeoff",
+        "buzz"
+      ],
+      "actions": [
+        "buzz",
+        "cruise",
+        "glide",
+        "takeoff"
+      ],
+      "defaultAction": "cruise",
+      "version": 2,
+      "path": "actors/propeller-plane"
+    },
+    {
+      "actorId": "python-slither",
+      "name": "Python / Snake",
+      "description": "A long, muscular serpent with scales and a flexible body. This reptile can coil, idle, slither, or strike with precision. Often found in dense jungles, desert sands, or exotic habitats. A classic saanp, it adds tension to wilderness adventures, nature documentaries, or mysterious, humid tropical forest exploration sequences.",
+      "category": "animal",
+      "tags": [
+        "python",
+        "slither",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "coil",
+        "strike"
+      ],
+      "actions": [
+        "coil",
+        "idle",
+        "slither",
+        "strike"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/python-slither"
+    },
+    {
+      "actorId": "rabbit-side",
+      "name": "Rabbit",
+      "description": "A small, twitchy-nosed mammal with long ears and powerful hind legs. This creature is known to alert, hop, idle, sniff, or perform a quick sprint_hop. Common in meadows, gardens, and woodland stories, it is a shy, fast-moving herbivore often seen foraging in the grass during peaceful morning scenes.",
+      "category": "animal",
+      "tags": [
+        "rabbit",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "hop",
+        "sprint hop"
+      ],
+      "actions": [
+        "alert",
+        "hop",
+        "idle",
+        "sniff",
+        "sprint_hop"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/rabbit-side"
+    },
+    {
+      "actorId": "raccoon-side",
+      "name": "Raccoon",
+      "description": "A masked, nocturnal scavenger with a ringed, bushy tail and nimble paws. This clever animal can idle, scurry, sniff, or walk through urban or forest environments. Often associated with nighttime mischief, trash foraging, or woodland exploration. A curious, intelligent critter that thrives in both wild and suburban settings.",
+      "category": "animal",
+      "tags": [
+        "raccoon",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "walk",
+        "scurry"
+      ],
+      "actions": [
+        "idle",
+        "scurry",
+        "sniff",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/raccoon-side"
+    },
+    {
+      "actorId": "rat-side",
+      "name": "Rat",
+      "description": "A small, agile rodent with a thin tail, twitching whiskers, and sharp senses. This creature can idle, rear_up, scurry, or sniff its surroundings. Often found in dark alleys, sewers, or rustic granaries. A persistent, quick-moving scavenger that adds grit and realism to urban, historical, or gritty survival story environments.",
+      "category": "animal",
+      "tags": [
+        "rat",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "scurry",
+        "sniff"
+      ],
+      "actions": [
+        "idle",
+        "rear_up",
+        "scurry",
+        "sniff"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/rat-side"
+    },
+    {
+      "actorId": "raven-spooky",
+      "name": "Raven",
+      "description": "A large, intelligent black bird with a sharp beak and glossy feathers. This ominous avian can caw, flap, glide, or perch_idle on gnarled branches. Frequently featured in gothic tales, haunted graveyards, or dark fantasy settings. A mysterious, symbolic bird often associated with ancient omens and eerie, atmospheric storytelling.",
+      "category": "animal",
+      "tags": [
+        "raven",
+        "spooky",
+        "animal",
+        "birds",
+        "silhouette",
+        "perch idle",
+        "flap",
+        "glide"
+      ],
+      "actions": [
+        "caw",
+        "flap",
+        "glide",
+        "perch_idle"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/raven-spooky"
+    },
+    {
+      "actorId": "rock-climber",
+      "name": "Rock Climber",
+      "description": "An athletic adventurer equipped with climbing harness, carabiners, and specialized gear. Unlike hikers, this figure is built for verticality and rugged mountain faces. Perfect for extreme sports, wilderness exploration, or mountaineering dramas. Actions include climb, reach, wave, and idle_hang to simulate gripping onto steep, rocky cliffside surfaces.",
+      "category": "character",
+      "tags": [
+        "rock",
+        "climber",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle hang",
+        "climb",
+        "reach"
+      ],
+      "actions": [
+        "climb",
+        "idle_hang",
+        "reach",
+        "wave"
+      ],
+      "defaultAction": "idle_hang",
+      "version": 2,
+      "path": "actors/rock-climber"
+    },
+    {
+      "actorId": "rocky-cliff",
+      "name": "Cliff Outcrop",
+      "description": "A rugged, vertical stone precipice with sharp, weathered edges and a massive, imposing base. This geological feature defines canyons, coastlines, and treacherous mountain passes. It remains static or exhibits a subtle_shake, perfect for dramatic adventure storytelling, cinematic establishing shots of wild terrain, or dangerous, high-stakes environments where the earth feels ancient.",
+      "category": "nature",
+      "tags": [
+        "rocky",
+        "cliff",
+        "nature",
+        "silhouette",
+        "static",
+        "subtle shake"
+      ],
+      "actions": [
+        "static",
+        "subtle_shake"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/rocky-cliff"
+    },
+    {
+      "actorId": "rooster-side",
+      "name": "Rooster",
+      "description": "A proud, colorful bird with a vibrant comb, wattles, and sharp talons. This domestic fowl can crow, flap, idle, strut, or walk through a farmyard. An iconic symbol of sunrise and rural village life, often seen in kisan settings or rustic agricultural scenes, signaling the start of a new day.",
+      "category": "animal",
+      "tags": [
+        "rooster",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "walk",
+        "strut"
+      ],
+      "actions": [
+        "crow",
+        "flap",
+        "idle",
+        "strut",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/rooster-side"
+    },
+    {
+      "actorId": "rose-bloom",
+      "name": "Rose Stem",
+      "description": "A delicate, thorny flowering shrub featuring a vibrant, multi-layered blossom atop a slender stem. Symbolizing romance and beauty, this plant can bloom, sway, or drop_petal to signify the passage of time. It is a staple for garden scenes, intimate romantic encounters, or poetic, melancholic visual narratives set in lush, cultivated landscapes.",
+      "category": "nature",
+      "tags": [
+        "rose",
+        "bloom",
+        "nature",
+        "silhouette",
+        "sway",
+        "drop petal"
+      ],
+      "actions": [
+        "bloom",
+        "drop_petal",
+        "sway"
+      ],
+      "defaultAction": "sway",
+      "version": 2,
+      "path": "actors/rose-bloom"
+    },
+    {
+      "actorId": "round-shield",
+      "name": "Battle Shield",
+      "description": "A circular defensive plate crafted from reinforced wood or tempered steel, used by infantry to withstand heavy impact. It features a robust design that can block jolt against incoming strikes or emit a metallic gleam. A vital piece of gear for historical battles, village defense, or protecting a brave kisan.",
+      "category": "prop",
+      "tags": [
+        "round",
+        "shield",
+        "prop",
+        "props",
+        "silhouette",
+        "idle",
+        "block jolt",
+        "gleam"
+      ],
+      "actions": [
+        "block_jolt",
+        "gleam",
+        "idle"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/round-shield"
+    },
+    {
+      "actorId": "rowboat-side",
+      "name": "Wooden Rowboat",
+      "description": "A simple, hand-crafted wooden vessel with a sturdy hull and two oars. Ideal for calm lakes, rivers, or quiet fishing scenes. It can bob gently on the water, drift with the current, or row steadily toward a destination. A timeless choice for peaceful, rustic, or solitary storytelling on the water.",
+      "category": "vehicle",
+      "tags": [
+        "rowboat",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "bob",
+        "row",
+        "drift"
+      ],
+      "actions": [
+        "bob",
+        "drift",
+        "row"
+      ],
+      "defaultAction": "bob",
+      "version": 2,
+      "path": "actors/rowboat-side"
+    },
+    {
+      "actorId": "runner-sprinter",
+      "name": "Olympic Sprinter",
+      "description": "A high-performance athlete in lightweight, aerodynamic sportswear and running shoes. Built for speed, competition, and stadium environments. Distinct from casual joggers. Use for Olympic events or intense training montages. Capable of sprint, jog, jump_hurdle, cheer, and a focused pre-race idle stance to capture the intensity of competitive track sports.",
+      "category": "character",
+      "tags": [
+        "runner",
+        "sprinter",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "jog",
+        "sprint"
+      ],
+      "actions": [
+        "cheer",
+        "idle",
+        "jog",
+        "jump_hurdle",
+        "sprint"
+      ],
+      "defaultAction": "idle",
+      "version": 3,
+      "path": "actors/runner-sprinter"
+    },
+    {
+      "actorId": "sailboat-ocean",
+      "name": "Sailboat",
+      "description": "A graceful marine vessel featuring a tall mast, main sail, and jib. It relies on wind tilt to navigate the open sea, leaving a wake behind its hull. It can float rock in choppy waves or sail across vast oceans. Iconic for maritime adventures, nautical exploration, or serene coastal travel stories.",
+      "category": "vehicle",
+      "tags": [
+        "sailboat",
+        "ocean",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "float rock",
+        "sail",
+        "wind tilt"
+      ],
+      "actions": [
+        "float_rock",
+        "sail",
+        "wind_tilt"
+      ],
+      "defaultAction": "float_rock",
+      "version": 2,
+      "path": "actors/sailboat-ocean"
+    },
+    {
+      "actorId": "scarecrow-creepy",
+      "name": "Scarecrow",
+      "description": "A tattered, straw-filled figure mounted on a wooden frame, wearing worn-out farm clothes. Perfect for horror, eerie rural landscapes, or spooky autumn harvest scenes. Unlike living characters, this entity features unnatural, jerky movements. Can perform sway_wind, turn_head, twitch, or drop_down to add a chilling, supernatural presence to any field.",
+      "category": "character",
+      "tags": [
+        "scarecrow",
+        "creepy",
+        "character",
+        "horror",
+        "silhouette",
+        "sway wind",
+        "twitch",
+        "turn head"
+      ],
+      "actions": [
+        "drop_down",
+        "sway_wind",
+        "turn_head",
+        "twitch"
+      ],
+      "defaultAction": "sway_wind",
+      "version": 2,
+      "path": "actors/scarecrow-creepy"
+    },
+    {
+      "actorId": "school-bus",
+      "name": "School Bus",
+      "description": "A large, yellow transport vehicle with a long chassis and cabin, designed for student safety. It features prominent lights and a distinct boxy shape. It can idle at bus stops, drive through suburban routes, or brake for pedestrians. A recognizable symbol of childhood, education, and daily community life in small towns.",
+      "category": "vehicle",
+      "tags": [
+        "school",
+        "bus",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "drive",
+        "brake"
+      ],
+      "actions": [
+        "brake",
+        "drive",
+        "idle"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/school-bus"
+    },
+    {
+      "actorId": "school-fish-single",
+      "name": "Tropical Fish",
+      "description": "A vibrant, small aquatic creature with delicate fins and a streamlined body. This tropical fish can dart, hover, or swim gracefully through coral reefs or underwater scenes. Essential for marine life, ocean exploration, or peaceful aquarium settings. A colorful, fluid swimmer that brings life to any aquatic environment.",
+      "category": "animal",
+      "tags": [
+        "school",
+        "fish",
+        "single",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "swim",
+        "dart"
+      ],
+      "actions": [
+        "dart",
+        "hover",
+        "swim"
+      ],
+      "defaultAction": "swim",
+      "version": 2,
+      "path": "actors/school-fish-single"
+    },
+    {
+      "actorId": "scooter-moped",
+      "name": "Scooter / Moped",
+      "description": "A compact, lightweight motorized cycle with small wheels and a nimble chassis. Perfect for navigating crowded city streets or narrow alleys. It can idle at a curb, ride through traffic, or zoom quickly around corners. A popular choice for urban commuting, vacation scenes, or fast-paced city life in modern settings.",
+      "category": "vehicle",
+      "tags": [
+        "scooter",
+        "moped",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "ride",
+        "zoom"
+      ],
+      "actions": [
+        "idle",
+        "ride",
+        "zoom"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/scooter-moped"
+    },
+    {
+      "actorId": "sea-turtle",
+      "name": "Sea Turtle",
+      "description": "A graceful marine reptile featuring a heavy, protective shell and broad, paddle-like limbs. This ancient traveler can paddle, surface for air, swim glide, or turn with surprising agility. Ideal for tropical beach, coral reef, or deep-sea documentary contexts, evoking a sense of timeless wisdom in the vast blue ocean.",
+      "category": "animal",
+      "tags": [
+        "sea",
+        "turtle",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "swim glide",
+        "paddle",
+        "surface"
+      ],
+      "actions": [
+        "paddle",
+        "surface",
+        "swim_glide",
+        "turn"
+      ],
+      "defaultAction": "swim_glide",
+      "version": 2,
+      "path": "actors/sea-turtle"
+    },
+    {
+      "actorId": "seahorse-side",
+      "name": "Seahorse",
+      "description": "A delicate, curled-tail marine creature with a distinct horse-like head and armored body. Often found in tropical reefs or kelp forests, this small swimmer can bob float, flutter fin, or sway gently in currents. Perfect for serene, underwater oceanic scenes or aquarium-themed storytelling where aquatic life is the primary focus.",
+      "category": "animal",
+      "tags": [
+        "seahorse",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "bob float",
+        "flutter fin",
+        "sway"
+      ],
+      "actions": [
+        "bob_float",
+        "flutter_fin",
+        "sway"
+      ],
+      "defaultAction": "bob_float",
+      "version": 2,
+      "path": "actors/seahorse-side"
+    },
+    {
+      "actorId": "sedan-car",
+      "name": "Sedan Car",
+      "description": "A classic four-door passenger automobile with a standard chassis and balanced proportions. Ideal for urban city scenes, family travel, or highway commutes. This vehicle can perform a brake dip, cruise at a steady drive, or execute a fast drive. It represents the quintessential modern road car for everyday traffic and suburban life.",
+      "category": "vehicle",
+      "tags": [
+        "sedan",
+        "car",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "drive",
+        "fast drive"
+      ],
+      "actions": [
+        "brake_dip",
+        "drive",
+        "fast_drive",
+        "idle"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/sedan-car"
+    },
+    {
+      "actorId": "semi-truck",
+      "name": "18-Wheeler Cargo Truck",
+      "description": "A massive 18-wheeler heavy-duty freight hauler featuring a high cabin and extended chassis for long-haul logistics. Essential for highway drive sequences or industrial transport storytelling. It can rumble with heavy engine power, maintain a steady highway drive, or sit in idle. A dominant presence on any major road or shipping route.",
+      "category": "vehicle",
+      "tags": [
+        "semi",
+        "truck",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "highway drive",
+        "rumble"
+      ],
+      "actions": [
+        "highway_drive",
+        "idle",
+        "rumble"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/semi-truck"
+    },
+    {
+      "actorId": "shadow-stalker",
+      "name": "Tall Shadow Figure",
+      "description": "An unsettling, elongated humanoid figure draped in a dark, tattered cloak. This ominous entity evokes pure horror, perfect for haunted graveyards or psychological thrillers. It can creep silently through the darkness, lean in to whisper, stand still like a bhoot, or fade_pulse into the surrounding gloom to terrify unsuspecting victims.",
+      "category": "character",
+      "tags": [
+        "shadow",
+        "stalker",
+        "character",
+        "horror",
+        "silhouette",
+        "stand still",
+        "creep",
+        "lean in"
+      ],
+      "actions": [
+        "creep",
+        "fade_pulse",
+        "lean_in",
+        "stand_still"
+      ],
+      "defaultAction": "stand_still",
+      "version": 2,
+      "path": "actors/shadow-stalker"
+    },
+    {
+      "actorId": "shaman-healer",
+      "name": "Ancient Shaman",
+      "description": "A tribal mystic adorned in traditional beads, feathers, and ritualistic robes. This ancient healer serves as a village spiritual guide or wise rishi. Whether performing a sacred dance to summon rain, raising arms in prayer, walking through a forest, or remaining in a meditative idle state, they embody mystical historical traditions.",
+      "category": "character",
+      "tags": [
+        "shaman",
+        "healer",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "dance",
+        "raise arms"
+      ],
+      "actions": [
+        "dance",
+        "idle",
+        "raise_arms",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/shaman-healer"
+    },
+    {
+      "actorId": "ship-anchor",
+      "name": "Heavy Ship Anchor",
+      "description": "A massive, heavy iron implement designed to secure vessels in turbulent waters. It features a classic fluke shape that can drop into the depths, swing slow with the tide, or remain idle on the deck. Essential for nautical scenes, maritime history, or stories involving long voyages across the deep blue.",
+      "category": "prop",
+      "tags": [
+        "ship",
+        "anchor",
+        "prop",
+        "props",
+        "silhouette",
+        "swing slow",
+        "drop",
+        "idle"
+      ],
+      "actions": [
+        "drop",
+        "idle",
+        "swing_slow"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/ship-anchor"
+    },
+    {
+      "actorId": "shooting-star",
+      "name": "Shooting Star",
+      "description": "A brilliant, fleeting streak of light trailing across the night sky, symbolizing luck, wishes, or celestial movement. Ideal for romantic scenes, magical events, or cosmic backgrounds. This luminous traveler can streak_fast or twinkle, capturing the ephemeral beauty of a falling star as it vanishes into the darkness of the cosmos.",
+      "category": "effect",
+      "tags": [
+        "shooting",
+        "star",
+        "effect",
+        "space",
+        "silhouette",
+        "streak fast",
+        "twinkle"
+      ],
+      "actions": [
+        "streak_fast",
+        "twinkle"
+      ],
+      "defaultAction": "streak_fast",
+      "version": 2,
+      "path": "actors/shooting-star"
+    },
+    {
+      "actorId": "silk-road-merchant",
+      "name": "Merchant with Pack",
+      "description": "A weary traveler carrying a heavy pack, dressed in rugged desert-worn garments. This historical figure is perfect for trade route dramas or ancient bazaar settings. The merchant can barter for goods, walk long distances, wave to passing caravans, or simply stand in idle contemplation while resting during a long journey.",
+      "category": "character",
+      "tags": [
+        "silk",
+        "road",
+        "merchant",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk"
+      ],
+      "actions": [
+        "barter",
+        "idle",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/silk-road-merchant"
+    },
+    {
+      "actorId": "slender-creature",
+      "name": "Elongated Tall Creature",
+      "description": "An unnaturally tall, thin, and limbless-looking entity with elongated limbs. A terrifying nightmare figure for urban legends and supernatural horror. It can walk_eerie with a disjointed gait, perform a slow idle_sway, tilt its head in a disturbing manner, or reach out with impossibly long arms to grasp at the darkness.",
+      "category": "character",
+      "tags": [
+        "slender",
+        "creature",
+        "character",
+        "horror",
+        "silhouette",
+        "idle sway",
+        "walk eerie",
+        "reach"
+      ],
+      "actions": [
+        "head_tilt",
+        "idle_sway",
+        "reach",
+        "walk_eerie"
+      ],
+      "defaultAction": "idle_sway",
+      "version": 2,
+      "path": "actors/slender-creature"
+    },
+    {
+      "actorId": "smoke-plume",
+      "name": "Rising Smoke Plume",
+      "description": "A dense, billowing column of greyish vapor rising into the air, suggesting fire, industry, or impending disaster. Versatile for village scenes, battlefields, or urban environments. This atmospheric effect can billow, drift_right, or fade, mimicking the natural movement of thick dhooma rising from a hearth or a distant, smoldering ruin.",
+      "category": "effect",
+      "tags": [
+        "smoke",
+        "plume",
+        "effect",
+        "space",
+        "silhouette",
+        "billow",
+        "drift right",
+        "fade"
+      ],
+      "actions": [
+        "billow",
+        "drift_right",
+        "fade"
+      ],
+      "defaultAction": "billow",
+      "version": 2,
+      "path": "actors/smoke-plume"
+    },
+    {
+      "actorId": "soldier-modern",
+      "name": "Modern Soldier",
+      "description": "A tactical combatant dressed in camouflage fatigues, helmet, and body armor. This professional warrior is essential for modern military dramas or war simulations. The soldier can march in formation, run across the battlefield, crouch for cover, salute a superior officer, or remain in a disciplined idle stance while on guard duty.",
+      "category": "character",
+      "tags": [
+        "soldier",
+        "modern",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "march",
+        "run"
+      ],
+      "actions": [
+        "crouch",
+        "idle",
+        "march",
+        "run",
+        "salute"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/soldier-modern"
+    },
+    {
+      "actorId": "space-shuttle",
+      "name": "Space Shuttle",
+      "description": "A winged spacecraft designed for orbital missions and atmospheric reentry. Featuring a distinct cockpit and tail-fin, it is perfect for aerospace narratives. This vessel can launch from a pad, glide through the air, or glow intensely during reentry. It represents the bridge between planetary life and the vast, unknown cosmic frontier.",
+      "category": "vehicle",
+      "tags": [
+        "space",
+        "shuttle",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "launch",
+        "glide",
+        "reentry glow"
+      ],
+      "actions": [
+        "glide",
+        "launch",
+        "reentry_glow"
+      ],
+      "defaultAction": "launch",
+      "version": 2,
+      "path": "actors/space-shuttle"
+    },
+    {
+      "actorId": "sparrow-small",
+      "name": "Sparrow",
+      "description": "A tiny, energetic bird with rounded wings and a quick, nervous temperament. Often seen in gardens, urban parks, or near human dwellings, this avian can chirp, flap, glide, or hop between branches. A quintessential symbol of nature in everyday life, adding life to city streets or quiet rural morning settings.",
+      "category": "animal",
+      "tags": [
+        "sparrow",
+        "small",
+        "animal",
+        "birds",
+        "silhouette",
+        "hop",
+        "flap",
+        "chirp"
+      ],
+      "actions": [
+        "chirp",
+        "flap",
+        "glide",
+        "hop"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/sparrow-small"
+    },
+    {
+      "actorId": "speedboat-side",
+      "name": "Speedboat",
+      "description": "A sleek, low-profile marine vessel with a sharp hull designed for cutting through water at high velocity. Perfect for coastal chases or lake recreation. It can bob gently on the waves, cruise across the surface, or skim fast with a trailing spray. An essential craft for nautical action and aquatic adventure scenes.",
+      "category": "vehicle",
+      "tags": [
+        "speedboat",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "bob",
+        "cruise",
+        "skim fast"
+      ],
+      "actions": [
+        "bob",
+        "cruise",
+        "skim_fast"
+      ],
+      "defaultAction": "cruise",
+      "version": 2,
+      "path": "actors/speedboat-side"
+    },
+    {
+      "actorId": "spider-crawler",
+      "name": "Spider",
+      "description": "A multi-legged arachnid with a distinct cephalothorax and abdomen, capable of spinning intricate webs. This creepy crawler can crawl, drop web, idle, or rear up in a defensive posture. Perfect for dark, atmospheric, or haunted environments, adding tension to abandoned buildings, dusty attics, or mysterious, shadowed woodland scenes.",
+      "category": "animal",
+      "tags": [
+        "spider",
+        "crawler",
+        "animal",
+        "insects",
+        "silhouette",
+        "idle",
+        "crawl",
+        "drop web"
+      ],
+      "actions": [
+        "crawl",
+        "drop_web",
+        "idle",
+        "rear_up"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/spider-crawler"
+    },
+    {
+      "actorId": "squirrel-side",
+      "name": "Squirrel",
+      "description": "A small, nimble rodent with a bushy tail and twitchy, alert movements. Frequently spotted in forests or city parks, this creature can hold nut, hop, idle, or scurry up trees. A lively addition to woodland scenes, autumn park settings, or whimsical stories focused on small-scale forest wildlife and nature.",
+      "category": "animal",
+      "tags": [
+        "squirrel",
+        "animal",
+        "domestic",
+        "silhouette",
+        "idle",
+        "scurry",
+        "hop"
+      ],
+      "actions": [
+        "hold_nut",
+        "hop",
+        "idle",
+        "scurry"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/squirrel-side"
+    },
+    {
+      "actorId": "stork-side",
+      "name": "Stork",
+      "description": "A tall, long-legged wading bird with a slender neck and sharp beak. Often found in wetlands or marshes, this elegant avian can fly_flap, glide gracefully, stand still, or walk_tall through shallow waters. Essential for serene nature scenes, this bird evokes a classic, peaceful riparian atmosphere in any landscape project.",
+      "category": "animal",
+      "tags": [
+        "stork",
+        "animal",
+        "birds",
+        "silhouette",
+        "walk tall",
+        "fly flap",
+        "glide"
+      ],
+      "actions": [
+        "fly_flap",
+        "glide",
+        "stand",
+        "walk_tall"
+      ],
+      "defaultAction": "walk_tall",
+      "version": 2,
+      "path": "actors/stork-side"
+    },
+    {
+      "actorId": "storm-cloud-lightning",
+      "name": "Storm Cloud with Lightning",
+      "description": "A heavy, dark, and ominous cumulonimbus formation crackling with internal electrical energy. Essential for dramatic weather, tense atmospheres, or moody landscapes. This brooding mass can drift_heavy, rumble with low-frequency thunder, or unleash a sudden lightning_flash, perfect for setting a dark, foreboding tone in any cinematic or storytelling environment.",
+      "category": "effect",
+      "tags": [
+        "storm",
+        "cloud",
+        "lightning",
+        "effect",
+        "space",
+        "silhouette",
+        "drift heavy",
+        "lightning flash"
+      ],
+      "actions": [
+        "drift_heavy",
+        "lightning_flash",
+        "rumble"
+      ],
+      "defaultAction": "drift_heavy",
+      "version": 2,
+      "path": "actors/storm-cloud-lightning"
+    },
+    {
+      "actorId": "streetlamp-vintage",
+      "name": "Vintage Streetlamp",
+      "description": "A classic, ornate metal lamp post with a glass lantern housing. This nostalgic fixture provides a glow_steady light, occasional light_flicker, and can sway_wind during gusts. It is a staple for Victorian alleyways, foggy cobblestone streets, or romantic city walks, casting long, dramatic shadows across the pavement after dark.",
+      "category": "building",
+      "tags": [
+        "streetlamp",
+        "vintage",
+        "building",
+        "buildings",
+        "silhouette",
+        "light flicker",
+        "glow steady",
+        "sway wind"
+      ],
+      "actions": [
+        "glow_steady",
+        "light_flicker",
+        "sway_wind"
+      ],
+      "defaultAction": "light_flicker",
+      "version": 2,
+      "path": "actors/streetlamp-vintage"
+    },
+    {
+      "actorId": "student-backpack",
+      "name": "Student with Backpack",
+      "description": "A young scholar wearing a casual outfit with a heavy school bag strapped to their back. This relatable character fits perfectly in campus life, village school, or urban commute stories. They can walk to class, run to catch a bus, read a textbook, wave to friends, or stand in idle thought.",
+      "category": "character",
+      "tags": [
+        "student",
+        "backpack",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "run"
+      ],
+      "actions": [
+        "idle",
+        "read",
+        "run",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/student-backpack"
+    },
+    {
+      "actorId": "studio-mic",
+      "name": "Studio Microphone",
+      "description": "A professional-grade condenser microphone mounted on a stand, capturing crisp audio for broadcasts or musical performances. It can sway slightly, emit a rhythmic wave pulse, or remain idle during a broadcast. This modern essential is perfect for newsrooms, recording studios, or live stage settings where every word matters.",
+      "category": "prop",
+      "tags": [
+        "studio",
+        "mic",
+        "prop",
+        "props",
+        "silhouette",
+        "idle",
+        "wave pulse",
+        "sway"
+      ],
+      "actions": [
+        "idle",
+        "sway",
+        "wave_pulse"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/studio-mic"
+    },
+    {
+      "actorId": "suburban-house",
+      "name": "Suburban House",
+      "description": "A charming, two-story family home with a pitched roof and welcoming windows. This residential building features chimney_smoke drifting from the hearth and a comforting warm_glow emanating from within. It is the ideal setting for domestic dramas, neighborhood stories, or everyday suburban life scenes in a quiet, peaceful residential area.",
+      "category": "building",
+      "tags": [
+        "suburban",
+        "house",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "chimney smoke",
+        "warm glow"
+      ],
+      "actions": [
+        "chimney_smoke",
+        "static",
+        "warm_glow"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/suburban-house"
+    },
+    {
+      "actorId": "sunbeam-shaft",
+      "name": "Diagonal Sunbeams",
+      "description": "Radiant, ethereal light filtering through clouds or openings, creating a divine or serene atmosphere. Ideal for spiritual moments, forest clearings, or hopeful cinematic transitions. These warm, diagonal rays can fade_pulse or sway_slow, evoking the sacred feeling of a mandir at dawn or a peaceful, sun-drenched meadow in the morning.",
+      "category": "effect",
+      "tags": [
+        "sunbeam",
+        "shaft",
+        "effect",
+        "space",
+        "silhouette",
+        "sway slow",
+        "fade pulse"
+      ],
+      "actions": [
+        "fade_pulse",
+        "sway_slow"
+      ],
+      "defaultAction": "sway_slow",
+      "version": 2,
+      "path": "actors/sunbeam-shaft"
+    },
+    {
+      "actorId": "sunflower-tall",
+      "name": "Sunflower",
+      "description": "A towering, bright yellow flower with a heavy, seed-filled head and a thick, fibrous stalk. This plant is synonymous with summer fields and rural agriculture. It can track_sun, nod in an idle_nod, or sway in a breeze, adding a cheerful, natural warmth to kisan farm life or pastoral countryside vistas.",
+      "category": "nature",
+      "tags": [
+        "sunflower",
+        "tall",
+        "nature",
+        "silhouette",
+        "idle nod",
+        "track sun",
+        "breeze"
+      ],
+      "actions": [
+        "breeze",
+        "idle_nod",
+        "track_sun"
+      ],
+      "defaultAction": "idle_nod",
+      "version": 2,
+      "path": "actors/sunflower-tall"
+    },
+    {
+      "actorId": "surgeon-scrubs",
+      "name": "Surgeon",
+      "description": "A medical professional dressed in sterile blue scrubs, mask, and cap. This character is vital for hospital dramas, emergency room scenes, or scientific research stories. The surgeon can operate on patients, point at medical charts, walk through clinical hallways, or stand in an idle, focused state during a critical procedure.",
+      "category": "character",
+      "tags": [
+        "surgeon",
+        "scrubs",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "operate"
+      ],
+      "actions": [
+        "idle",
+        "operate",
+        "point",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/surgeon-scrubs"
+    },
+    {
+      "actorId": "suv-car",
+      "name": "SUV",
+      "description": "A rugged, high-clearance utility vehicle with a boxy cabin and sturdy chassis. Designed for offroad bounce adventures, mountain trails, or family excursions. It can drive smoothly on pavement, sit in idle, or handle rough terrain with an offroad bounce. A versatile, all-weather machine perfect for exploring wild, untamed landscapes and rural paths.",
+      "category": "vehicle",
+      "tags": [
+        "suv",
+        "car",
+        "vehicle",
+        "vehicles",
+        "silhouette",
+        "idle",
+        "drive",
+        "offroad bounce"
+      ],
+      "actions": [
+        "drive",
+        "idle",
+        "offroad_bounce"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/suv-car"
+    },
+    {
+      "actorId": "swan-swimming",
+      "name": "Swan",
+      "description": "An iconic aquatic bird featuring a curved neck and expansive plumage. Perfectly suited for lake or pond settings, this regal creature can dip_neck to feed, flap its wings, glide_water smoothly, or spread_wings in a display of beauty. A symbol of grace, often seen in romantic or tranquil park environments.",
+      "category": "animal",
+      "tags": [
+        "swan",
+        "swimming",
+        "animal",
+        "birds",
+        "silhouette",
+        "glide water",
+        "dip neck",
+        "spread wings"
+      ],
+      "actions": [
+        "dip_neck",
+        "flap",
+        "glide_water",
+        "spread_wings"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/swan-swimming"
+    },
+    {
+      "actorId": "swimmer-side",
+      "name": "Swimmer",
+      "description": "An athletic individual wearing a sleek swimsuit and goggles. This character is perfect for competitive sports, summer leisure, or aquatic training scenes. The swimmer can dive into the pool, freestyle through the water, float on the surface, or tread water while waiting for the next lap in a high-energy aquatic environment.",
+      "category": "character",
+      "tags": [
+        "swimmer",
+        "character",
+        "everyday",
+        "silhouette",
+        "float",
+        "freestyle",
+        "dive"
+      ],
+      "actions": [
+        "dive",
+        "float",
+        "freestyle",
+        "tread"
+      ],
+      "defaultAction": "float",
+      "version": 2,
+      "path": "actors/swimmer-side"
+    },
+    {
+      "actorId": "swordfish-side",
+      "name": "Swordfish",
+      "description": "A powerful marine predator characterized by its elongated, spear-like upper jaw and sleek, streamlined body. Built for speed in deep ocean currents, this fish can cruise, leap from the surface, or sprint after prey. A must-have for high-energy oceanic documentaries or dramatic underwater adventure sequences in deep sea biomes.",
+      "category": "animal",
+      "tags": [
+        "swordfish",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "cruise",
+        "sprint",
+        "leap"
+      ],
+      "actions": [
+        "cruise",
+        "leap",
+        "sprint"
+      ],
+      "defaultAction": "cruise",
+      "version": 2,
+      "path": "actors/swordfish-side"
+    },
+    {
+      "actorId": "teacher-side",
+      "name": "Teacher with Pointer",
+      "description": "A formal educator holding a pointer, dressed in professional attire. This character is perfect for classroom settings, academic lectures, or instructional scenes. They can explain complex topics, walk across the room, wave to students, or point_board to highlight key information during a lesson. A reliable, everyday academic figure.",
+      "category": "character",
+      "tags": [
+        "teacher",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "walk",
+        "point board"
+      ],
+      "actions": [
+        "explain",
+        "idle",
+        "point_board",
+        "walk",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/teacher-side"
+    },
+    {
+      "actorId": "toad-side",
+      "name": "Toad",
+      "description": "A small, bumpy-skinned amphibian with a stout, squat body and short limbs. Found in damp, muddy environments, this creature can crawl slowly, hop_short distances, or perform an idle_puff to inflate its throat. Perfect for forest floor scenes, garden settings, or rainy swamp atmospheres where subtle, earthy wildlife is needed.",
+      "category": "animal",
+      "tags": [
+        "toad",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle puff",
+        "hop short",
+        "crawl"
+      ],
+      "actions": [
+        "crawl",
+        "hop_short",
+        "idle_puff"
+      ],
+      "defaultAction": "idle_puff",
+      "version": 2,
+      "path": "actors/toad-side"
+    },
+    {
+      "actorId": "toddler-crawling",
+      "name": "Toddler",
+      "description": "A small, curious child in simple clothing, capturing the innocence of early childhood. This character is essential for family life or home-based stories. They can crawl across the floor, sit quietly, waddle with unsteady steps, or wave hello, bringing a sense of warmth and realism to domestic scenes.",
+      "category": "character",
+      "tags": [
+        "toddler",
+        "crawling",
+        "character",
+        "everyday",
+        "silhouette",
+        "idle",
+        "crawl",
+        "waddle"
+      ],
+      "actions": [
+        "crawl",
+        "idle",
+        "sit",
+        "waddle",
+        "wave"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/toddler-crawling"
+    },
+    {
+      "actorId": "tortoise-side",
+      "name": "Land Tortoise",
+      "description": "A sturdy, slow-moving reptile encased in a heavy, protective shell. This ancient creature can idle, munch on vegetation, retract_head for safety, or walk_slow across arid terrain. Often associated with patience and longevity, it fits perfectly into desert biomes, garden landscapes, or fables requiring a wise, steady, and grounded presence.",
+      "category": "animal",
+      "tags": [
+        "tortoise",
+        "animal",
+        "reptiles",
+        "silhouette",
+        "idle",
+        "walk slow",
+        "retract head"
+      ],
+      "actions": [
+        "idle",
+        "munch",
+        "retract_head",
+        "walk_slow"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/tortoise-side"
+    },
+    {
+      "actorId": "tribal-chief",
+      "name": "Tribal Chief with Staff",
+      "description": "A commanding leader holding a wooden staff, adorned in traditional tribal regalia. This historical figure represents wisdom and authority within a village or jungle setting. They can chant during rituals, raise_staff to signal the tribe, walk with purpose, or stand in a stoic, idle state of watchful leadership.",
+      "category": "character",
+      "tags": [
+        "tribal",
+        "chief",
+        "character",
+        "historical",
+        "silhouette",
+        "idle",
+        "walk",
+        "raise staff"
+      ],
+      "actions": [
+        "chant",
+        "idle",
+        "raise_staff",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/tribal-chief"
+    },
+    {
+      "actorId": "umbrella-open",
+      "name": "Open Umbrella",
+      "description": "A wide, canopy-style accessory used for protection against rain or sun. This open umbrella features a curved handle and fabric panels. It can bob gently in the breeze, perform a slow spin_slow, or tilt_wind to simulate stormy weather conditions. A common element for street scenes or rainy city walks.",
+      "category": "prop",
+      "tags": [
+        "umbrella",
+        "open",
+        "prop",
+        "props",
+        "silhouette",
+        "bob",
+        "tilt wind",
+        "spin slow"
+      ],
+      "actions": [
+        "bob",
+        "spin_slow",
+        "tilt_wind"
+      ],
+      "defaultAction": "bob",
+      "version": 2,
+      "path": "actors/umbrella-open"
+    },
+    {
+      "actorId": "village-cottage",
+      "name": "Thatched Cottage",
+      "description": "A quaint, humble dwelling with a thick thatched roof and rustic walls. This rural home features a smoke_puff from the hearth and a door_open action to welcome visitors. It is a perfect representation of a simple kisan lifestyle, historical folk tales, or peaceful life in a remote, charming countryside village.",
+      "category": "building",
+      "tags": [
+        "village",
+        "cottage",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "smoke puff",
+        "door open"
+      ],
+      "actions": [
+        "door_open",
+        "smoke_puff",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/village-cottage"
+    },
+    {
+      "actorId": "vulture-circling",
+      "name": "Vulture",
+      "description": "A scavenging bird with a hunched posture, bald head, and broad, ragged wings. Often seen circling high above, this bird can circle_soar, flap, glide, or perch_hunch on dead branches. A grim symbol of death and decay, it is perfect for arid desert landscapes, battlefields, or ominous, desolate, and barren environments.",
+      "category": "animal",
+      "tags": [
+        "vulture",
+        "circling",
+        "animal",
+        "birds",
+        "silhouette",
+        "perch hunch",
+        "glide",
+        "circle soar"
+      ],
+      "actions": [
+        "circle_soar",
+        "flap",
+        "glide",
+        "perch_hunch"
+      ],
+      "defaultAction": "flap",
+      "version": 2,
+      "path": "actors/vulture-circling"
+    },
+    {
+      "actorId": "wasp-hornet",
+      "name": "Wasp / Hornet",
+      "description": "A stinging flying insect with a segmented, yellow-and-black abdomen and transparent wings. This buzzing pest can dart quickly, hover_buzz near nests, or perform a sudden sting_dive. A common nuisance in garden, orchard, or forest settings, adding a layer of tension and realistic, small-scale danger to outdoor, rural, or village life.",
+      "category": "animal",
+      "tags": [
+        "wasp",
+        "hornet",
+        "animal",
+        "insects",
+        "silhouette",
+        "hover buzz",
+        "dart",
+        "sting dive"
+      ],
+      "actions": [
+        "dart",
+        "hover_buzz",
+        "sting_dive"
+      ],
+      "defaultAction": "hover_buzz",
+      "version": 2,
+      "path": "actors/wasp-hornet"
+    },
+    {
+      "actorId": "watchtower-wood",
+      "name": "Lookout Watchtower",
+      "description": "A rustic timber lookout post featuring a raised platform and weathered wooden beams. Essential for frontier settings, border outposts, or forest ranger stations. This structure can perform a rhythmic lantern_swing, a subtle flag_wave, or remain static, providing a classic vantage point for guards watching over the wilderness or village outskirts.",
+      "category": "building",
+      "tags": [
+        "watchtower",
+        "wood",
+        "building",
+        "buildings",
+        "silhouette",
+        "lantern swing",
+        "flag wave",
+        "static"
+      ],
+      "actions": [
+        "flag_wave",
+        "lantern_swing",
+        "static"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/watchtower-wood"
+    },
+    {
+      "actorId": "water-buffalo",
+      "name": "Water Buffalo",
+      "description": "A heavy, powerful bovine with large, curved horns and a thick, dark hide. Often found near rivers or grazing in fields, this sturdy kisan companion can graze, idle, trot, or walk with steady persistence. Iconic in rural agricultural landscapes, wetlands, and pastoral scenes, symbolizing strength, labor, and the rustic countryside.",
+      "category": "animal",
+      "tags": [
+        "water",
+        "buffalo",
+        "animal",
+        "wild",
+        "silhouette",
+        "idle",
+        "walk",
+        "trot"
+      ],
+      "actions": [
+        "graze",
+        "idle",
+        "trot",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/water-buffalo"
+    },
+    {
+      "actorId": "whirlpool-swirl",
+      "name": "Water Whirlpool",
+      "description": "A deep, rotating vortex of water pulling everything toward a central, dark abyss. Perfect for maritime disasters, magical portals, or mysterious ocean depths. This hypnotic, liquid spiral can pulse, spin_fast, or spin_slow, creating a sense of inescapable suction and danger within the churning, turbulent waters of a vast, unpredictable sea.",
+      "category": "effect",
+      "tags": [
+        "whirlpool",
+        "swirl",
+        "effect",
+        "space",
+        "silhouette",
+        "spin slow",
+        "spin fast",
+        "pulse"
+      ],
+      "actions": [
+        "pulse",
+        "spin_fast",
+        "spin_slow"
+      ],
+      "defaultAction": "spin_slow",
+      "version": 2,
+      "path": "actors/whirlpool-swirl"
+    },
+    {
+      "actorId": "wooden-fence",
+      "name": "Rustic Fence Segment",
+      "description": "A weathered, rustic picket fence segment constructed from rough-hewn timber planks. Ideal for defining boundaries in farmyards, gardens, or village perimeters. This barrier remains static or can trigger a wind_creak, adding authentic texture to rural settings, homesteads, or kisan fields where livestock and property need clear, simple demarcation.",
+      "category": "building",
+      "tags": [
+        "wooden",
+        "fence",
+        "building",
+        "buildings",
+        "silhouette",
+        "static",
+        "wind creak"
+      ],
+      "actions": [
+        "static",
+        "wind_creak"
+      ],
+      "defaultAction": "static",
+      "version": 2,
+      "path": "actors/wooden-fence"
+    },
+    {
+      "actorId": "woolly-rhino",
+      "name": "Woolly Rhino",
+      "description": "A stocky, thick-skinned prehistoric beast with a prominent horn and shaggy coat. This powerful herbivore can charge with immense force, idle in the cold, or walk through snowy plains. Ideal for scenes depicting the harsh Pleistocene epoch or encounters with formidable ancient creatures in a frozen, desolate wilderness landscape.",
+      "category": "animal",
+      "tags": [
+        "woolly",
+        "rhino",
+        "animal",
+        "prehistoric",
+        "silhouette",
+        "idle",
+        "walk",
+        "charge"
+      ],
+      "actions": [
+        "charge",
+        "idle",
+        "walk"
+      ],
+      "defaultAction": "idle",
+      "version": 2,
+      "path": "actors/woolly-rhino"
+    },
+    {
+      "actorId": "zombie-walker",
+      "name": "Zombie",
+      "description": "A decaying, hunched humanoid figure with ragged limbs and a shambling gait. This horror-themed character evokes the undead or a bhoot. It is capable of idle_sway, lunge, reach, and shamble motions. Perfect for post-apocalyptic settings, haunted graveyards, or suspenseful thriller sequences where a slow, relentless threat is required to build tension.",
+      "category": "character",
+      "tags": [
+        "zombie",
+        "walker",
+        "character",
+        "horror",
+        "silhouette",
+        "idle sway",
+        "shamble",
+        "lunge"
+      ],
+      "actions": [
+        "idle_sway",
+        "lunge",
+        "reach",
+        "shamble"
+      ],
+      "defaultAction": "idle_sway",
+      "version": 2,
+      "path": "actors/zombie-walker"
+    }
+  ]
+}

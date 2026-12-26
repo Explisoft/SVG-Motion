@@ -1,0 +1,29 @@
+{
+  "actorId": "raven-spooky",
+  "name": "Raven",
+  "description": "A large, intelligent black bird with a sharp beak and glossy feathers. This ominous avian can caw, flap, glide, or perch_idle on gnarled branches. Frequently featured in gothic tales, haunted graveyards, or dark fantasy settings. A mysterious, symbolic bird often associated with ancient omens and eerie, atmospheric storytelling.",
+  "category": "animal",
+  "tags": [
+    "raven",
+    "spooky",
+    "animal",
+    "birds",
+    "silhouette",
+    "perch idle",
+    "flap",
+    "glide"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

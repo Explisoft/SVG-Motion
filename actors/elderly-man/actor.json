@@ -1,0 +1,35 @@
+{
+  "actorId": "elderly-man",
+  "name": "Elderly Man with Cane",
+  "description": "A gentle, stooped grandfather figure leaning on a wooden cane, reflecting a lifetime of experience. This character can idle, point, sit, walk_slow, and wave. Ideal for heartwarming everyday scenes, family dramas, or village life narratives, capturing the quiet dignity of an elder passing time in a peaceful home setting.",
+  "category": "character",
+  "tags": [
+    "elderly",
+    "man",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk slow",
+    "wave"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

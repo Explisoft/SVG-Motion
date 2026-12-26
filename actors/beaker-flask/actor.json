@@ -1,0 +1,27 @@
+{
+  "actorId": "beaker-flask",
+  "name": "Bubbling Chemistry Flask",
+  "description": "A glass laboratory beaker containing a mysterious, glowing liquid. This chemistry flask can bubble_rise, swirl, or glow_pulse with vibrant energy. Essential for mad scientist scenes, alchemical experiments, or magical potion brewing, it adds a dynamic, volatile atmosphere to any research desk or dark, cluttered dungeon workspace filled with bubbling concoctions.",
+  "category": "prop",
+  "tags": [
+    "beaker",
+    "flask",
+    "prop",
+    "props",
+    "silhouette",
+    "bubble rise",
+    "swirl",
+    "glow pulse"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "bubble_rise",
+  "version": 2,
+  "tier": "basic"
+}

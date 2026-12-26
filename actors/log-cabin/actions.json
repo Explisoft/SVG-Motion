@@ -1,0 +1,38 @@
+{
+  "chimney_smoke": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 4
+    }
+  ],
+  "lantern_flicker": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 5.8,
+      "motion": "pulse",
+      "amplitude": 0.08
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.5,
+      "motion": "pulse",
+      "amplitude": 0.003
+    }
+  ]
+}

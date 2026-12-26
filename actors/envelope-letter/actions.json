@@ -1,0 +1,98 @@
+{
+  "float_bob": [
+    {
+      "id": "base",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.8
+    },
+    {
+      "id": "moving-part",
+      "phase": 1.3,
+      "pivot": [
+        100,
+        61
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.2
+    },
+    {
+      "id": "glow",
+      "phase": -0.15,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.8
+    }
+  ],
+  "flutter": [
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        61
+      ],
+      "speed": 2.8,
+      "motion": "flap",
+      "amplitude": 24
+    },
+    {
+      "id": "body",
+      "phase": 3.14159,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.8,
+      "motion": "bob",
+      "amplitude": 3
+    }
+  ],
+  "open_flap": [
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        61
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 14,
+      "baseAngle": -28
+    },
+    {
+      "id": "body",
+      "phase": 3.14159,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.4,
+      "motion": "hold",
+      "amplitude": 4,
+      "baseAngle": 0
+    }
+  ]
+}

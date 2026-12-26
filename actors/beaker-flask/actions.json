@@ -1,0 +1,106 @@
+{
+  "bubble_rise": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        166
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "body",
+      "phase": 0.4,
+      "pivot": [
+        100,
+        161
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.8,
+      "motion": "bob",
+      "amplitude": 7
+    },
+    {
+      "id": "glow",
+      "phase": 0.35,
+      "pivot": [
+        100,
+        129
+      ],
+      "speed": 2.8,
+      "motion": "pulse",
+      "amplitude": 0.05
+    }
+  ],
+  "glow_pulse": [
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        129
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.1
+    }
+  ],
+  "swirl": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        166
+      ],
+      "speed": 2.2,
+      "motion": "sway",
+      "amplitude": 4,
+      "baseAngle": 0
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        161
+      ],
+      "speed": 2.2,
+      "motion": "sway",
+      "amplitude": 4,
+      "baseAngle": 0
+    },
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 4.2,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 0
+    },
+    {
+      "id": "glow",
+      "phase": -0.35,
+      "pivot": [
+        100,
+        129
+      ],
+      "speed": 2.2,
+      "motion": "sway",
+      "amplitude": 4,
+      "baseAngle": 0
+    }
+  ]
+}

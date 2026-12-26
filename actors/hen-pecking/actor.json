@@ -1,0 +1,29 @@
+{
+  "actorId": "hen-pecking",
+  "name": "Hen",
+  "description": "A domestic fowl with rounded plumage, a small comb, and sturdy legs. This bird is essential for farmyard settings, village life, or kisan homesteads. It can walk through dirt, peck at grains, flap its wings, or remain idle. A classic symbol of rural simplicity, often found scratching the earth for food.",
+  "category": "animal",
+  "tags": [
+    "hen",
+    "pecking",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "walk",
+    "peck"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "legs",
+    "body",
+    "head",
+    "wing-near"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

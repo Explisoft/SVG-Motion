@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Longbow Archer — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Longbow Archer</h2>
+    <div style="font-size:12px;color:#94a3b8;">medieval-archer · v2 · 0 0 180 300</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"aim_bow":[{"id":"torso","phase":-1.5708,"pivot":[90,155],"speed":1.44,"motion":"sway","amplitude":10,"baseAngle":10},{"id":"head","phase":-1.69,"pivot":[90,74],"speed":1.44,"motion":"sway","amplitude":4,"baseAngle":4}],"idle":[{"id":"torso","phase":0,"pivot":[90,155],"speed":1.44,"motion":"bob","amplitude":0.85},{"id":"head","phase":0.35,"pivot":[90,74],"speed":1.44,"motion":"sway","amplitude":0.65},{"id":"far-arm","phase":0.45,"pivot":[83,84],"speed":1.44,"motion":"sway","amplitude":0.45},{"id":"near-arm","phase":0.65,"pivot":[97,85],"speed":1.44,"motion":"sway","amplitude":0.6}],"shoot_arrow":[{"id":"torso","phase":0,"pivot":[90,155],"speed":1.44,"motion":"bob","amplitude":0.35},{"id":"head","pivot":[90,74],"motion":"hold","baseAngle":-2},{"id":"far-arm","phase":1.5708,"pivot":[83,84],"speed":1.44,"motion":"sway","amplitude":2.5,"baseAngle":-90.5},{"id":"near-arm","phase":1.5708,"pivot":[97,85],"speed":1.44,"motion":"sway","amplitude":2.5,"baseAngle":-84.5},{"id":"far-forearm","pivot":[129,28],"motion":"hold","baseAngle":0},{"id":"near-forearm","pivot":[66,103],"motion":"hold","baseAngle":0}],"walk":[{"id":"far-thigh","phase":0,"pivot":[85,156],"speed":1,"motion":"swing","amplitude":18},{"id":"near-thigh","phase":3.14159,"pivot":[56,167],"speed":1,"motion":"swing","amplitude":18},{"id":"far-shin","phase":-0.45,"pivot":[85,218],"speed":1,"motion":"swing","amplitude":8,"baseAngle":6},{"id":"near-shin","phase":2.69159,"pivot":[95,218],"speed":1,"motion":"swing","amplitude":8,"baseAngle":6},{"id":"far-arm","phase":3.14159,"pivot":[83,84],"speed":1,"motion":"swing","amplitude":8},{"id":"near-arm","phase":0,"pivot":[97,85],"speed":1,"motion":"swing","amplitude":11},{"id":"far-forearm","phase":2.84159,"pivot":[81,123],"speed":1,"motion":"swing","amplitude":2},{"id":"near-forearm","phase":-0.3,"pivot":[99,124],"speed":1,"motion":"swing","amplitude":4},{"id":"torso","phase":1.5708,"pivot":[90,155],"speed":2,"motion":"bob","amplitude":1.8}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 180 300\">\u003cg id=\"far-arm\" opacity=\"0.72\">\u003cpath d=\"M79 89C85 85 91 89 96 97L111 117C115 122 113 129 108 132C102 135 97 131 92 126L72 106C66 100 71 92 79 89Z\"/>\u003cg id=\"far-forearm\">\u003cpath d=\"M102 117C108 115 116 120 124 122L145 126C148 124 150 121 153 122C155 123 154 125 154 126C160 125 163 129 161 134C160 138 156 140 151 139L143 136C128 136 117 135 105 133C96 132 95 121 102 117Z\"/>\u003cg id=\"bow\">\u003cpath d=\"M126 20C127 19 128 21 128 23C130 34 141 49 147 65C156 87 159 109 159 131C159 156 154 182 144 204C138 218 128 231 125 244C124 247 122 246 123 243C125 227 134 214 140 198C148 177 153 153 153 132C153 107 150 87 143 67C137 50 127 34 126 23Z\"/>\u003cpath d=\"M126.1 22Q126.5 21 127.3 22L124.4 244Q123.8 245 123.2 244Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003cg id=\"far-thigh\" opacity=\"0.72\">\u003cpath d=\"M69 157C80 153 88 162 92 176C96 191 101 208 107 223C110 230 107 236 101 238C94 240 89 236 86 229L63 184C57 171 60 161 69 157Z\"/>\u003cg id=\"far-shin\">\u003cpath d=\"M96 221C102 218 108 223 109 231C111 242 107 253 108 264L110 280C111 284 107 286 102 285C99 285 97 281 97 277L93 251C91 238 87 226 96 221Z\"/>\u003cg id=\"far-foot\">\u003cpath d=\"M96 271Q103 274 110 270L112 280C116 283 122 285 128 286C131 287 132 290 129 291Q119 293 108 291Q102 292 96 291C94 285 98 281 96 271Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003cg id=\"near-thigh\">\u003cpath d=\"M64 158C74 155 82 164 81 177C79 195 71 214 65 230C63 237 56 240 50 236C46 234 46 228 47 222L53 179C54 168 55 161 64 158Z\"/>\u003cg id=\"near-shin\">\u003cpath d=\"M52 221C59 218 67 223 65 232C62 246 55 255 52 266L48 281C47 286 42 287 38 284C34 282 36 276 37 271L42 248C44 236 44 225 52 221Z\"/>\u003cg id=\"near-foot\">\u003cpath d=\"M36 269Q42 273 52 271L49 280C51 284 58 286 65 287C69 288 70 291 65 292L49 292Q43 291 34 292C31 288 34 282 35 278Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003cg id=\"torso\">\u003cpath d=\"M28 79L20 52Q18 49 18 43L22 47L24 54L31 78ZM34 79L30 50Q27 47 27 39L32 45L33 52L37 79ZM23 81L12 61Q8 58 7 51L13 55L16 62L26 80Z\"/>\u003cpath d=\"M19 78Q28 75 39 72L55 135C56 140 52 145 47 145C43 145 41 142 40 139Z\"/>\u003cpath d=\"M68 78C77 76 87 80 91 90C96 101 95 114 90 126Q86 136 88 143C90 155 97 171 99 180Q92 185 81 185L77 179L77 187Q60 192 40 185C45 172 51 157 54 143C56 132 49 120 49 106C48 93 55 83 68 78Z\"/>\u003cpath d=\"M52 138Q66 143 89 137L90 145Q70 151 51 146ZM86 146Q94 145 97 151C99 158 96 165 90 165C84 165 81 157 83 151Z\"/>\u003c/g>\u003cg id=\"head\">\u003cpath d=\"M60 45C62 35 77 32 87 39C93 43 94 49 93 54L99 62Q100 64 94 65L94 68L92 69Q95 76 88 77L82 77Q79 82 83 87C76 91 65 89 61 84Q68 76 65 69C59 62 57 54 60 45Z\"/>\u003cpath d=\"M48 54C55 49 55 35 65 29C73 24 85 28 96 21C95 28 92 34 88 38Q94 38 101 35C98 42 88 48 76 50Q60 54 48 54Z\"/>\u003cpath d=\"M67 41C56 34 45 29 41 18Q47 21 51 21C46 17 42 12 40 7C51 9 60 16 63 23L58 21C64 26 65 33 69 38Z\"/>\u003c/g>\u003cg id=\"near-arm\">\u003cpath d=\"M64 89C72 86 79 93 76 103C73 113 64 127 56 137C52 142 45 143 41 138C37 134 39 128 42 122L53 97C56 92 59 90 64 89Z\"/>\u003cg id=\"near-forearm\">\u003cpath d=\"M41 130C44 126 50 125 55 121L74 106Q76 103 77 99C78 96 81 96 82 99L82 102L87 98Q91 96 92 100L89 106C87 111 83 114 78 115C71 123 63 133 53 139C46 144 37 139 41 130Z\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

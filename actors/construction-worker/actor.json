@@ -1,0 +1,35 @@
+{
+  "actorId": "construction-worker",
+  "name": "Construction Worker",
+  "description": "A rugged laborer wearing protective gear, essential for urban development or industrial scenes. This character can carry_beam, hammer, idle, walk, or wave. Whether building a skyscraper or working as a kisan on a rural project, this figure represents the grit and physical effort required in everyday hard-labor environments.",
+  "category": "character",
+  "tags": [
+    "construction",
+    "worker",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "hammer"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

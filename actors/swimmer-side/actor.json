@@ -1,0 +1,34 @@
+{
+  "actorId": "swimmer-side",
+  "name": "Swimmer",
+  "description": "An athletic individual wearing a sleek swimsuit and goggles. This character is perfect for competitive sports, summer leisure, or aquatic training scenes. The swimmer can dive into the pool, freestyle through the water, float on the surface, or tread water while waiting for the next lap in a high-energy aquatic environment.",
+  "category": "character",
+  "tags": [
+    "swimmer",
+    "character",
+    "everyday",
+    "silhouette",
+    "float",
+    "freestyle",
+    "dive"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "float",
+  "version": 2,
+  "tier": "basic"
+}

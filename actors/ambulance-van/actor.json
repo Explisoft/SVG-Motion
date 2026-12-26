@@ -1,0 +1,29 @@
+{
+  "actorId": "ambulance-van",
+  "name": "Ambulance",
+  "description": "A boxy, high-clearance emergency vehicle equipped with flashing roof lights and medical markings. Essential for urban rescue and hospital drama sequences. It can remain in an idle_flash state, perform a high-speed rush through traffic, or navigate city streets with a drive_siren action to signal an urgent medical emergency.",
+  "category": "vehicle",
+  "tags": [
+    "ambulance",
+    "van",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle flash",
+    "drive siren",
+    "rush"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "wheel-back",
+    "wheel-front",
+    "chassis",
+    "cabin",
+    "lights"
+  ],
+  "defaultAction": "idle_flash",
+  "version": 2,
+  "tier": "basic"
+}

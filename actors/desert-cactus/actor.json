@@ -1,0 +1,27 @@
+{
+  "actorId": "desert-cactus",
+  "name": "Saguaro Cactus",
+  "description": "A tall, iconic saguaro cactus with thick, prickly arms reaching toward the sun. This succulent defines arid desert biomes and dry, sandy landscapes. It exhibits a heat shimmer, idle state, or slight sway, capturing the harsh, sun-drenched beauty of a vast, lonely, and scorching wilderness environment.",
+  "category": "nature",
+  "tags": [
+    "desert",
+    "cactus",
+    "nature",
+    "silhouette",
+    "idle",
+    "heat shimmer",
+    "slight sway"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

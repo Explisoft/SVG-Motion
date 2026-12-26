@@ -1,0 +1,28 @@
+{
+  "actorId": "python-slither",
+  "name": "Python / Snake",
+  "description": "A long, muscular serpent with scales and a flexible body. This reptile can coil, idle, slither, or strike with precision. Often found in dense jungles, desert sands, or exotic habitats. A classic saanp, it adds tension to wilderness adventures, nature documentaries, or mysterious, humid tropical forest exploration sequences.",
+  "category": "animal",
+  "tags": [
+    "python",
+    "slither",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "coil",
+    "strike"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 180",
+  "partIds": [
+    "body-mid",
+    "body-back",
+    "tail-tip",
+    "neck",
+    "head",
+    "jaw"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

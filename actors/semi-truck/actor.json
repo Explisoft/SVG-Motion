@@ -1,0 +1,29 @@
+{
+  "actorId": "semi-truck",
+  "name": "18-Wheeler Cargo Truck",
+  "description": "A massive 18-wheeler heavy-duty freight hauler featuring a high cabin and extended chassis for long-haul logistics. Essential for highway drive sequences or industrial transport storytelling. It can rumble with heavy engine power, maintain a steady highway drive, or sit in idle. A dominant presence on any major road or shipping route.",
+  "category": "vehicle",
+  "tags": [
+    "semi",
+    "truck",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "highway drive",
+    "rumble"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "chassis",
+    "wheel-back",
+    "cabin",
+    "lights",
+    "wheel-front"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

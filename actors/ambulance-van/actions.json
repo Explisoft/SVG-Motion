@@ -1,0 +1,148 @@
+{
+  "drive_siren": [
+    {
+      "id": "wheel-back",
+      "pivot": [
+        74,
+        148
+      ],
+      "speed": 190,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "wheel-front",
+      "pivot": [
+        258,
+        148
+      ],
+      "speed": 190,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "chassis",
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 8,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "cabin",
+      "pivot": [
+        254,
+        95
+      ],
+      "speed": 8,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "lights",
+      "pivot": [
+        170,
+        30
+      ],
+      "speed": 10,
+      "motion": "pulse",
+      "amplitude": 0.12
+    },
+    {
+      "id": "exhaust",
+      "pivot": [
+        30,
+        131
+      ],
+      "speed": 5,
+      "motion": "pulse",
+      "amplitude": 0.15
+    }
+  ],
+  "idle_flash": [
+    {
+      "id": "chassis",
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 12,
+      "motion": "bob",
+      "amplitude": 0.4
+    },
+    {
+      "id": "lights",
+      "pivot": [
+        170,
+        30
+      ],
+      "speed": 10,
+      "motion": "pulse",
+      "amplitude": 0.12
+    }
+  ],
+  "rush": [
+    {
+      "id": "wheel-back",
+      "pivot": [
+        74,
+        148
+      ],
+      "speed": 314,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "wheel-front",
+      "pivot": [
+        258,
+        148
+      ],
+      "speed": 314,
+      "motion": "spin",
+      "amplitude": 360
+    },
+    {
+      "id": "chassis",
+      "pivot": [
+        170,
+        116
+      ],
+      "speed": 18,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "cabin",
+      "pivot": [
+        254,
+        95
+      ],
+      "speed": 18,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "lights",
+      "pivot": [
+        170,
+        30
+      ],
+      "speed": 18,
+      "motion": "pulse",
+      "amplitude": 0.162
+    },
+    {
+      "id": "exhaust",
+      "pivot": [
+        30,
+        131
+      ],
+      "speed": 9.9,
+      "motion": "pulse",
+      "amplitude": 0.18
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "actorId": "cloud-fluffy",
+  "name": "Fluffy Cloud",
+  "description": "A soft, voluminous cumulus formation drifting across the horizon. This meteorological element adds depth to outdoor scenes, from sunny meadows to dramatic weather transitions. It supports bob, drift, and expand actions. Ideal for establishing a peaceful mood, a bright day, or a changing sky in landscape-focused storytelling or serene nature-based cinematography.",
+  "category": "effect",
+  "tags": [
+    "cloud",
+    "fluffy",
+    "effect",
+    "space",
+    "silhouette",
+    "drift",
+    "bob",
+    "expand"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "rays",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "drift",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,28 @@
+{
+  "actorId": "hawk-side",
+  "name": "Hawk",
+  "description": "A sharp-eyed bird of prey with broad wings and a hooked beak, soaring high above the landscape. This avian hunter can flap its wings, hover in the breeze, soar gracefully, or dive at high speeds to catch prey. It is a symbol of keen vision and freedom in rugged, mountainous wilderness.",
+  "category": "animal",
+  "tags": [
+    "hawk",
+    "animal",
+    "birds",
+    "silhouette",
+    "soar",
+    "flap",
+    "dive"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "soar",
+  "version": 2,
+  "tier": "basic"
+}

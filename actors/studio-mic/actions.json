@@ -1,0 +1,70 @@
+{
+  "idle": [
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    },
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    }
+  ],
+  "sway": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2
+    },
+    {
+      "id": "moving-part",
+      "phase": -0.45,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 6
+    }
+  ],
+  "wave_pulse": [
+    {
+      "id": "moving-part",
+      "pivot": [
+        91,
+        88
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 2
+    },
+    {
+      "id": "glow",
+      "pivot": [
+        118,
+        62
+      ],
+      "speed": 1.6,
+      "motion": "pulse",
+      "amplitude": 0.12
+    }
+  ]
+}

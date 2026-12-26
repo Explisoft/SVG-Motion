@@ -1,0 +1,27 @@
+{
+  "actorId": "log-cabin",
+  "name": "Forest Log Cabin",
+  "description": "A rustic, hand-hewn wooden dwelling with a shingled roof and stone chimney. This cozy forest retreat features chimney_smoke rising into the trees and a warm lantern_flicker inside. It is the quintessential home for mountain explorers, wilderness survival stories, or quiet, isolated woodland life far from modern civilization.",
+  "category": "building",
+  "tags": [
+    "log",
+    "cabin",
+    "building",
+    "buildings",
+    "silhouette",
+    "static",
+    "chimney smoke",
+    "lantern flicker"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

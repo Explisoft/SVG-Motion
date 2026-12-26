@@ -1,0 +1,25 @@
+{
+  "actorId": "fallen-log",
+  "name": "Hollow Forest Log",
+  "description": "A decaying, moss-covered hollow tree trunk lying horizontally on the forest floor. This weathered wood provides a home for fungi and insects in damp, ancient woodlands. It stays static or features a moss sway, serving as a rustic, grounded detail for deep forest trails and overgrown, natural pathways.",
+  "category": "nature",
+  "tags": [
+    "fallen",
+    "log",
+    "nature",
+    "silhouette",
+    "static",
+    "moss sway"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

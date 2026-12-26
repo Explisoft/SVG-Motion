@@ -1,0 +1,29 @@
+{
+  "actorId": "vulture-circling",
+  "name": "Vulture",
+  "description": "A scavenging bird with a hunched posture, bald head, and broad, ragged wings. Often seen circling high above, this bird can circle_soar, flap, glide, or perch_hunch on dead branches. A grim symbol of death and decay, it is perfect for arid desert landscapes, battlefields, or ominous, desolate, and barren environments.",
+  "category": "animal",
+  "tags": [
+    "vulture",
+    "circling",
+    "animal",
+    "birds",
+    "silhouette",
+    "perch hunch",
+    "glide",
+    "circle soar"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

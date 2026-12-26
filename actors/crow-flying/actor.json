@@ -1,0 +1,29 @@
+{
+  "actorId": "crow-flying",
+  "name": "Crow",
+  "description": "A dark, intelligent scavenger bird with broad wings and a sharp beak. This avian can caw_perch, flap, glide, or hop_ground. Frequently seen in eerie graveyards, urban rooftops, or ominous forest settings, it is a classic omen in folklore, often used to signal mystery, change, or the presence of a dark, watchful observer.",
+  "category": "animal",
+  "tags": [
+    "crow",
+    "flying",
+    "animal",
+    "birds",
+    "silhouette",
+    "flap",
+    "glide",
+    "caw perch"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

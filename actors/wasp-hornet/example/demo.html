@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wasp / Hornet — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Wasp / Hornet</h2>
+    <div style="font-size:12px;color:#94a3b8;">wasp-hornet · v2 · 0 0 220 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"dart":[{"id":"wing-near","phase":0,"pivot":[109,81],"speed":24,"motion":"flap","amplitude":29,"baseAngle":-6},{"id":"wing-far","phase":0.18,"pivot":[111,79],"speed":24,"motion":"flap","amplitude":26,"baseAngle":-6},{"id":"thorax","phase":0,"pivot":[110,90],"speed":3,"motion":"swing","amplitude":4,"baseAngle":-6},{"id":"head","phase":0,"pivot":[149,97],"speed":3,"motion":"swing","amplitude":3.5,"baseAngle":-6},{"id":"abdomen","phase":-0.12,"pivot":[110,90],"speed":3,"motion":"swing","amplitude":4.5,"baseAngle":-6},{"id":"legs-near","phase":-0.3,"pivot":[108,98],"speed":3,"motion":"swing","amplitude":6,"baseAngle":-13},{"id":"legs-far","phase":-0.24,"pivot":[111,96],"speed":3,"motion":"swing","amplitude":5,"baseAngle":-10}],"hover_buzz":[{"id":"wing-near","phase":0,"pivot":[109,81],"speed":18,"motion":"flap","amplitude":23},{"id":"wing-far","phase":0.24,"pivot":[111,79],"speed":18,"motion":"flap","amplitude":21},{"id":"thorax","phase":0,"pivot":[110,90],"speed":1.8,"motion":"bob","amplitude":1.2},{"id":"head","phase":0,"pivot":[110,90],"speed":1.8,"motion":"bob","amplitude":1.2},{"id":"abdomen","phase":0,"pivot":[110,90],"speed":1.8,"motion":"bob","amplitude":1.2},{"id":"legs-near","phase":0,"pivot":[108,98],"speed":1.8,"motion":"bob","amplitude":1.2},{"id":"legs-far","phase":0,"pivot":[111,96],"speed":1.8,"motion":"bob","amplitude":1.2}],"sting_dive":[{"id":"wing-near","phase":0,"pivot":[109,81],"speed":22,"motion":"flap","amplitude":35,"baseAngle":-8},{"id":"wing-far","phase":0.12,"pivot":[111,79],"speed":22,"motion":"flap","amplitude":32,"baseAngle":-8},{"id":"thorax","phase":3.14159,"pivot":[110,90],"speed":22,"motion":"bob","amplitude":1.4},{"id":"head","phase":3.14159,"pivot":[110,90],"speed":22,"motion":"bob","amplitude":1.4},{"id":"abdomen","phase":2.95,"pivot":[110,90],"speed":22,"motion":"swing","amplitude":3,"baseAngle":7},{"id":"legs-near","phase":3.14159,"pivot":[108,98],"speed":22,"motion":"bob","amplitude":1.4,"baseAngle":-13},{"id":"legs-far","phase":3.14159,"pivot":[111,96],"speed":22,"motion":"bob","amplitude":1.4,"baseAngle":-10}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 220 180\">\u003cg id=\"thorax\">\u003cg id=\"wing-far\" opacity=\"0.72\">\u003cpath d=\"M124 87C115 79 102 60 94 42C88 29 88 19 93 18C100 16 111 27 118 39C127 54 132 72 130 83Q129 89 124 87Z\"/>\u003c/g>\u003cg id=\"legs-far\" opacity=\"0.72\">\u003cpath d=\"M119 97Q122 101 116 107L98 121Q94 124 88 123L72 123Q67 129 58 132Q65 126 68 120Q69 118 73 118L91 119Q104 109 113 98Z\"/>\u003cpath d=\"M128 98Q132 100 130 105L121 121Q128 128 132 135Q134 138 142 139Q136 141 131 139L118 125Q115 123 116 120L123 100Z\"/>\u003cpath d=\"M138 96Q143 96 144 101L147 113L163 117Q168 119 174 115Q171 121 164 121L145 117Q142 116 141 112Z\"/>\u003c/g>\u003cg id=\"abdomen\">\u003cpath d=\"M119 91C109 92 104 99 95 99C87 99 86 91 73 88C59 84 44 90 34 101C29 107 25 114 23 117L15 124L26 120C39 123 53 128 68 123C81 119 85 110 94 106C103 103 112 105 120 99Z\"/>\u003cpath d=\"M35 113C48 120 60 120 70 115C61 122 47 123 35 117Z\" opacity=\"0\"/>\u003c/g>\u003cpath d=\"M104 91C106 81 115 74 125 74C136 73 143 78 146 85Q148 90 155 87L156 95Q147 95 144 101C138 108 128 110 118 106C111 104 104 100 101 97Q104 95 104 91Z\"/>\u003cg id=\"head\">\u003cpath d=\"M146 81C149 75 157 73 164 76C171 79 174 85 172 92L169 97Q171 102 176 102Q172 106 167 102Q168 106 171 108Q164 108 161 102C153 104 147 100 145 94Q142 88 146 81Z\"/>\u003cpath d=\"M157 80Q155 72 154 63Q154 60 157 58C165 51 174 47 183 47C174 49 166 55 158 62Q159 71 162 79Z\"/>\u003cpath d=\"M164 82Q166 74 171 65Q172 62 176 61C186 59 197 60 205 65C194 62 184 63 175 65Q171 73 169 83Z\"/>\u003c/g>\u003cg id=\"legs-near\">\u003cpath d=\"M116 98C119 99 119 103 116 106L98 128Q96 131 92 132L65 140Q62 146 58 149L49 151Q56 147 60 140Q61 137 65 136L92 126Q102 110 109 101Q112 97 116 98Z\"/>\u003cpath d=\"M128 101Q133 101 132 107L128 129Q131 134 135 139L145 152Q148 154 155 153Q151 157 145 156Q142 156 140 152L124 133Q122 131 123 127L124 107Q124 103 128 101Z\"/>\u003cpath d=\"M138 98Q143 96 145 102L153 120Q161 122 171 127Q176 130 180 127L186 122Q184 129 178 132Q175 134 170 132L151 125Q148 124 147 121L137 104Q135 100 138 98Z\"/>\u003c/g>\u003cg id=\"wing-near\">\u003cpath opacity=\"0.46\" d=\"M126 85C116 89 88 81 66 69C48 59 31 45 28 35C26 28 34 28 44 31C65 37 96 51 116 68C124 75 131 81 126 85Z\"/>\u003cpath d=\"M127 83C117 73 106 64 92 56C75 46 54 36 36 31Q30 30 28 33Q28 27 38 29C58 33 83 45 99 55C113 64 124 74 127 83Z\"/>\u003cpath d=\"M125 84Q103 78 83 66Q66 55 49 43Q66 53 84 64Q100 72 112 77Q100 66 91 59Q104 67 117 79Z\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "hover_buzz";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

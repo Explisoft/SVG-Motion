@@ -1,0 +1,28 @@
+{
+  "actorId": "crescent-moon",
+  "name": "Crescent Moon",
+  "description": "A slender, curved lunar phase glowing against the night sky. This iconic celestial body is essential for nocturnal settings, romantic scenes, or cultural storytelling involving the chand. It supports drift, glow_pulse, and rise actions. Its presence adds a serene, mysterious, or melancholic mood to any outdoor night sequence or fantasy world.",
+  "category": "effect",
+  "tags": [
+    "crescent",
+    "moon",
+    "effect",
+    "space",
+    "silhouette",
+    "glow pulse",
+    "drift",
+    "rise"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "rays",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "glow_pulse",
+  "version": 2,
+  "tier": "basic"
+}

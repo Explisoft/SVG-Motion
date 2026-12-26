@@ -1,0 +1,29 @@
+{
+  "actorId": "city-bus",
+  "name": "City Bus",
+  "description": "A large, rectangular public transport vehicle with wide windows and passenger doors. Designed for urban commuting and transit routes. It can wait in an idle state at a stop, drive along city avenues, or execute a stop action to pick up passengers in a busy metropolitan or suburban environment.",
+  "category": "vehicle",
+  "tags": [
+    "city",
+    "bus",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "drive",
+    "stop"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "wheel-back",
+    "wheel-front",
+    "chassis",
+    "cabin",
+    "lights"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

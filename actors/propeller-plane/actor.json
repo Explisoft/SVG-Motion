@@ -1,0 +1,29 @@
+{
+  "actorId": "propeller-plane",
+  "name": "Vintage Propeller Plane",
+  "description": "A vintage-style aircraft featuring a singular nose-mounted propeller, fixed wings, and a classic fuselage. Evokes nostalgia for early aviation, bush piloting, or wartime reconnaissance. It can glide over landscapes, buzz low over fields, cruise through the clouds, or perform a short takeoff. Perfect for historical dramas or adventurous island exploration.",
+  "category": "vehicle",
+  "tags": [
+    "propeller",
+    "plane",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "cruise",
+    "takeoff",
+    "buzz"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 340 160",
+  "partIds": [
+    "wing-far",
+    "tail-fin",
+    "fuselage",
+    "wing-near",
+    "thruster",
+    "propeller"
+  ],
+  "defaultAction": "cruise",
+  "version": 2,
+  "tier": "basic"
+}

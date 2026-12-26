@@ -1,0 +1,28 @@
+{
+  "actorId": "bow-arrow-prop",
+  "name": "Bow & Arrow",
+  "description": "A traditional wooden longbow paired with a sharp, feathered arrow. This weapon can idle, draw_string, or release with precision. A staple for historical epics, woodland hunters, or ancient warriors, it captures the tension of a hunt or the focus of a skilled archer preparing to strike in a high-stakes battle.",
+  "category": "prop",
+  "tags": [
+    "bow",
+    "arrow",
+    "prop",
+    "props",
+    "silhouette",
+    "idle",
+    "draw string",
+    "release"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "bow",
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

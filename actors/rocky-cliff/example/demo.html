@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cliff Outcrop — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Cliff Outcrop</h2>
+    <div style="font-size:12px;color:#94a3b8;">rocky-cliff · v2 · 0 0 280 280</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"static":[{"id":"detail-moving","pivot":[140,140],"speed":0.5,"motion":"pulse","amplitude":0.002}],"subtle_shake":[{"id":"main-structure","phase":0,"pivot":[140,222],"speed":2.4,"motion":"swing","amplitude":4.5},{"id":"roof-top","phase":-0.12,"pivot":[140,104],"speed":2.4,"motion":"swing","amplitude":4.5},{"id":"detail-moving","phase":-0.2,"pivot":[140,140],"speed":2.4,"motion":"swing","amplitude":4.5}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 280 280\">\u003cg id=\"base\" opacity=\"0.72\">\u003cpath d=\"M8 269 Q12 263 24 256 L35 241 Q38 237 45 237 L55 235 Q64 224 70 208 L113 198 L157 211 Q167 225 187 230 L198 232 L217 249 Q221 252 230 252 L242 253 L254 263 Q264 265 269 271 Q228 273 192 272 L28 272 Q12 272 8 269Z\"/>\u003c/g>\u003cg id=\"main-structure\">\u003cpath d=\"M17 270 Q24 266 30 259 L48 240 Q54 235 58 221 L63 203 L74 194 Q78 181 79 166 L83 147 L79 152 Q77 151 79 142 L84 116 Q83 111 79 108 L88 84 Q93 71 107 65 L181 47 L237 52 Q248 54 243 65 L232 83 Q229 87 223 88 L199 94 L190 105 L168 111 Q163 113 160 120 L151 144 L142 152 Q137 161 139 174 L142 193 L136 186 Q137 199 146 209 L159 222 L163 234 Q174 244 189 247 L207 263 Q215 267 227 271 Q186 273 149 272 L50 272 Q29 273 17 270Z\"/>\u003cg id=\"roof-top\">\u003cpath d=\"M76 110 Q76 104 81 97 L88 86 L91 72 Q92 68 99 65 L119 57 L130 46 Q133 43 141 43 L163 42 Q177 40 190 34 Q198 31 208 33 L222 36 L245 34 Q254 33 260 36 Q257 44 251 51 L242 57 L239 65 Q237 69 231 70 L209 74 L199 81 Q195 84 189 84 L165 86 L148 96 L124 100 Q116 100 109 105 L96 114 L103 104 Q88 106 76 110Z\"/>\u003cg id=\"detail-moving\">\u003cpath d=\"M185 39 Q182 31 175 26 Q184 28 189 32 Q188 23 181 14 Q193 22 196 30 Q196 20 191 9 Q201 19 202 30 Q205 24 204 18 Q210 26 206 36 L202 40Z\"/>\u003c/g>\u003c/g>\u003cpath d=\"M68 224 Q71 214 73 204 L86 190 L94 161 Q94 178 90 194 L79 206Z M107 144 L113 123 L138 112 L119 127 Q114 137 107 144Z M121 220 Q128 227 134 230 L138 239 L154 248 L135 242 L130 233Z\" fill=\"none\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "static";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+  "dart": [
+    {
+      "id": "tail-fin",
+      "phase": 2.7,
+      "pivot": [
+        79,
+        90
+      ],
+      "speed": 3.6,
+      "motion": "swing",
+      "amplitude": 24
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        150,
+        90
+      ],
+      "speed": 3.6,
+      "motion": "sway",
+      "amplitude": 2.4
+    },
+    {
+      "id": "fin-near",
+      "phase": 0.4,
+      "pivot": [
+        166,
+        100
+      ],
+      "speed": 3.6,
+      "motion": "flap",
+      "amplitude": 7
+    },
+    {
+      "id": "fin-far",
+      "phase": 3.54159,
+      "pivot": [
+        193,
+        120
+      ],
+      "speed": 3.6,
+      "motion": "flap",
+      "amplitude": 5
+    }
+  ],
+  "hover": [
+    {
+      "id": "fin-near",
+      "phase": 0,
+      "pivot": [
+        166,
+        100
+      ],
+      "speed": 4.8,
+      "motion": "flap",
+      "amplitude": 14
+    },
+    {
+      "id": "fin-far",
+      "phase": 0.35,
+      "pivot": [
+        193,
+        120
+      ],
+      "speed": 4.8,
+      "motion": "flap",
+      "amplitude": 12
+    },
+    {
+      "id": "body",
+      "pivot": [
+        150,
+        90
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 1.4
+    }
+  ],
+  "swim": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        150,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 2
+    },
+    {
+      "id": "tail-fin",
+      "phase": 2.6,
+      "pivot": [
+        79,
+        90
+      ],
+      "speed": 1.6,
+      "motion": "swing",
+      "amplitude": 15
+    },
+    {
+      "id": "fin-near",
+      "phase": 0,
+      "pivot": [
+        166,
+        100
+      ],
+      "speed": 1.6,
+      "motion": "flap",
+      "amplitude": 11
+    },
+    {
+      "id": "fin-far",
+      "phase": 3.14159,
+      "pivot": [
+        193,
+        120
+      ],
+      "speed": 1.6,
+      "motion": "flap",
+      "amplitude": 9
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "actorId": "toad-side",
+  "name": "Toad",
+  "description": "A small, bumpy-skinned amphibian with a stout, squat body and short limbs. Found in damp, muddy environments, this creature can crawl slowly, hop_short distances, or perform an idle_puff to inflate its throat. Perfect for forest floor scenes, garden settings, or rainy swamp atmospheres where subtle, earthy wildlife is needed.",
+  "category": "animal",
+  "tags": [
+    "toad",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "idle puff",
+    "hop short",
+    "crawl"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle_puff",
+  "version": 2,
+  "tier": "basic"
+}

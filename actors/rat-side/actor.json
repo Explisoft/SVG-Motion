@@ -1,0 +1,29 @@
+{
+  "actorId": "rat-side",
+  "name": "Rat",
+  "description": "A small, agile rodent with a thin tail, twitching whiskers, and sharp senses. This creature can idle, rear_up, scurry, or sniff its surroundings. Often found in dark alleys, sewers, or rustic granaries. A persistent, quick-moving scavenger that adds grit and realism to urban, historical, or gritty survival story environments.",
+  "category": "animal",
+  "tags": [
+    "rat",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "scurry",
+    "sniff"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

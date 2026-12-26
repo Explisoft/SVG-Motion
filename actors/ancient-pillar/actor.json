@@ -1,0 +1,26 @@
+{
+  "actorId": "ancient-pillar",
+  "name": "Broken Temple Pillar",
+  "description": "A weathered, crumbling stone column from a forgotten mandir or classical ruin. This relic of antiquity can remain static or perform a dramatic crumble_shake as if collapsing from age or earthquake. Essential for archaeological expeditions, historical fantasy, or scenes depicting the slow decay of once-great civilizations throughout the ages.",
+  "category": "building",
+  "tags": [
+    "ancient",
+    "pillar",
+    "building",
+    "buildings",
+    "silhouette",
+    "static",
+    "crumble shake"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

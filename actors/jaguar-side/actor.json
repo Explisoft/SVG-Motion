@@ -1,0 +1,29 @@
+{
+  "actorId": "jaguar-side",
+  "name": "Jaguar",
+  "description": "A powerful, spotted big cat with a muscular frame and a broad head. The apex predator of dense rainforests and jungle biomes. It can prowl silently, run, idle, or roar. This elusive hunter is a symbol of raw jungle strength, often depicted stalking through dark, humid, and mysterious tropical foliage with intense focus.",
+  "category": "animal",
+  "tags": [
+    "jaguar",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "prowl",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

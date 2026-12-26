@@ -1,0 +1,137 @@
+{
+  "big_jump": [
+    {
+      "id": "thorax",
+      "pivot": [
+        124,
+        87
+      ],
+      "speed": 1.25,
+      "motion": "bob",
+      "amplitude": 12
+    },
+    {
+      "id": "legs-near",
+      "phase": 1.5708,
+      "pivot": [
+        122,
+        94
+      ],
+      "speed": 1.25,
+      "motion": "swing",
+      "amplitude": 32
+    },
+    {
+      "id": "legs-far",
+      "phase": 1.5708,
+      "pivot": [
+        122,
+        92
+      ],
+      "speed": 1.25,
+      "motion": "swing",
+      "amplitude": 30
+    },
+    {
+      "id": "abdomen",
+      "phase": 4.71239,
+      "pivot": [
+        110,
+        90
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 8
+    },
+    {
+      "id": "head",
+      "phase": 1.5708,
+      "pivot": [
+        145,
+        80
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 3
+    }
+  ],
+  "idle": [
+    {
+      "id": "thorax",
+      "pivot": [
+        124,
+        87
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    },
+    {
+      "id": "abdomen",
+      "phase": 3.14159,
+      "pivot": [
+        110,
+        90
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.55
+    },
+    {
+      "id": "head",
+      "phase": 0,
+      "pivot": [
+        145,
+        80
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.8
+    }
+  ],
+  "walk": [
+    {
+      "id": "legs-near",
+      "phase": 0,
+      "pivot": [
+        122,
+        94
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 10
+    },
+    {
+      "id": "legs-far",
+      "phase": 3.14159,
+      "pivot": [
+        122,
+        92
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 10
+    },
+    {
+      "id": "thorax",
+      "pivot": [
+        124,
+        87
+      ],
+      "speed": 2.8,
+      "motion": "bob",
+      "amplitude": 0.9
+    },
+    {
+      "id": "abdomen",
+      "phase": 3.14159,
+      "pivot": [
+        110,
+        90
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 1.5
+    }
+  ]
+}

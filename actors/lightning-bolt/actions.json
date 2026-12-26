@@ -1,0 +1,168 @@
+{
+  "flicker": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 8,
+      "motion": "pulse",
+      "amplitude": 0.09
+    },
+    {
+      "id": "accent",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 8,
+      "motion": "pulse",
+      "amplitude": 0.09
+    },
+    {
+      "id": "rays",
+      "phase": 0.8,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 16,
+      "motion": "pulse",
+      "amplitude": 0.17
+    },
+    {
+      "id": "halo",
+      "phase": -0.4,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 8,
+      "motion": "pulse",
+      "opacity": 0.7,
+      "amplitude": 0.12
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    }
+  ],
+  "pulse": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.6,
+      "motion": "pulse",
+      "amplitude": 0.11
+    },
+    {
+      "id": "accent",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.6,
+      "motion": "pulse",
+      "amplitude": 0.11
+    },
+    {
+      "id": "rays",
+      "phase": 0.65,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 7.2,
+      "motion": "pulse",
+      "amplitude": 0.18
+    },
+    {
+      "id": "halo",
+      "phase": -0.45,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.6,
+      "motion": "pulse",
+      "opacity": 0.72,
+      "amplitude": 0.14
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    }
+  ],
+  "strike": [
+    {
+      "id": "core",
+      "phase": -2.35,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 28,
+      "baseAngle": 5
+    },
+    {
+      "id": "accent",
+      "phase": -2.35,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 28,
+      "baseAngle": 5
+    },
+    {
+      "id": "halo",
+      "phase": -2.35,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.2,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "rays",
+      "phase": -2.35,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 3.2,
+      "motion": "pulse",
+      "amplitude": 0.15
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    }
+  ]
+}

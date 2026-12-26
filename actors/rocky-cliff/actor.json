@@ -1,0 +1,25 @@
+{
+  "actorId": "rocky-cliff",
+  "name": "Cliff Outcrop",
+  "description": "A rugged, vertical stone precipice with sharp, weathered edges and a massive, imposing base. This geological feature defines canyons, coastlines, and treacherous mountain passes. It remains static or exhibits a subtle_shake, perfect for dramatic adventure storytelling, cinematic establishing shots of wild terrain, or dangerous, high-stakes environments where the earth feels ancient.",
+  "category": "nature",
+  "tags": [
+    "rocky",
+    "cliff",
+    "nature",
+    "silhouette",
+    "static",
+    "subtle shake"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

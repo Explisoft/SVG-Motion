@@ -1,0 +1,35 @@
+{
+  "actorId": "surgeon-scrubs",
+  "name": "Surgeon",
+  "description": "A medical professional dressed in sterile blue scrubs, mask, and cap. This character is vital for hospital dramas, emergency room scenes, or scientific research stories. The surgeon can operate on patients, point at medical charts, walk through clinical hallways, or stand in an idle, focused state during a critical procedure.",
+  "category": "character",
+  "tags": [
+    "surgeon",
+    "scrubs",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "operate"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

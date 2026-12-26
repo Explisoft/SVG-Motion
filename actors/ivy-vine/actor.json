@@ -1,0 +1,26 @@
+{
+  "actorId": "ivy-vine",
+  "name": "Hanging Vine",
+  "description": "A trailing, leafy green climbing plant that hangs gracefully from walls or branches. These vines add a wild, overgrown aesthetic to ruins, old stone buildings, or dense forest canopies. They perform a sway slow or swing motion, ideal for creating a sense of age, neglect, or natural, untamed beauty.",
+  "category": "nature",
+  "tags": [
+    "ivy",
+    "vine",
+    "nature",
+    "silhouette",
+    "sway slow",
+    "swing"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "sway_slow",
+  "version": 2,
+  "tier": "basic"
+}

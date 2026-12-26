@@ -1,0 +1,31 @@
+{
+  "actorId": "coder-laptop",
+  "name": "Developer / Hacker",
+  "description": "A focused developer or hacker hunched over a laptop, capturing the essence of modern digital work. Ideal for office, bedroom, or tech-noir settings. This character can idle_sit, stretch, think, or type, representing the intense concentration of a programmer or cyber-criminal working late into the night on complex software projects.",
+  "category": "character",
+  "tags": [
+    "coder",
+    "laptop",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle sit",
+    "type",
+    "think"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "torso",
+    "head",
+    "cloak",
+    "prop",
+    "near-arm"
+  ],
+  "defaultAction": "idle_sit",
+  "version": 2,
+  "tier": "basic"
+}

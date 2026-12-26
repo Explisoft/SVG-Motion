@@ -1,0 +1,245 @@
+{
+  "idle": [
+    {
+      "id": "body",
+      "pivot": [
+        173,
+        122
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "head",
+      "phase": 0.28,
+      "pivot": [
+        223,
+        113
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.7
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0.18,
+      "pivot": [
+        211,
+        133
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.4
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0.32,
+      "pivot": [
+        243,
+        150
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.3
+    },
+    {
+      "id": "tail",
+      "phase": 0.85,
+      "pivot": [
+        108,
+        131
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.55
+    }
+  ],
+  "rear_up": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        133,
+        134
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": -16
+    },
+    {
+      "id": "head",
+      "phase": 0,
+      "pivot": [
+        133,
+        134
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": -16
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0,
+      "pivot": [
+        133,
+        134
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": -16
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0,
+      "pivot": [
+        133,
+        134
+      ],
+      "speed": 2.4,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": -16
+    },
+    {
+      "id": "tail",
+      "phase": 0,
+      "pivot": [
+        108,
+        131
+      ],
+      "speed": 3,
+      "motion": "swing",
+      "amplitude": 12
+    }
+  ],
+  "scurry": [
+    {
+      "id": "hind-leg-near",
+      "phase": 0,
+      "pivot": [
+        133,
+        134
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 30
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0,
+      "pivot": [
+        243,
+        150
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 26
+    },
+    {
+      "id": "hind-leg-far",
+      "phase": 3.14159,
+      "pivot": [
+        166,
+        149
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 30
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 3.14159,
+      "pivot": [
+        211,
+        133
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 26
+    },
+    {
+      "id": "body",
+      "pivot": [
+        173,
+        122
+      ],
+      "speed": 6.4,
+      "motion": "bob",
+      "amplitude": 2.4,
+      "baseAngle": 5
+    },
+    {
+      "id": "head",
+      "phase": 0.28,
+      "pivot": [
+        223,
+        113
+      ],
+      "speed": 6.4,
+      "motion": "sway",
+      "amplitude": 2.2,
+      "baseAngle": 7
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        108,
+        131
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 11
+    }
+  ],
+  "sniff": [
+    {
+      "id": "head",
+      "phase": 0.45,
+      "pivot": [
+        223,
+        113
+      ],
+      "speed": 2.3,
+      "motion": "sway",
+      "amplitude": 4.8,
+      "baseAngle": 6
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0.22,
+      "pivot": [
+        211,
+        133
+      ],
+      "speed": 2.3,
+      "motion": "sway",
+      "amplitude": 1.6
+    },
+    {
+      "id": "body",
+      "pivot": [
+        173,
+        122
+      ],
+      "speed": 2.3,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        108,
+        131
+      ],
+      "speed": 2.3,
+      "motion": "sway",
+      "amplitude": 0.9
+    }
+  ]
+}

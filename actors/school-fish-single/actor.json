@@ -1,0 +1,29 @@
+{
+  "actorId": "school-fish-single",
+  "name": "Tropical Fish",
+  "description": "A vibrant, small aquatic creature with delicate fins and a streamlined body. This tropical fish can dart, hover, or swim gracefully through coral reefs or underwater scenes. Essential for marine life, ocean exploration, or peaceful aquarium settings. A colorful, fluid swimmer that brings life to any aquatic environment.",
+  "category": "animal",
+  "tags": [
+    "school",
+    "fish",
+    "single",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "swim",
+    "dart"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 180",
+  "partIds": [
+    "tail-fin",
+    "fin-far",
+    "body",
+    "head",
+    "jaw",
+    "fin-near"
+  ],
+  "defaultAction": "swim",
+  "version": 2,
+  "tier": "basic"
+}

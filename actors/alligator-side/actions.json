@@ -1,0 +1,252 @@
+{
+  "crawl": [
+    {
+      "id": "tail",
+      "phase": -0.65,
+      "pivot": [
+        102,
+        128
+      ],
+      "speed": 2,
+      "motion": "sway",
+      "amplitude": 3.2
+    },
+    {
+      "id": "hind-leg-far",
+      "phase": 0,
+      "pivot": [
+        123,
+        134
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 15
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 3.14159,
+      "pivot": [
+        197,
+        134
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        163,
+        126
+      ],
+      "speed": 4,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "hind-leg-near",
+      "phase": 3.14159,
+      "pivot": [
+        128,
+        137
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 15
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0,
+      "pivot": [
+        202,
+        137
+      ],
+      "speed": 2,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "head",
+      "phase": -0.25,
+      "pivot": [
+        217,
+        119
+      ],
+      "speed": 4,
+      "motion": "sway",
+      "amplitude": 0.65
+    }
+  ],
+  "idle": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        163,
+        126
+      ],
+      "speed": 1.25,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "tail",
+      "phase": 0.45,
+      "pivot": [
+        102,
+        128
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 0.55
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0.12,
+      "pivot": [
+        197,
+        134
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 0.35
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0.2,
+      "pivot": [
+        202,
+        137
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 0.4
+    },
+    {
+      "id": "head",
+      "phase": 0.3,
+      "pivot": [
+        217,
+        119
+      ],
+      "speed": 1.25,
+      "motion": "sway",
+      "amplitude": 0.45
+    }
+  ],
+  "snap_jaw": [
+    {
+      "id": "head",
+      "phase": -2.55,
+      "pivot": [
+        217,
+        119
+      ],
+      "speed": 6,
+      "motion": "swing",
+      "amplitude": 20,
+      "baseAngle": 2
+    },
+    {
+      "id": "body",
+      "phase": -2.8,
+      "pivot": [
+        163,
+        126
+      ],
+      "speed": 6,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "tail",
+      "phase": -2.95,
+      "pivot": [
+        102,
+        128
+      ],
+      "speed": 6,
+      "motion": "sway",
+      "amplitude": 3
+    },
+    {
+      "id": "hind-leg-far",
+      "pivot": [
+        123,
+        134
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "hind-leg-near",
+      "pivot": [
+        128,
+        137
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "foreleg-far",
+      "pivot": [
+        197,
+        134
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "foreleg-near",
+      "pivot": [
+        202,
+        137
+      ],
+      "motion": "hold"
+    }
+  ],
+  "swim_stealth": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        163,
+        126
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.55
+    },
+    {
+      "id": "tail",
+      "phase": -0.65,
+      "pivot": [
+        102,
+        128
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 6
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0,
+      "pivot": [
+        202,
+        137
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 4
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 3.14159,
+      "pivot": [
+        197,
+        134
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 4
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "actorId": "archaeopteryx-side",
+  "name": "Archaeopteryx",
+  "description": "A transitional avian dinosaur featuring primitive feathers, a long bony tail, and sharp teeth. It can run on the ground, perform a flap_hop, or glide between ancient trees. A fascinating subject for paleontological scenes, representing the early evolution of flight in the Jurassic era, bridging the gap between reptiles and birds.",
+  "category": "animal",
+  "tags": [
+    "archaeopteryx",
+    "animal",
+    "prehistoric",
+    "silhouette",
+    "run",
+    "flap hop",
+    "glide"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "run",
+  "version": 2,
+  "tier": "basic"
+}

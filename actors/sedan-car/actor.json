@@ -1,0 +1,29 @@
+{
+  "actorId": "sedan-car",
+  "name": "Sedan Car",
+  "description": "A classic four-door passenger automobile with a standard chassis and balanced proportions. Ideal for urban city scenes, family travel, or highway commutes. This vehicle can perform a brake dip, cruise at a steady drive, or execute a fast drive. It represents the quintessential modern road car for everyday traffic and suburban life.",
+  "category": "vehicle",
+  "tags": [
+    "sedan",
+    "car",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "drive",
+    "fast drive"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "wheel-back",
+    "wheel-front",
+    "cabin",
+    "chassis",
+    "lights"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

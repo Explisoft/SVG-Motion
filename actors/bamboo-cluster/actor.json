@@ -1,0 +1,26 @@
+{
+  "actorId": "bamboo-cluster",
+  "name": "Bamboo Stalks",
+  "description": "A vertical grove of segmented green stalks, dense and slender. These bamboo plants evoke a serene Asian garden or jungle edge. They perform a gentle sway or wind bend, ideal for peaceful nature scenes or tranquil forest settings where the breeze rustles through the hollow, tall wooden stems.",
+  "category": "nature",
+  "tags": [
+    "bamboo",
+    "cluster",
+    "nature",
+    "silhouette",
+    "gentle sway",
+    "wind bend"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "gentle_sway",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,35 @@
+{
+  "actorId": "businessman-briefcase",
+  "name": "Businessman with Briefcase",
+  "description": "A professional in a sharp suit carrying a leather briefcase, representing the modern corporate world. Ideal for urban cityscapes, office environments, or commute scenes. This character can check_watch, idle, run, walk, or wave, capturing the frantic pace of contemporary life or the structured routine of a typical city worker.",
+  "category": "character",
+  "tags": [
+    "businessman",
+    "briefcase",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,35 @@
+{
+  "actorId": "blacksmith-hammer",
+  "name": "Blacksmith",
+  "description": "A rugged, muscular craftsman wearing a leather apron, standing before a glowing forge. Essential for medieval armories, village smithies, or industrial revolution scenes. The blacksmith can idle, raise_hammer, strike_anvil, or wipe_brow, bringing the rhythmic, sparks-flying energy of metalwork and traditional craftsmanship to life in any historical drama.",
+  "category": "character",
+  "tags": [
+    "blacksmith",
+    "hammer",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "raise hammer",
+    "strike anvil"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

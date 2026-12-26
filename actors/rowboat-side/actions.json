@@ -1,0 +1,178 @@
+{
+  "bob": [
+    {
+      "id": "hull",
+      "phase": 1.5708,
+      "pivot": [
+        150,
+        96
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 3.4
+    },
+    {
+      "id": "bench",
+      "phase": 1.5708,
+      "pivot": [
+        150,
+        96
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 3.4
+    },
+    {
+      "id": "oar-far",
+      "phase": 1.38,
+      "pivot": [
+        146,
+        79
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 3.4
+    },
+    {
+      "id": "oar-near",
+      "phase": 1.27,
+      "pivot": [
+        154,
+        89
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 3.4
+    },
+    {
+      "id": "wake",
+      "phase": -0.45,
+      "pivot": [
+        150,
+        121
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 3.4
+    }
+  ],
+  "drift": [
+    {
+      "id": "hull",
+      "phase": 1.5708,
+      "pivot": [
+        150,
+        96
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": 3
+    },
+    {
+      "id": "bench",
+      "phase": 1.5708,
+      "pivot": [
+        150,
+        96
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": 3
+    },
+    {
+      "id": "oar-far",
+      "phase": 1.4,
+      "pivot": [
+        146,
+        79
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": 3
+    },
+    {
+      "id": "oar-near",
+      "phase": 1.32,
+      "pivot": [
+        154,
+        89
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": 3
+    },
+    {
+      "id": "wake",
+      "phase": -0.5,
+      "pivot": [
+        150,
+        121
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": 3
+    }
+  ],
+  "row": [
+    {
+      "id": "hull",
+      "phase": -0.35,
+      "pivot": [
+        150,
+        96
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "bench",
+      "phase": -0.35,
+      "pivot": [
+        150,
+        96
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 1.4
+    },
+    {
+      "id": "oar-far",
+      "phase": 0,
+      "pivot": [
+        146,
+        79
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 20
+    },
+    {
+      "id": "oar-near",
+      "phase": 0,
+      "pivot": [
+        154,
+        89
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 24
+    },
+    {
+      "id": "wake",
+      "phase": -0.8,
+      "pivot": [
+        150,
+        121
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.9
+    }
+  ]
+}

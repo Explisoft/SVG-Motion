@@ -1,0 +1,35 @@
+{
+  "actorId": "medieval-peasant",
+  "name": "Peasant with Lantern",
+  "description": "A humble villager carrying a lantern, dressed in simple period-appropriate clothing. This character can carry hay, run, or walk, reflecting the daily life of a commoner in a medieval setting. Ideal for village scenes, night-time exploration, or historical dramas depicting the struggles and routines of the working class.",
+  "category": "character",
+  "tags": [
+    "medieval",
+    "peasant",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

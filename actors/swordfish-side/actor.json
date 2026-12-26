@@ -1,0 +1,28 @@
+{
+  "actorId": "swordfish-side",
+  "name": "Swordfish",
+  "description": "A powerful marine predator characterized by its elongated, spear-like upper jaw and sleek, streamlined body. Built for speed in deep ocean currents, this fish can cruise, leap from the surface, or sprint after prey. A must-have for high-energy oceanic documentaries or dramatic underwater adventure sequences in deep sea biomes.",
+  "category": "animal",
+  "tags": [
+    "swordfish",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "cruise",
+    "sprint",
+    "leap"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 180",
+  "partIds": [
+    "tail-fin",
+    "fin-far",
+    "body",
+    "head",
+    "jaw",
+    "fin-near"
+  ],
+  "defaultAction": "cruise",
+  "version": 2,
+  "tier": "basic"
+}

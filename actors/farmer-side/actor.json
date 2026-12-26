@@ -1,0 +1,34 @@
+{
+  "actorId": "farmer-side",
+  "name": "Farmer with Straw Hat",
+  "description": "A hardworking agriculturalist wearing a wide-brimmed straw hat, representing the backbone of rural society. This character can dig, idle, sow, walk, and wave. Perfect for pastoral settings, agrarian lifestyle documentaries, or village life dramas, capturing the essential labor of a kisan tending to his fields under the morning sun.",
+  "category": "character",
+  "tags": [
+    "farmer",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "dig"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

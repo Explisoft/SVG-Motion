@@ -1,0 +1,30 @@
+{
+  "actorId": "firefly-bug",
+  "name": "Firefly",
+  "description": "A tiny, bioluminescent insect with delicate wings and a glowing abdomen. Often called a lightning bug, this creature adds a magical, nocturnal touch to forest scenes. It can dart through the dark, float gently between trees, or emit a rhythmic glow_pulse, perfect for capturing the wonder of a quiet summer night.",
+  "category": "animal",
+  "tags": [
+    "firefly",
+    "bug",
+    "animal",
+    "insects",
+    "silhouette",
+    "float",
+    "glow pulse",
+    "dart"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "float",
+  "version": 2,
+  "tier": "basic"
+}

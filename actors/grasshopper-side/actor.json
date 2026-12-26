@@ -1,0 +1,29 @@
+{
+  "actorId": "grasshopper-side",
+  "name": "Grasshopper",
+  "description": "A small, jumping insect with long hind legs and textured wings, often found in fields and meadows. This creature can walk through tall grass, remain idle, or perform a big_jump to escape predators. It is a classic sound and sight of summer, representing agricultural life and vibrant, sun-drenched outdoor scenes.",
+  "category": "animal",
+  "tags": [
+    "grasshopper",
+    "animal",
+    "insects",
+    "silhouette",
+    "idle",
+    "walk",
+    "big jump"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "wing-near",
+    "legs-near"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

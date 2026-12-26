@@ -1,0 +1,103 @@
+{
+  "draw_string": [
+    {
+      "id": "moving-part",
+      "phase": 0,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "sway",
+      "amplitude": 7
+    },
+    {
+      "id": "bow",
+      "phase": 3.14159,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "swing",
+      "amplitude": 2
+    },
+    {
+      "id": "body",
+      "phase": -0.3,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 0.55
+    }
+  ],
+  "idle": [
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.8
+    }
+  ],
+  "release": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "moving-part",
+      "phase": 1.5708,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 3.2,
+      "motion": "sway",
+      "amplitude": 5
+    },
+    {
+      "id": "bow",
+      "phase": -1.82,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 1.6
+    },
+    {
+      "id": "body",
+      "phase": 0.95,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 3.2,
+      "motion": "bob",
+      "amplitude": 0.35
+    },
+    {
+      "id": "glow",
+      "phase": 0.1,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 3.2,
+      "motion": "pulse",
+      "amplitude": 0.08
+    }
+  ]
+}

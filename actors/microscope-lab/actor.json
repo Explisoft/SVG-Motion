@@ -1,0 +1,27 @@
+{
+  "actorId": "microscope-lab",
+  "name": "Lab Microscope",
+  "description": "A precise scientific instrument with adjustable lenses and a sturdy metal frame, essential for modern research or detective investigations. It allows for detailed focus adjust actions to examine specimens. This clinical tool is a staple in laboratories, medical thrillers, or high-stakes science fiction scenes requiring intense, quiet discovery.",
+  "category": "prop",
+  "tags": [
+    "microscope",
+    "lab",
+    "prop",
+    "props",
+    "silhouette",
+    "idle",
+    "focus adjust",
+    "glow"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,29 @@
+{
+  "actorId": "jackal-side",
+  "name": "Jackal",
+  "description": "A slender, agile wild canine with pointed ears and a bushy tail. Frequently featured in fables and jungle tales as a clever, opportunistic scavenger. It can trot, run, idle, or howl at the moon. Often referred to as a gidar, it is a classic inhabitant of scrublands, dry forests, and nocturnal wilderness settings.",
+  "category": "animal",
+  "tags": [
+    "jackal",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "trot",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,27 @@
+{
+  "actorId": "village-cottage",
+  "name": "Thatched Cottage",
+  "description": "A quaint, humble dwelling with a thick thatched roof and rustic walls. This rural home features a smoke_puff from the hearth and a door_open action to welcome visitors. It is a perfect representation of a simple kisan lifestyle, historical folk tales, or peaceful life in a remote, charming countryside village.",
+  "category": "building",
+  "tags": [
+    "village",
+    "cottage",
+    "building",
+    "buildings",
+    "silhouette",
+    "static",
+    "smoke puff",
+    "door open"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "roof-top",
+    "detail-moving"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

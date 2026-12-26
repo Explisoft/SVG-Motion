@@ -1,0 +1,111 @@
+{
+  "block_jolt": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "moving-part",
+      "phase": 0.25,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 7
+    },
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.4,
+      "motion": "bob",
+      "amplitude": 1.6
+    },
+    {
+      "id": "glow",
+      "phase": 0.25,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.4,
+      "motion": "pulse",
+      "opacity": 0.7,
+      "amplitude": 0.08
+    }
+  ],
+  "gleam": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "moving-part",
+      "phase": 0.35,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 2.2
+    },
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.8,
+      "amplitude": 0.18
+    },
+    {
+      "id": "body",
+      "phase": 0.15,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    }
+  ],
+  "idle": [
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 1
+    },
+    {
+      "id": "moving-part",
+      "phase": 0.35,
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.6
+    }
+  ]
+}

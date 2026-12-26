@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sea Turtle — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Sea Turtle</h2>
+    <div style="font-size:12px;color:#94a3b8;">sea-turtle · v2 · 0 0 300 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"paddle":[{"id":"body","phase":0.8,"pivot":[146,90],"speed":2.6,"motion":"sway","amplitude":1.6},{"id":"tail-fin","phase":0.15,"pivot":[73,92],"speed":2.6,"motion":"swing","amplitude":6},{"id":"fin-near","phase":0,"pivot":[177,101],"speed":2.6,"motion":"swing","amplitude":15},{"id":"fin-far","phase":3.14159,"pivot":[174,77],"speed":2.6,"motion":"swing","amplitude":13}],"surface":[{"id":"body","phase":2.1,"pivot":[146,90],"speed":2.6,"motion":"sway","amplitude":2.2,"baseAngle":-3},{"id":"fin-near","phase":0,"pivot":[177,101],"speed":2.6,"motion":"swing","amplitude":12,"baseAngle":4},{"id":"fin-far","phase":0.18,"pivot":[174,77],"speed":2.6,"motion":"swing","amplitude":10,"baseAngle":3},{"id":"head","phase":1.85,"pivot":[207,83],"speed":2.6,"motion":"swing","amplitude":4,"baseAngle":-7},{"id":"tail-fin","phase":1.7,"pivot":[73,92],"speed":2.6,"motion":"swing","amplitude":3.5}],"swim_glide":[{"id":"body","phase":0,"pivot":[146,90],"speed":2.6,"motion":"bob","amplitude":2.8},{"id":"fin-far","phase":0.2,"pivot":[174,77],"speed":2.6,"motion":"swing","amplitude":5.5},{"id":"fin-near","phase":0.35,"pivot":[177,101],"speed":2.6,"motion":"swing","amplitude":5.5},{"id":"tail-fin","phase":1.2,"pivot":[73,92],"speed":1.8,"motion":"swing","amplitude":5.5}],"turn":[{"id":"tail-fin","phase":0,"pivot":[148,90],"speed":2.2,"motion":"sway","amplitude":14},{"id":"fin-far","phase":0,"pivot":[148,90],"speed":2.2,"motion":"sway","amplitude":14},{"id":"body","phase":0,"pivot":[148,90],"speed":2.2,"motion":"sway","amplitude":14},{"id":"head","phase":0,"pivot":[148,90],"speed":2.2,"motion":"sway","amplitude":14},{"id":"jaw","phase":0,"pivot":[148,90],"speed":2.2,"motion":"sway","amplitude":14},{"id":"fin-near","phase":0,"pivot":[148,90],"speed":2.2,"motion":"sway","amplitude":14}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 300 180\">\u003cg id=\"tail-fin\">\u003cpath d=\"M72 88 C63 86 54 89 46 95 C37 101 27 106 18 108 C17 109 19 111 22 112 C34 116 49 114 59 109 C68 105 76 99 78 95 C80 92 76 89 72 88 Z\"/>\u003c/g>\u003cg id=\"fin-far\" opacity=\"0.72\">\u003cpath d=\"M178 81 C186 82 196 78 203 70 C213 59 221 45 233 35 C236 32 239 31 240 33 C241 39 238 52 234 63 C228 78 220 91 207 98 C198 103 186 105 178 100 C171 96 171 86 178 81 Z\"/>\u003c/g>\u003cg id=\"body\">\u003cpath d=\"M29 91 C39 86 47 78 56 69 C78 47 103 34 135 34 C163 33 188 43 203 61 C210 69 213 78 216 86 C217 91 213 97 206 101 C187 112 162 116 133 116 C104 116 80 111 62 104 C52 100 46 97 37 96 C32 95 29 94 28 93 Q27 92 29 91 Z\"/>\u003c/g>\u003cg id=\"head\">\u003cpath d=\"M194 78 C203 81 215 81 225 74 C232 69 235 62 243 58 C252 53 264 54 272 59 C278 62 282 68 282 74 Q282 77 279 80 Q278 75 274 75 C266 75 260 79 254 83 C246 88 234 90 225 96 C216 102 205 104 197 98 C190 93 188 83 194 78 Z\"/>\u003c/g>\u003cg id=\"jaw\">\u003cpath d=\"M231 80 C238 77 244 77 250 79 C258 82 267 78 274 78 Q278 78 276 81 C271 87 263 91 253 92 C245 93 238 91 231 89 C226 87 226 82 231 80 Z\"/>\u003c/g>\u003cg id=\"fin-near\">\u003cpath d=\"M183 85 C194 83 204 89 205 97 C206 105 200 115 190 125 C177 137 157 149 137 155 C130 157 123 159 119 158 Q116 157 119 154 C129 144 140 131 148 119 C155 109 157 100 165 93 C170 88 177 86 183 85 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "swim_glide";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

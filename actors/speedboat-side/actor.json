@@ -1,0 +1,28 @@
+{
+  "actorId": "speedboat-side",
+  "name": "Speedboat",
+  "description": "A sleek, low-profile marine vessel with a sharp hull designed for cutting through water at high velocity. Perfect for coastal chases or lake recreation. It can bob gently on the waves, cruise across the surface, or skim fast with a trailing spray. An essential craft for nautical action and aquatic adventure scenes.",
+  "category": "vehicle",
+  "tags": [
+    "speedboat",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "bob",
+    "cruise",
+    "skim fast"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 340 160",
+  "partIds": [
+    "wake",
+    "hull",
+    "outboard",
+    "cabin",
+    "windshield",
+    "spray"
+  ],
+  "defaultAction": "cruise",
+  "version": 2,
+  "tier": "basic"
+}

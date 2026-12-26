@@ -1,0 +1,35 @@
+{
+  "actorId": "elderly-woman",
+  "name": "Elderly Woman",
+  "description": "A kind, graceful grandmother figure with a modest appearance, often seen in domestic or community settings. This character can idle, nod, sit, walk_slow, and wave. Perfect for nostalgic storytelling, intergenerational family dramas, or village life scenes, evoking the warmth and wisdom of a matriarch in her twilight years.",
+  "category": "character",
+  "tags": [
+    "elderly",
+    "woman",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk slow",
+    "wave"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

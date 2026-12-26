@@ -1,0 +1,92 @@
+{
+  "spin_fast": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 240,
+      "motion": "spin"
+    },
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 240,
+      "motion": "spin"
+    },
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 240,
+      "motion": "spin"
+    }
+  ],
+  "spin_slow": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 32,
+      "motion": "spin"
+    },
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 32,
+      "motion": "spin"
+    },
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 32,
+      "motion": "spin"
+    }
+  ],
+  "tick": [
+    {
+      "id": "base",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 6.28,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 6.28,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 6.28,
+      "motion": "swing",
+      "amplitude": 12
+    }
+  ]
+}

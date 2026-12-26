@@ -1,0 +1,27 @@
+{
+  "actorId": "open-book",
+  "name": "Open Book / Tome",
+  "description": "A weathered tome with thick, parchment pages spread wide, containing ancient spells or forgotten history. It can float bob, perform a page flip, or emit a soft glow pulse. Often found in libraries, studies, or held by a scholarly rishi, this prop represents the weight of accumulated human knowledge.",
+  "category": "prop",
+  "tags": [
+    "open",
+    "book",
+    "prop",
+    "props",
+    "silhouette",
+    "page flip",
+    "float bob",
+    "glow pulse"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "float_bob",
+  "version": 2,
+  "tier": "basic"
+}

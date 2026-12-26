@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rustic Fence Segment — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Rustic Fence Segment</h2>
+    <div style="font-size:12px;color:#94a3b8;">wooden-fence · v2 · 0 0 280 280</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"static":[{"id":"detail-moving","pivot":[140,140],"speed":0.6,"motion":"pulse","amplitude":0.003}],"wind_creak":[{"id":"main-structure","phase":0,"pivot":[140,222],"speed":2.6,"motion":"sway","amplitude":5.5},{"id":"roof-top","phase":-0.35,"pivot":[140,104],"speed":2.6,"motion":"sway","amplitude":5.5},{"id":"detail-moving","phase":-0.7,"pivot":[140,140],"speed":2.6,"motion":"sway","amplitude":5.5}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 280 280\">\u003cg id=\"base\" opacity=\"0.72\">\u003cpath d=\"M7 126 Q32 124 61 129 C89 133 109 135 137 132 C170 129 197 125 223 123 Q246 121 270 117 L273 121 L270 128 L274 130 L271 139 Q242 141 216 144 C183 146 162 153 134 154 C100 155 74 149 48 148 Q24 145 7 147 L9 139 L5 136 Z\"/>\u003cpath d=\"M8 200 Q35 199 61 202 C93 206 112 208 138 206 C170 203 203 200 230 196 Q253 193 272 194 L270 201 L274 205 L271 215 C239 215 214 221 185 223 Q159 225 135 228 C104 230 81 224 56 223 Q31 220 7 222 L10 215 L6 212 Z\"/>\u003c/g>\u003cg id=\"main-structure\">\u003cpath d=\"M22 90 Q33 87 46 91 C44 133 49 170 46 210 Q44 241 47 270 Q34 273 21 271 C24 241 20 215 22 183 Q25 138 22 90 Z\"/>\u003cpath d=\"M123 103 Q136 99 149 103 C147 131 151 158 148 186 C145 219 149 246 148 271 Q134 273 122 271 C125 242 121 217 124 188 Q127 148 123 103 Z\"/>\u003cpath d=\"M236 81 Q249 78 262 82 C260 120 264 154 261 189 C259 217 263 245 262 271 Q247 273 235 271 C238 240 234 212 237 178 Q239 130 236 81 Z\"/>\u003cpath d=\"M242 109 L240 120 Q231 112 222 110 C216 108 211 108 211 113 Q211 117 207 117 C201 115 203 108 207 105 Q214 99 225 103 Z\"/>\u003c/g>\u003cg id=\"roof-top\">\u003cpath d=\"M22 96 L21 83 Q26 77 32 65 Q33 63 35 66 L39 75 L41 72 Q44 79 47 84 L46 96 Z\"/>\u003cpath d=\"M123 109 L122 98 L127 91 L128 84 L132 87 L138 77 Q140 75 141 79 L150 97 L149 109 Z\"/>\u003cpath d=\"M236 88 L235 76 Q241 68 247 55 Q249 51 251 56 L255 64 L257 62 L263 75 L262 88 Z\"/>\u003c/g>\u003cg id=\"detail-moving\">\u003cpath fill-rule=\"evenodd\" d=\"M208 110 C214 110 218 118 218 125 L223 130 Q224 132 221 133 L218 150 Q217 154 212 155 L211 158 Q208 161 205 158 L204 155 Q199 154 198 150 L195 133 Q192 132 193 130 L198 125 C198 118 202 110 208 110 Z M208 114 C204 114 202 120 202 124 Q208 122 214 124 C214 120 212 114 208 114 Z M200 134 L203 148 Q208 151 213 148 L216 134 Q208 135 200 134 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "static";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

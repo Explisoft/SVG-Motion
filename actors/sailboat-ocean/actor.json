@@ -1,0 +1,29 @@
+{
+  "actorId": "sailboat-ocean",
+  "name": "Sailboat",
+  "description": "A graceful marine vessel featuring a tall mast, main sail, and jib. It relies on wind tilt to navigate the open sea, leaving a wake behind its hull. It can float rock in choppy waves or sail across vast oceans. Iconic for maritime adventures, nautical exploration, or serene coastal travel stories.",
+  "category": "vehicle",
+  "tags": [
+    "sailboat",
+    "ocean",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "float rock",
+    "sail",
+    "wind tilt"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 260",
+  "partIds": [
+    "wake",
+    "hull",
+    "mast",
+    "sail-main",
+    "sail-jib",
+    "flag"
+  ],
+  "defaultAction": "float_rock",
+  "version": 2,
+  "tier": "basic"
+}

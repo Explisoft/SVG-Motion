@@ -1,0 +1,27 @@
+{
+  "actorId": "rowboat-side",
+  "name": "Wooden Rowboat",
+  "description": "A simple, hand-crafted wooden vessel with a sturdy hull and two oars. Ideal for calm lakes, rivers, or quiet fishing scenes. It can bob gently on the water, drift with the current, or row steadily toward a destination. A timeless choice for peaceful, rustic, or solitary storytelling on the water.",
+  "category": "vehicle",
+  "tags": [
+    "rowboat",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "bob",
+    "row",
+    "drift"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 160",
+  "partIds": [
+    "wake",
+    "oar-far",
+    "bench",
+    "hull",
+    "oar-near"
+  ],
+  "defaultAction": "bob",
+  "version": 2,
+  "tier": "basic"
+}

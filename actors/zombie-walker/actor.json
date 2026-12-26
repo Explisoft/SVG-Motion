@@ -1,0 +1,35 @@
+{
+  "actorId": "zombie-walker",
+  "name": "Zombie",
+  "description": "A decaying, hunched humanoid figure with ragged limbs and a shambling gait. This horror-themed character evokes the undead or a bhoot. It is capable of idle_sway, lunge, reach, and shamble motions. Perfect for post-apocalyptic settings, haunted graveyards, or suspenseful thriller sequences where a slow, relentless threat is required to build tension.",
+  "category": "character",
+  "tags": [
+    "zombie",
+    "walker",
+    "character",
+    "horror",
+    "silhouette",
+    "idle sway",
+    "shamble",
+    "lunge"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle_sway",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,152 @@
+{
+  "pulse": [
+    {
+      "id": "halo",
+      "phase": -0.6,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.5,
+      "motion": "pulse",
+      "opacity": 0.72,
+      "amplitude": 0.08
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "rays",
+      "phase": -0.4,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.5,
+      "motion": "pulse",
+      "opacity": 0.8,
+      "amplitude": 0.06
+    },
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.5,
+      "motion": "pulse",
+      "opacity": 1,
+      "amplitude": 0.1
+    },
+    {
+      "id": "accent",
+      "phase": -0.2,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 1.5,
+      "motion": "pulse",
+      "opacity": 0.9,
+      "amplitude": 0.05
+    }
+  ],
+  "spin_fast": [
+    {
+      "id": "halo",
+      "pivot": [
+        123.5,
+        114
+      ],
+      "speed": 200,
+      "motion": "spin"
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        119.5,
+        117
+      ],
+      "speed": 200,
+      "motion": "spin"
+    },
+    {
+      "id": "rays",
+      "pivot": [
+        115.5,
+        115
+      ],
+      "speed": 200,
+      "motion": "spin"
+    },
+    {
+      "id": "core",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "accent",
+      "pivot": [
+        106.5,
+        121.5
+      ],
+      "speed": 200,
+      "motion": "spin"
+    }
+  ],
+  "spin_slow": [
+    {
+      "id": "halo",
+      "pivot": [
+        123.5,
+        114
+      ],
+      "speed": 85,
+      "motion": "spin"
+    },
+    {
+      "id": "outer-ring",
+      "pivot": [
+        119.5,
+        117
+      ],
+      "speed": 85,
+      "motion": "spin"
+    },
+    {
+      "id": "rays",
+      "pivot": [
+        115.5,
+        115
+      ],
+      "speed": 85,
+      "motion": "spin"
+    },
+    {
+      "id": "core",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "accent",
+      "pivot": [
+        106.5,
+        121.5
+      ],
+      "speed": 85,
+      "motion": "spin"
+    }
+  ]
+}

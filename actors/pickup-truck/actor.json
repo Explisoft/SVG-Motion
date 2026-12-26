@@ -1,0 +1,29 @@
+{
+  "actorId": "pickup-truck",
+  "name": "Pickup Truck",
+  "description": "A robust utility vehicle with a heavy-duty chassis, cabin, and rear bed. Built for hauling gear or navigating rough terrain, it excels in rural or industrial settings. It can idle in a driveway, drive along dirt roads, or endure an offroad bounce. A staple for kisan farm life or adventure.",
+  "category": "vehicle",
+  "tags": [
+    "pickup",
+    "truck",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "drive",
+    "offroad bounce"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "wheel-back",
+    "wheel-front",
+    "chassis",
+    "cabin",
+    "lights"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

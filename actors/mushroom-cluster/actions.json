@@ -1,0 +1,142 @@
+{
+  "bob": [
+    {
+      "id": "trunk",
+      "phase": 0,
+      "pivot": [
+        110,
+        254
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "branch-left",
+      "phase": 0.45,
+      "pivot": [
+        93,
+        174
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.7
+    },
+    {
+      "id": "branch-right",
+      "phase": 0.85,
+      "pivot": [
+        126,
+        166
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.6
+    },
+    {
+      "id": "canopy-back",
+      "phase": 1.2,
+      "pivot": [
+        104,
+        111
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.85
+    },
+    {
+      "id": "canopy-main",
+      "phase": 1.5,
+      "pivot": [
+        110,
+        122
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.15
+    }
+  ],
+  "idle": [
+    {
+      "id": "trunk",
+      "phase": 0,
+      "pivot": [
+        110,
+        254
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "branch-left",
+      "phase": 0.6,
+      "pivot": [
+        93,
+        174
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "branch-right",
+      "phase": 2.8,
+      "pivot": [
+        126,
+        166
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.55
+    },
+    {
+      "id": "canopy-back",
+      "phase": 1.2,
+      "pivot": [
+        104,
+        111
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.35
+    },
+    {
+      "id": "canopy-main",
+      "phase": 1.6,
+      "pivot": [
+        110,
+        122
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.45
+    }
+  ],
+  "spore_pulse": [
+    {
+      "id": "canopy-back",
+      "phase": 0.6,
+      "pivot": [
+        104,
+        111
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.82,
+      "amplitude": 0.035
+    },
+    {
+      "id": "canopy-main",
+      "phase": 0,
+      "pivot": [
+        110,
+        122
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.96,
+      "amplitude": 0.055
+    }
+  ]
+}

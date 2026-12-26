@@ -1,0 +1,30 @@
+{
+  "actorId": "woolly-rhino",
+  "name": "Woolly Rhino",
+  "description": "A stocky, thick-skinned prehistoric beast with a prominent horn and shaggy coat. This powerful herbivore can charge with immense force, idle in the cold, or walk through snowy plains. Ideal for scenes depicting the harsh Pleistocene epoch or encounters with formidable ancient creatures in a frozen, desolate wilderness landscape.",
+  "category": "animal",
+  "tags": [
+    "woolly",
+    "rhino",
+    "animal",
+    "prehistoric",
+    "silhouette",
+    "idle",
+    "walk",
+    "charge"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

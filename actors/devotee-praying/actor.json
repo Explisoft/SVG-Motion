@@ -1,0 +1,31 @@
+{
+  "actorId": "devotee-praying",
+  "name": "Praying Devotee",
+  "description": "A humble figure captured in a moment of deep spiritual connection. Often seen in a mandir or quiet sanctuary, this character can bow, kneel, pray, or stand_namaste. The posture is serene and respectful, reflecting a life of faith, meditation, and devotion within a peaceful, traditional, or culturally rich environment.",
+  "category": "character",
+  "tags": [
+    "devotee",
+    "praying",
+    "character",
+    "devotional",
+    "silhouette",
+    "pray",
+    "bow",
+    "kneel"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "torso",
+    "cloak",
+    "head",
+    "near-arm",
+    "prop"
+  ],
+  "defaultAction": "pray",
+  "version": 2,
+  "tier": "basic"
+}

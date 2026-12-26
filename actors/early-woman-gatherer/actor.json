@@ -1,0 +1,35 @@
+{
+  "actorId": "early-woman-gatherer",
+  "name": "Prehistoric Gatherer",
+  "description": "A primitive human figure dressed in simple furs or natural fibers, embodying the dawn of civilization. This character can carry_basket, forage, idle, look_around, and walk. Essential for historical documentaries or prehistoric survival narratives, depicting the daily life of a dedicated kisan ancestor searching for food in ancient landscapes.",
+  "category": "character",
+  "tags": [
+    "early",
+    "woman",
+    "gatherer",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Space Shuttle — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Space Shuttle</h2>
+    <div style="font-size:12px;color:#94a3b8;">space-shuttle · v2 · 0 0 340 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"glide":[{"id":"fuselage","phase":0,"pivot":[170,90],"speed":1.6,"motion":"swing","amplitude":3,"baseAngle":8},{"id":"exhaust-flame","phase":0,"pivot":[170,90],"speed":1.6,"motion":"swing","amplitude":3,"baseAngle":8},{"id":"wing-far","phase":0,"pivot":[170,90],"speed":1.6,"motion":"swing","amplitude":3,"baseAngle":8},{"id":"tail-fin","phase":0,"pivot":[170,90],"speed":1.6,"motion":"swing","amplitude":3,"baseAngle":8},{"id":"cockpit","phase":0,"pivot":[170,90],"speed":1.6,"motion":"swing","amplitude":3,"baseAngle":8},{"id":"wing-near","phase":0,"pivot":[170,90],"speed":1.6,"motion":"swing","amplitude":3,"baseAngle":8}],"launch":[{"id":"fuselage","phase":0,"pivot":[170,90],"speed":12,"motion":"swing","amplitude":2.2,"baseAngle":-22},{"id":"exhaust-flame","phase":0,"pivot":[170,90],"speed":12,"motion":"swing","amplitude":2.2,"baseAngle":-22},{"id":"wing-far","phase":0,"pivot":[170,90],"speed":12,"motion":"swing","amplitude":2.2,"baseAngle":-22},{"id":"tail-fin","phase":0,"pivot":[170,90],"speed":12,"motion":"swing","amplitude":2.2,"baseAngle":-22},{"id":"cockpit","phase":0,"pivot":[170,90],"speed":12,"motion":"swing","amplitude":2.2,"baseAngle":-22},{"id":"wing-near","phase":0,"pivot":[170,90],"speed":12,"motion":"swing","amplitude":2.2,"baseAngle":-22}],"reentry_glow":[{"id":"fuselage","phase":0,"pivot":[170,90],"speed":9,"motion":"swing","amplitude":4.5,"baseAngle":18},{"id":"exhaust-flame","phase":0,"pivot":[170,90],"speed":9,"motion":"swing","amplitude":4.5,"baseAngle":18},{"id":"wing-far","phase":0,"pivot":[170,90],"speed":9,"motion":"swing","amplitude":4.5,"baseAngle":18},{"id":"tail-fin","phase":0,"pivot":[170,90],"speed":9,"motion":"swing","amplitude":4.5,"baseAngle":18},{"id":"cockpit","phase":0,"pivot":[170,90],"speed":9,"motion":"swing","amplitude":4.5,"baseAngle":18},{"id":"wing-near","phase":0,"pivot":[170,90],"speed":9,"motion":"swing","amplitude":4.5,"baseAngle":18}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 340 180\">\u003cg id=\"fuselage\">\u003cg transform=\"rotate(-10 170 90)\">\u003cg id=\"exhaust-flame\">\u003cpath d=\"M73 86C61 84 47 89 32 85C36 89 42 92 47 93C36 94 26 98 15 98C26 103 40 104 50 102C45 106 40 109 35 111C48 111 63 107 74 101Z\"/>\u003c/g>\u003cg id=\"wing-far\" opacity=\"0.72\">\u003cpath d=\"M221 90C195 80 174 74 155 63L118 43Q115 41 111 41L98 41Q95 41 97 45L113 74Q116 81 111 91L121 101Z\"/>\u003c/g>\u003cg id=\"tail-fin\">\u003cpath d=\"M74 83Q82 77 81 64L76 26Q75 23 79 23L89 24Q92 24 95 28L126 63Q135 73 151 78L148 87Z\"/>\u003c/g>\u003cpath d=\"M76 79Q84 75 94 75C122 72 180 74 216 74Q223 74 229 78L240 89Q254 91 273 91C288 91 304 94 315 100Q321 104 314 108C301 115 283 117 260 117L117 114Q91 114 76 109L75 105L62 107Q59 101 60 97L69 95L61 95Q59 91 60 86L74 87L68 84L69 78Z\"/>\u003cg id=\"cockpit\">\u003cpath fill-rule=\"evenodd\" d=\"M209 77C219 75 225 71 235 71C247 70 253 73 261 79L275 89Q281 93 293 95L294 101L229 100ZM231 76L233 82L246 83L243 76Q238 75 231 76ZM247 76L251 83L263 87Q256 80 251 77Z\"/>\u003c/g>\u003cg id=\"wing-near\">\u003cpath d=\"M241 101Q228 106 213 111L183 120Q174 123 167 128L117 153Q111 156 106 156L89 155Q85 155 87 151L99 126Q102 120 101 115L98 103Q153 98 195 98Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "launch";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "actorId": "bat-flying",
+  "name": "Bat",
+  "description": "A nocturnal mammal with leathery, membrane-covered wings and small, pointed ears. This creature can hang_idle in caves, flap_fast through the night, or swoop down to hunt insects. Often associated with gothic horror, haunted ruins, or twilight forest biomes, it is the quintessential winged dweller of the dark, mysterious night.",
+  "category": "animal",
+  "tags": [
+    "bat",
+    "flying",
+    "animal",
+    "birds",
+    "silhouette",
+    "flap fast",
+    "glide",
+    "hang idle"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap_fast",
+  "version": 2,
+  "tier": "basic"
+}

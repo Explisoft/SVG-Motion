@@ -1,0 +1,182 @@
+{
+  "circle_lamp": [
+    {
+      "id": "wing-far",
+      "phase": 0.12,
+      "pivot": [
+        110,
+        84
+      ],
+      "speed": 6,
+      "motion": "flap",
+      "amplitude": 24,
+      "baseAngle": -7
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        110,
+        86
+      ],
+      "speed": 6,
+      "motion": "flap",
+      "amplitude": 36,
+      "baseAngle": -10
+    },
+    {
+      "id": "thorax",
+      "phase": 0,
+      "pivot": [
+        110,
+        90
+      ],
+      "speed": 1.5,
+      "motion": "bob",
+      "amplitude": 1.5,
+      "baseAngle": -6
+    },
+    {
+      "id": "abdomen",
+      "phase": -0.35,
+      "pivot": [
+        104,
+        92
+      ],
+      "speed": 1.5,
+      "motion": "swing",
+      "amplitude": 4,
+      "baseAngle": -4
+    },
+    {
+      "id": "head",
+      "phase": 0.2,
+      "pivot": [
+        153,
+        101
+      ],
+      "speed": 1.5,
+      "motion": "swing",
+      "amplitude": 2,
+      "baseAngle": -5
+    },
+    {
+      "id": "legs-far",
+      "phase": -0.45,
+      "pivot": [
+        109,
+        92
+      ],
+      "speed": 1.5,
+      "motion": "swing",
+      "amplitude": 2,
+      "baseAngle": 4
+    },
+    {
+      "id": "legs-near",
+      "phase": -0.55,
+      "pivot": [
+        111,
+        94
+      ],
+      "speed": 1.5,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": 5
+    }
+  ],
+  "flutter": [
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        110,
+        86
+      ],
+      "speed": 6,
+      "motion": "flap",
+      "amplitude": 32
+    },
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        110,
+        84
+      ],
+      "speed": 6,
+      "motion": "flap",
+      "amplitude": 30
+    },
+    {
+      "id": "thorax",
+      "phase": 3.14159,
+      "pivot": [
+        110,
+        90
+      ],
+      "speed": 6,
+      "motion": "bob",
+      "amplitude": 2
+    },
+    {
+      "id": "abdomen",
+      "phase": 2.8,
+      "pivot": [
+        104,
+        92
+      ],
+      "speed": 6,
+      "motion": "swing",
+      "amplitude": 3
+    }
+  ],
+  "glide": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        110,
+        84
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.2,
+      "baseAngle": -17
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        110,
+        86
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.5,
+      "baseAngle": -20
+    },
+    {
+      "id": "thorax",
+      "phase": 0.5,
+      "pivot": [
+        110,
+        90
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 1
+    },
+    {
+      "id": "abdomen",
+      "phase": -0.4,
+      "pivot": [
+        104,
+        92
+      ],
+      "speed": 2.6,
+      "motion": "swing",
+      "amplitude": 1.4
+    }
+  ]
+}

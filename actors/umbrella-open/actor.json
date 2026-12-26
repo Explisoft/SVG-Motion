@@ -1,0 +1,27 @@
+{
+  "actorId": "umbrella-open",
+  "name": "Open Umbrella",
+  "description": "A wide, canopy-style accessory used for protection against rain or sun. This open umbrella features a curved handle and fabric panels. It can bob gently in the breeze, perform a slow spin_slow, or tilt_wind to simulate stormy weather conditions. A common element for street scenes or rainy city walks.",
+  "category": "prop",
+  "tags": [
+    "umbrella",
+    "open",
+    "prop",
+    "props",
+    "silhouette",
+    "bob",
+    "tilt wind",
+    "spin slow"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "body",
+    "moving-part",
+    "glow"
+  ],
+  "defaultAction": "bob",
+  "version": 2,
+  "tier": "basic"
+}

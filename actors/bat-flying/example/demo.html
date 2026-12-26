@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bat — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Bat</h2>
+    <div style="font-size:12px;color:#94a3b8;">bat-flying · v2 · 0 0 240 200</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"flap_fast":[{"id":"wing-near","phase":0,"pivot":[124,96],"speed":4,"motion":"flap","amplitude":38},{"id":"wing-far","phase":0,"pivot":[120,92],"speed":4,"motion":"flap","amplitude":35},{"id":"body","phase":3.14159,"pivot":[120,102],"speed":4,"motion":"bob","amplitude":3},{"id":"tail","phase":2.8,"pivot":[100,110],"speed":4,"motion":"swing","amplitude":5}],"glide":[{"id":"wing-near","phase":0,"pivot":[124,96],"speed":2.6,"motion":"sway","amplitude":5.5},{"id":"wing-far","phase":0,"pivot":[120,92],"speed":2.6,"motion":"sway","amplitude":5.5},{"id":"body","phase":1.5708,"pivot":[120,102],"speed":2.6,"motion":"bob","amplitude":2.8},{"id":"tail","phase":2.8,"pivot":[100,110],"speed":2.6,"motion":"swing","amplitude":5.5}],"hang_idle":[{"id":"body","phase":0,"pivot":[120,102],"speed":1.92,"motion":"bob","amplitude":2.8},{"id":"tail","phase":-0.35,"pivot":[100,110],"speed":1.92,"motion":"sway","amplitude":5.5}],"swoop":[{"id":"wing-near","phase":0,"pivot":[124,96],"speed":2.6,"motion":"flap","amplitude":46},{"id":"wing-far","phase":0,"pivot":[120,92],"speed":2.6,"motion":"flap","amplitude":43},{"id":"body","phase":3.14159,"pivot":[120,102],"speed":2.6,"motion":"bob","amplitude":5},{"id":"tail","phase":2.8,"pivot":[100,110],"speed":2.6,"motion":"swing","amplitude":3}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 240 200\">\u003cg id=\"wing-far\" opacity=\"0.72\">\u003cpath d=\"M145 108 C143 89 140 72 131 57 C113 44 75 31 34 23 C45 34 54 47 58 60 C63 54 69 52 75 55 C83 59 89 70 92 80 C98 73 104 73 110 78 C117 84 121 94 122 103 C132 98 138 104 145 115 C150 118 160 111 159 105 C158 100 149 99 145 108 Z\"/>\u003c/g>\u003cg id=\"tail\">\u003cpath d=\"M123 101 C109 105 96 109 79 110 L50 110 C61 115 70 119 77 125 C85 120 91 119 98 121 L88 127 C101 125 114 119 127 114 Z\"/>\u003c/g>\u003cg id=\"body\">\u003cpath d=\"M91 112 C107 107 119 100 131 96 C144 91 158 90 170 93 C178 95 185 96 192 94 C193 103 187 110 177 114 C162 119 145 120 129 117 C113 114 103 117 91 116 Q86 115 91 112 Z\"/>\u003c/g>\u003cg id=\"head\">\u003cpath d=\"M166 99 C174 95 178 91 177 84 C176 76 175 69 177 61 C184 66 191 74 193 82 C200 82 204 86 206 90 C209 93 216 93 221 95 Q222 99 216 102 C212 103 208 103 206 106 C202 111 195 113 186 112 C177 112 169 109 166 105 Z\"/>\u003c/g>\u003cg id=\"legs\">\u003cpath d=\"M118 111 C116 117 111 121 104 124 L93 128 Q89 130 87 127 Q86 132 90 133 Q93 134 97 131 Q95 135 92 136 Q98 137 101 131 C111 128 120 124 126 117 Q128 110 118 111 Z\"/>\u003c/g>\u003cg id=\"wing-near\">\u003cpath d=\"M147 98 C155 94 163 99 162 107 C161 119 151 135 139 149 C137 152 137 155 136 158 L132 155 C105 167 72 176 32 180 C45 171 56 160 62 146 C66 151 71 152 77 149 C85 145 91 136 94 127 C98 132 103 134 108 131 C115 127 118 120 119 114 C126 119 131 117 135 112 C139 106 140 101 147 98 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "flap_fast";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

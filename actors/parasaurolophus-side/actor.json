@@ -1,0 +1,29 @@
+{
+  "actorId": "parasaurolophus-side",
+  "name": "Parasaurolophus",
+  "description": "A prehistoric herbivore recognized by the long, tubular crest extending from the back of its skull. This dinosaur, often found in lush Cretaceous landscapes, can call, idle, run, or walk. It is a staple for paleontological scenes, evoking the ancient majesty of a world long before human history.",
+  "category": "animal",
+  "tags": [
+    "parasaurolophus",
+    "animal",
+    "prehistoric",
+    "silhouette",
+    "idle",
+    "walk",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

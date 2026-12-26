@@ -1,0 +1,35 @@
+{
+  "actorId": "mummy-wrapped",
+  "name": "Egyptian Mummy",
+  "description": "An ancient, linen-swathed figure evoking classic horror and tomb-raiding adventures. This undead entity features a tattered, bandaged physique with a stiff, unnatural posture. Perfect for desert excavations or cursed crypts, it can fall, idle, reach out, or shamble forward like a restless bhoot seeking to haunt the living.",
+  "category": "character",
+  "tags": [
+    "mummy",
+    "wrapped",
+    "character",
+    "horror",
+    "silhouette",
+    "idle",
+    "shamble",
+    "reach"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

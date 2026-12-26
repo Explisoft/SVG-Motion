@@ -1,0 +1,255 @@
+{
+  "call": [
+    {
+      "id": "head",
+      "phase": 1.5708,
+      "pivot": [
+        229,
+        78
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": -7
+    },
+    {
+      "id": "body",
+      "phase": 1.8,
+      "pivot": [
+        169,
+        106
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.85
+    },
+    {
+      "id": "tail",
+      "phase": 1.2,
+      "pivot": [
+        112,
+        103
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.6
+    }
+  ],
+  "idle": [
+    {
+      "id": "body",
+      "phase": 0,
+      "pivot": [
+        169,
+        106
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.65
+    },
+    {
+      "id": "tail",
+      "phase": 0.45,
+      "pivot": [
+        112,
+        103
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.55
+    },
+    {
+      "id": "head",
+      "phase": 0.25,
+      "pivot": [
+        229,
+        78
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0.35,
+      "pivot": [
+        201,
+        113
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.22
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 0.15,
+      "pivot": [
+        207,
+        115
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.25
+    }
+  ],
+  "run": [
+    {
+      "id": "hind-leg-near",
+      "phase": 0,
+      "pivot": [
+        139,
+        112
+      ],
+      "speed": 2.3,
+      "motion": "swing",
+      "amplitude": 22
+    },
+    {
+      "id": "hind-leg-far",
+      "phase": 3.14159,
+      "pivot": [
+        133,
+        110
+      ],
+      "speed": 2.3,
+      "motion": "swing",
+      "amplitude": 22
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 3.14159,
+      "pivot": [
+        207,
+        115
+      ],
+      "speed": 2.3,
+      "motion": "swing",
+      "amplitude": 18
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0,
+      "pivot": [
+        201,
+        113
+      ],
+      "speed": 2.3,
+      "motion": "swing",
+      "amplitude": 18
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        112,
+        103
+      ],
+      "speed": 2.3,
+      "motion": "sway",
+      "amplitude": 5
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        169,
+        106
+      ],
+      "speed": 4.6,
+      "motion": "bob",
+      "amplitude": 2.4,
+      "baseAngle": 4
+    },
+    {
+      "id": "head",
+      "phase": 1.35,
+      "pivot": [
+        229,
+        78
+      ],
+      "speed": 4.6,
+      "motion": "sway",
+      "amplitude": 1.6,
+      "baseAngle": 5
+    }
+  ],
+  "walk": [
+    {
+      "id": "hind-leg-near",
+      "phase": 0,
+      "pivot": [
+        139,
+        112
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "hind-leg-far",
+      "phase": 3.14159,
+      "pivot": [
+        133,
+        110
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 12
+    },
+    {
+      "id": "foreleg-near",
+      "phase": 3.14159,
+      "pivot": [
+        207,
+        115
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 10
+    },
+    {
+      "id": "foreleg-far",
+      "phase": 0,
+      "pivot": [
+        201,
+        113
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 10
+    },
+    {
+      "id": "tail",
+      "phase": 3.14159,
+      "pivot": [
+        112,
+        103
+      ],
+      "speed": 1.4,
+      "motion": "sway",
+      "amplitude": 2.4
+    },
+    {
+      "id": "body",
+      "phase": 1.5708,
+      "pivot": [
+        169,
+        106
+      ],
+      "speed": 2.8,
+      "motion": "bob",
+      "amplitude": 1.2
+    },
+    {
+      "id": "head",
+      "phase": 1.35,
+      "pivot": [
+        229,
+        78
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 0.85
+    }
+  ]
+}

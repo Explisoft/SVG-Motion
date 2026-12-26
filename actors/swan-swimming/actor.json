@@ -1,0 +1,29 @@
+{
+  "actorId": "swan-swimming",
+  "name": "Swan",
+  "description": "An iconic aquatic bird featuring a curved neck and expansive plumage. Perfectly suited for lake or pond settings, this regal creature can dip_neck to feed, flap its wings, glide_water smoothly, or spread_wings in a display of beauty. A symbol of grace, often seen in romantic or tranquil park environments.",
+  "category": "animal",
+  "tags": [
+    "swan",
+    "swimming",
+    "animal",
+    "birds",
+    "silhouette",
+    "glide water",
+    "dip neck",
+    "spread wings"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

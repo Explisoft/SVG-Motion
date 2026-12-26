@@ -1,0 +1,28 @@
+{
+  "actorId": "smoke-plume",
+  "name": "Rising Smoke Plume",
+  "description": "A dense, billowing column of greyish vapor rising into the air, suggesting fire, industry, or impending disaster. Versatile for village scenes, battlefields, or urban environments. This atmospheric effect can billow, drift_right, or fade, mimicking the natural movement of thick dhooma rising from a hearth or a distant, smoldering ruin.",
+  "category": "effect",
+  "tags": [
+    "smoke",
+    "plume",
+    "effect",
+    "space",
+    "silhouette",
+    "billow",
+    "drift right",
+    "fade"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "outer-ring",
+    "core",
+    "rays",
+    "accent"
+  ],
+  "defaultAction": "billow",
+  "version": 2,
+  "tier": "basic"
+}

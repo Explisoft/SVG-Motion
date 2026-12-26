@@ -1,0 +1,28 @@
+{
+  "actorId": "burning-torch",
+  "name": "Wooden Torch",
+  "description": "A rough-hewn wooden torch topped with a vibrant, flickering flame. It can sway gently or wave_fire, casting warm light on stone walls. This essential tool for explorers and dungeon crawlers provides a sense of danger and discovery, illuminating dark corridors in medieval castles or ancient, forgotten subterranean ruins.",
+  "category": "prop",
+  "tags": [
+    "burning",
+    "torch",
+    "prop",
+    "props",
+    "silhouette",
+    "flicker",
+    "sway",
+    "wave fire"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "base",
+    "moving-part",
+    "glow",
+    "flame",
+    "body"
+  ],
+  "defaultAction": "flicker",
+  "version": 2,
+  "tier": "basic"
+}

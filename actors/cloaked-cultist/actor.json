@@ -1,0 +1,35 @@
+{
+  "actorId": "cloaked-cultist",
+  "name": "Hooded Cultist with Torch",
+  "description": "A mysterious hooded figure draped in heavy robes, clutching a glowing torch. This ominous character fits horror or occult rituals perfectly. With a slow, deliberate posture, the cultist can chant, idle, march_slow, or raise_torch, evoking a dark, eerie atmosphere suitable for secret gatherings or ancient, shadow-filled underground chamber settings.",
+  "category": "character",
+  "tags": [
+    "cloaked",
+    "cultist",
+    "character",
+    "horror",
+    "silhouette",
+    "idle",
+    "march slow",
+    "raise torch"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

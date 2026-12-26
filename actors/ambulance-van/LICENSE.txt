@@ -1,0 +1,6 @@
+SVG Motion — Basic Tier License (MIT / CC0 Compatible)
+Copyright (c) 2026 Explisoft
+
+You may use, modify, and distribute this basic-tier SVG actor and its animations
+in personal or commercial projects without attribution. Provided "as is" without warranty.
+Contact: support@explisoft.com

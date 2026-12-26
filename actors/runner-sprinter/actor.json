@@ -1,0 +1,35 @@
+{
+  "actorId": "runner-sprinter",
+  "name": "Olympic Sprinter",
+  "description": "A high-performance athlete in lightweight, aerodynamic sportswear and running shoes. Built for speed, competition, and stadium environments. Distinct from casual joggers. Use for Olympic events or intense training montages. Capable of sprint, jog, jump_hurdle, cheer, and a focused pre-race idle stance to capture the intensity of competitive track sports.",
+  "category": "character",
+  "tags": [
+    "runner",
+    "sprinter",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "jog",
+    "sprint"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 3,
+  "tier": "basic"
+}

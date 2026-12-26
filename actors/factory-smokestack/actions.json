@@ -1,0 +1,124 @@
+{
+  "smoke_billow": [
+    {
+      "id": "detail-moving",
+      "phase": 0,
+      "pivot": [
+        140,
+        76
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.12
+    },
+    {
+      "id": "roof-top",
+      "phase": 0.45,
+      "pivot": [
+        140,
+        143
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.35
+    },
+    {
+      "id": "main-structure",
+      "phase": 0.65,
+      "pivot": [
+        140,
+        245
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.15
+    },
+    {
+      "id": "base",
+      "pivot": [
+        140,
+        253
+      ],
+      "motion": "hold"
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        76
+      ],
+      "speed": 0.35,
+      "motion": "pulse",
+      "amplitude": 0.008
+    },
+    {
+      "id": "roof-top",
+      "pivot": [
+        140,
+        143
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "main-structure",
+      "pivot": [
+        140,
+        245
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "base",
+      "pivot": [
+        140,
+        253
+      ],
+      "motion": "hold"
+    }
+  ],
+  "steam_puff": [
+    {
+      "id": "detail-moving",
+      "phase": 0,
+      "pivot": [
+        140,
+        76
+      ],
+      "speed": 1.45,
+      "motion": "pulse",
+      "amplitude": 0.22
+    },
+    {
+      "id": "roof-top",
+      "phase": -0.28,
+      "pivot": [
+        140,
+        143
+      ],
+      "speed": 1.45,
+      "motion": "sway",
+      "amplitude": 0.45
+    },
+    {
+      "id": "main-structure",
+      "phase": -0.52,
+      "pivot": [
+        140,
+        245
+      ],
+      "speed": 1.45,
+      "motion": "sway",
+      "amplitude": 0.12
+    },
+    {
+      "id": "base",
+      "pivot": [
+        140,
+        253
+      ],
+      "motion": "hold"
+    }
+  ]
+}

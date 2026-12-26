@@ -1,0 +1,28 @@
+{
+  "actorId": "hanging-lantern",
+  "name": "Oil Lantern",
+  "description": "A rustic oil lantern suspended by a chain, casting a warm, flickering glow. It can flare, flicker, or swing_slow in the dark. A quintessential light source for medieval streets, haunted graveyards, or cozy porches, it creates a moody, atmospheric ambiance perfect for nocturnal scenes and mysterious, shadowy evening storytelling.",
+  "category": "prop",
+  "tags": [
+    "hanging",
+    "lantern",
+    "prop",
+    "props",
+    "silhouette",
+    "swing slow",
+    "flicker",
+    "flare"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 200 200",
+  "partIds": [
+    "moving-part",
+    "body",
+    "glow",
+    "flame",
+    "base"
+  ],
+  "defaultAction": "swing_slow",
+  "version": 2,
+  "tier": "basic"
+}

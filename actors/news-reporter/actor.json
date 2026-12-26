@@ -1,0 +1,35 @@
+{
+  "actorId": "news-reporter",
+  "name": "Reporter with Mic",
+  "description": "A professional broadcast journalist holding a handheld microphone, dressed in sharp business attire. This character is essential for media scenes, press conferences, or breaking news reports. The reporter can idle, point toward events, speak_mic to deliver headlines, or walk through a busy city street to cover the latest story.",
+  "category": "character",
+  "tags": [
+    "news",
+    "reporter",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "speak mic"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

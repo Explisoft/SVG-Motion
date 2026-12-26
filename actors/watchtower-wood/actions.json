@@ -1,0 +1,38 @@
+{
+  "flag_wave": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        17
+      ],
+      "speed": 6,
+      "motion": "swing",
+      "amplitude": 18
+    }
+  ],
+  "lantern_swing": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        17
+      ],
+      "speed": 2,
+      "motion": "sway",
+      "amplitude": 10
+    }
+  ],
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        90
+      ],
+      "speed": 0.6,
+      "motion": "pulse",
+      "amplitude": 0.003
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glowing Star Burst — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Glowing Star Burst</h2>
+    <div style="font-size:12px;color:#94a3b8;">constellation-star · v2 · 0 0 240 240</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"pulse":[{"id":"core","phase":0.6,"pivot":[120,120],"speed":0.7,"motion":"pulse","opacity":0.98,"amplitude":0.08},{"id":"halo","phase":0.3,"pivot":[120,120],"speed":0.7,"motion":"pulse","opacity":0.68,"amplitude":0.16},{"id":"rays","phase":0,"pivot":[120,120],"speed":0.7,"motion":"pulse","opacity":0.84,"amplitude":0.12},{"id":"accent","phase":0.7,"pivot":[120,120],"speed":1.4,"motion":"pulse","opacity":0.9,"amplitude":0.05}],"spin_slow":[{"id":"halo","pivot":[120,120],"motion":"hold"},{"id":"rays","pivot":[120,120],"speed":32,"motion":"spin"},{"id":"outer-ring","pivot":[120,120],"speed":32,"motion":"spin"},{"id":"core","pivot":[120,120],"motion":"hold"},{"id":"accent","pivot":[120,120],"speed":32,"motion":"spin"}],"twinkle":[{"id":"halo","phase":0,"pivot":[120,120],"speed":0.8,"motion":"pulse","opacity":0.65,"amplitude":0.1},{"id":"core","phase":0.3,"pivot":[120,120],"speed":1.6,"motion":"pulse","amplitude":0.06},{"id":"rays","phase":1.2,"pivot":[120,120],"speed":2.4,"motion":"pulse","opacity":0.85,"amplitude":0.12},{"id":"accent","phase":2.3,"pivot":[120,120],"speed":4,"motion":"pulse","opacity":0.9,"amplitude":0.08}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 240 240\">\u003cg transform=\"translate(120 120)\">\u003cg id=\"halo\" opacity=\"0.72\">\u003ccircle r=\"43\"/>\u003cg id=\"rays\">\u003cpath d=\"M-57-57C-38-46-16-31 0-31S38-46 57-57C46-38 31-16 31 0S46 38 57 57C38 46 16 31 0 31S-38 46-57 57C-46 38-31 16-31 0S-46-38-57-57Z\"/>\u003c/g>\u003c/g>\u003cg id=\"outer-ring\">\u003cpath id=\"orbit-quarter\" d=\"M17-80C47-77 77-47 80-17C74-41 52-68 28-74C22-76 18-77 17-80Z\"/>\u003cuse href=\"#orbit-quarter\" transform=\"rotate(90)\"/>\u003cuse href=\"#orbit-quarter\" transform=\"rotate(180)\"/>\u003cuse href=\"#orbit-quarter\" transform=\"rotate(270)\"/>\u003c/g>\u003cg id=\"core\">\u003cpath d=\"M0-101C5-79 7-55 17-33C20-26 26-20 33-17C55-7 79-5 101 0C79 5 55 7 33 17C26 20 20 26 17 33C7 55 5 79 0 101C-5 79-7 55-17 33C-20 26-26 20-33 17C-55 7-79 5-101 0C-79-5-55-7-33-17C-26-20-20-26-17-33C-7-55-5-79 0-101Z\"/>\u003c/g>\u003cg id=\"accent\">\u003cpath id=\"satellite-glint\" d=\"M67-77Q68-69 75-67Q68-65 67-57Q66-65 59-67Q66-69 67-77Z\"/>\u003cuse href=\"#satellite-glint\" transform=\"rotate(90)\"/>\u003cuse href=\"#satellite-glint\" transform=\"rotate(180)\"/>\u003cuse href=\"#satellite-glint\" transform=\"rotate(270)\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "twinkle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

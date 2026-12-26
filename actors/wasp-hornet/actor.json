@@ -1,0 +1,30 @@
+{
+  "actorId": "wasp-hornet",
+  "name": "Wasp / Hornet",
+  "description": "A stinging flying insect with a segmented, yellow-and-black abdomen and transparent wings. This buzzing pest can dart quickly, hover_buzz near nests, or perform a sudden sting_dive. A common nuisance in garden, orchard, or forest settings, adding a layer of tension and realistic, small-scale danger to outdoor, rural, or village life.",
+  "category": "animal",
+  "tags": [
+    "wasp",
+    "hornet",
+    "animal",
+    "insects",
+    "silhouette",
+    "hover buzz",
+    "dart",
+    "sting dive"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "hover_buzz",
+  "version": 2,
+  "tier": "basic"
+}

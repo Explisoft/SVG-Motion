@@ -1,0 +1,272 @@
+{
+  "buzz": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 6.5,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 0
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 6.5,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 0
+    },
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 6.5,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 0
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 6.5,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 0
+    },
+    {
+      "id": "thruster",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 6.5,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 0
+    },
+    {
+      "id": "propeller",
+      "pivot": [
+        304.5,
+        78.5
+      ],
+      "speed": 360,
+      "motion": "spin"
+    }
+  ],
+  "cruise": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "thruster",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 2.2
+    },
+    {
+      "id": "propeller",
+      "pivot": [
+        304.5,
+        78.5
+      ],
+      "speed": 360,
+      "motion": "spin"
+    }
+  ],
+  "glide": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 3.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 3.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 3.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 3.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "thruster",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.4,
+      "motion": "swing",
+      "amplitude": 3.5,
+      "baseAngle": 6
+    }
+  ],
+  "takeoff": [
+    {
+      "id": "wing-far",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.8,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": -16
+    },
+    {
+      "id": "tail-fin",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.8,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": -16
+    },
+    {
+      "id": "fuselage",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.8,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": -16
+    },
+    {
+      "id": "wing-near",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.8,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": -16
+    },
+    {
+      "id": "thruster",
+      "phase": 0,
+      "pivot": [
+        170,
+        80
+      ],
+      "speed": 1.8,
+      "motion": "swing",
+      "amplitude": 3,
+      "baseAngle": -16
+    },
+    {
+      "id": "propeller",
+      "pivot": [
+        304.5,
+        78.5
+      ],
+      "speed": 540,
+      "motion": "spin"
+    }
+  ]
+}

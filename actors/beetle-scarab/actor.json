@@ -1,0 +1,30 @@
+{
+  "actorId": "beetle-scarab",
+  "name": "Beetle / Scarab",
+  "description": "A sturdy, iridescent insect with a hard, polished exoskeleton and segmented legs. This beetle can crawl along the ground, open_wings to take flight, or remain in an idle state. Historically significant as a sacred scarab in ancient desert lore, it is also a common sight in garden ecosystems and arid sandy biomes.",
+  "category": "animal",
+  "tags": [
+    "beetle",
+    "scarab",
+    "animal",
+    "insects",
+    "silhouette",
+    "idle",
+    "crawl",
+    "open wings"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

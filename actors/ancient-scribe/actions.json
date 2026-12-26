@@ -1,0 +1,159 @@
+{
+  "idle_sit": [
+    {
+      "id": "torso",
+      "pivot": [
+        90,
+        164
+      ],
+      "speed": 1.92,
+      "motion": "bob",
+      "amplitude": 0.8
+    },
+    {
+      "id": "head",
+      "phase": -0.25,
+      "pivot": [
+        91,
+        87
+      ],
+      "speed": 1.92,
+      "motion": "sway",
+      "amplitude": 0.7
+    }
+  ],
+  "think": [
+    {
+      "id": "head",
+      "pivot": [
+        91,
+        87
+      ],
+      "speed": 2.16,
+      "motion": "sway",
+      "amplitude": 3.2,
+      "baseAngle": -5
+    },
+    {
+      "id": "torso",
+      "phase": -0.3,
+      "pivot": [
+        90,
+        164
+      ],
+      "speed": 2.16,
+      "motion": "bob",
+      "amplitude": 0.55
+    },
+    {
+      "id": "near-arm",
+      "pivot": [
+        101,
+        103
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "prop",
+      "phase": -0.45,
+      "pivot": [
+        131,
+        139
+      ],
+      "speed": 2.16,
+      "motion": "sway",
+      "amplitude": 1.5,
+      "baseAngle": -5
+    }
+  ],
+  "unroll_scroll": [
+    {
+      "id": "far-arm",
+      "pivot": [
+        73,
+        99
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "prop",
+      "pivot": [
+        158,
+        153
+      ],
+      "speed": 1.45,
+      "motion": "swing",
+      "amplitude": 5
+    },
+    {
+      "id": "near-arm",
+      "phase": 3.14159,
+      "pivot": [
+        70,
+        102
+      ],
+      "speed": 1.45,
+      "motion": "swing",
+      "amplitude": 2.3
+    },
+    {
+      "id": "head",
+      "phase": 2.95,
+      "pivot": [
+        74,
+        88
+      ],
+      "speed": 1.45,
+      "motion": "sway",
+      "amplitude": 1.5,
+      "baseAngle": 3
+    }
+  ],
+  "write": [
+    {
+      "id": "near-arm",
+      "phase": 0,
+      "pivot": [
+        101,
+        103
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 4.2
+    },
+    {
+      "id": "prop",
+      "phase": -0.12,
+      "pivot": [
+        131,
+        139
+      ],
+      "speed": 2.4,
+      "motion": "swing",
+      "amplitude": 6.5
+    },
+    {
+      "id": "head",
+      "phase": 0.18,
+      "pivot": [
+        91,
+        87
+      ],
+      "speed": 1.2,
+      "motion": "sway",
+      "amplitude": 1.6,
+      "baseAngle": 4
+    },
+    {
+      "id": "torso",
+      "phase": -0.24,
+      "pivot": [
+        90,
+        164
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 0.55
+    }
+  ]
+}

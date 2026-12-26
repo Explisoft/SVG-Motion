@@ -1,0 +1,27 @@
+{
+  "actorId": "pine-tree",
+  "name": "Pine / Evergreen Tree",
+  "description": "A conical, evergreen conifer featuring dense, needle-covered branches. Essential for boreal forests, mountain slopes, and winter landscapes, this tree maintains its form through a strong_wind or performs a snow_shake to shed winter frost. It brings a crisp, alpine aesthetic to wilderness scenes, holiday settings, or high-altitude coniferous woodland environments.",
+  "category": "nature",
+  "tags": [
+    "pine",
+    "tree",
+    "nature",
+    "silhouette",
+    "idle breeze",
+    "strong wind",
+    "snow shake"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "idle_breeze",
+  "version": 2,
+  "tier": "basic"
+}

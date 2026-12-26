@@ -1,0 +1,29 @@
+{
+  "actorId": "farm-tractor",
+  "name": "Farm Tractor",
+  "description": "A rugged, heavy-duty agricultural machine with large rear tires and a sturdy chassis. Essential for rural kisan life and field work. It can sit in an idle state, perform a steady chug_drive through muddy fields, or release a puff_smoke from its exhaust pipe while working on a farm or harvest.",
+  "category": "vehicle",
+  "tags": [
+    "farm",
+    "tractor",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "chug drive",
+    "puff smoke"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "chassis",
+    "cabin",
+    "exhaust",
+    "lights",
+    "wheel-back",
+    "wheel-front"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,61 @@
+{
+  "focus_adjust": [
+    {
+      "id": "moving-part",
+      "pivot": [
+        100,
+        85
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 3.5
+    },
+    {
+      "id": "body",
+      "phase": -0.25,
+      "pivot": [
+        100,
+        150
+      ],
+      "speed": 1.2,
+      "motion": "sway",
+      "amplitude": 0.35
+    }
+  ],
+  "glow": [
+    {
+      "id": "glow",
+      "pivot": [
+        100,
+        100
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.8,
+      "amplitude": 0.08
+    }
+  ],
+  "idle": [
+    {
+      "id": "body",
+      "pivot": [
+        100,
+        150
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 0.6
+    },
+    {
+      "id": "moving-part",
+      "phase": 0.4,
+      "pivot": [
+        100,
+        85
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 0.45
+    }
+  ]
+}

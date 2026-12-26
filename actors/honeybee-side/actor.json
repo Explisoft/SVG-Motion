@@ -1,0 +1,29 @@
+{
+  "actorId": "honeybee-side",
+  "name": "Honeybee",
+  "description": "A small, fuzzy flying insect with distinct yellow and black stripes and delicate wings. Essential for meadows, gardens, or floral pollination scenes. This worker bee can hover_buzz, fly through the air, or bob near blossoms. A vital part of nature, representing industrious activity in sunny, blooming, and vibrant outdoor landscapes.",
+  "category": "animal",
+  "tags": [
+    "honeybee",
+    "animal",
+    "insects",
+    "silhouette",
+    "hover buzz",
+    "fly",
+    "bob"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "hover_buzz",
+  "version": 2,
+  "tier": "basic"
+}

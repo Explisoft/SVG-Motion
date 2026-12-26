@@ -1,0 +1,203 @@
+{
+  "float_rock": [
+    {
+      "id": "wake",
+      "phase": 0.35,
+      "pivot": [
+        150,
+        207
+      ],
+      "speed": 1.8,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": 0
+    },
+    {
+      "id": "hull",
+      "phase": 0.6,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 1.8,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": 0
+    },
+    {
+      "id": "mast",
+      "phase": 0.6,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 1.8,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": 0
+    },
+    {
+      "id": "sail-main",
+      "phase": 0.6,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 1.8,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": 0
+    },
+    {
+      "id": "sail-jib",
+      "phase": 0.6,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 1.8,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": 0
+    },
+    {
+      "id": "flag",
+      "phase": 0.25,
+      "pivot": [
+        150,
+        43
+      ],
+      "speed": 1.8,
+      "motion": "sway",
+      "amplitude": 7,
+      "baseAngle": 0
+    }
+  ],
+  "sail": [
+    {
+      "id": "wake",
+      "phase": -0.4,
+      "pivot": [
+        150,
+        207
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 4.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "hull",
+      "phase": 0.7,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2,
+      "motion": "bob",
+      "amplitude": 2.8
+    },
+    {
+      "id": "mast",
+      "phase": 0.7,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 4.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "sail-main",
+      "phase": 0.7,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 4.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "sail-jib",
+      "phase": 0.7,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 4.5,
+      "baseAngle": 6
+    },
+    {
+      "id": "flag",
+      "phase": 0.3,
+      "pivot": [
+        150,
+        43
+      ],
+      "speed": 2.8,
+      "motion": "sway",
+      "amplitude": 4.5,
+      "baseAngle": 6
+    }
+  ],
+  "wind_tilt": [
+    {
+      "id": "hull",
+      "pivot": [
+        150,
+        190
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "mast",
+      "phase": 0,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "sail-main",
+      "phase": -0.12,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "sail-jib",
+      "phase": -0.24,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "flag",
+      "phase": 0,
+      "pivot": [
+        150,
+        190
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "idle_breeze": [
+    {
+      "id": "trunk",
+      "pivot": [
+        110,
+        260
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "canopy-back",
+      "phase": 0,
+      "pivot": [
+        110,
+        182
+      ],
+      "speed": 2.35,
+      "motion": "sway",
+      "amplitude": 1.2
+    },
+    {
+      "id": "branch-left",
+      "phase": 0.55,
+      "pivot": [
+        105,
+        164
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2.1
+    },
+    {
+      "id": "branch-right",
+      "phase": 1.2,
+      "pivot": [
+        115,
+        164
+      ],
+      "speed": 2.49,
+      "motion": "sway",
+      "amplitude": 1.9
+    },
+    {
+      "id": "canopy-main",
+      "phase": 0.3,
+      "pivot": [
+        110,
+        174
+      ],
+      "speed": 2.35,
+      "motion": "sway",
+      "amplitude": 1.5
+    }
+  ],
+  "snow_shake": [
+    {
+      "id": "trunk",
+      "phase": 0,
+      "pivot": [
+        110,
+        260
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 0.65
+    },
+    {
+      "id": "canopy-back",
+      "phase": -0.12,
+      "pivot": [
+        110,
+        182
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 2.6
+    },
+    {
+      "id": "branch-left",
+      "phase": 0,
+      "pivot": [
+        105,
+        164
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 7.5
+    },
+    {
+      "id": "branch-right",
+      "phase": 2.95,
+      "pivot": [
+        115,
+        164
+      ],
+      "speed": 3.2,
+      "motion": "swing",
+      "amplitude": 7
+    },
+    {
+      "id": "canopy-main",
+      "phase": -0.25,
+      "pivot": [
+        110,
+        174
+      ],
+      "speed": 1.6,
+      "motion": "sway",
+      "amplitude": 3.8
+    }
+  ],
+  "strong_wind": [
+    {
+      "id": "trunk",
+      "pivot": [
+        110,
+        260
+      ],
+      "motion": "hold"
+    },
+    {
+      "id": "canopy-back",
+      "phase": 0,
+      "pivot": [
+        110,
+        182
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 4,
+      "baseAngle": 5
+    },
+    {
+      "id": "branch-left",
+      "phase": 0.85,
+      "pivot": [
+        105,
+        164
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 9,
+      "baseAngle": 8
+    },
+    {
+      "id": "branch-right",
+      "phase": 1.2,
+      "pivot": [
+        115,
+        164
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 8,
+      "baseAngle": 7
+    },
+    {
+      "id": "canopy-main",
+      "phase": 0.4,
+      "pivot": [
+        110,
+        174
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 6,
+      "baseAngle": 6
+    }
+  ]
+}

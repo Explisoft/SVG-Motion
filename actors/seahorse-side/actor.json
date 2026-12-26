@@ -1,0 +1,28 @@
+{
+  "actorId": "seahorse-side",
+  "name": "Seahorse",
+  "description": "A delicate, curled-tail marine creature with a distinct horse-like head and armored body. Often found in tropical reefs or kelp forests, this small swimmer can bob float, flutter fin, or sway gently in currents. Perfect for serene, underwater oceanic scenes or aquarium-themed storytelling where aquatic life is the primary focus.",
+  "category": "animal",
+  "tags": [
+    "seahorse",
+    "animal",
+    "reptiles",
+    "silhouette",
+    "bob float",
+    "flutter fin",
+    "sway"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 300 180",
+  "partIds": [
+    "tail-fin",
+    "fin-far",
+    "body",
+    "head",
+    "jaw",
+    "fin-near"
+  ],
+  "defaultAction": "bob_float",
+  "version": 2,
+  "tier": "basic"
+}

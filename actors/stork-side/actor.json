@@ -1,0 +1,28 @@
+{
+  "actorId": "stork-side",
+  "name": "Stork",
+  "description": "A tall, long-legged wading bird with a slender neck and sharp beak. Often found in wetlands or marshes, this elegant avian can fly_flap, glide gracefully, stand still, or walk_tall through shallow waters. Essential for serene nature scenes, this bird evokes a classic, peaceful riparian atmosphere in any landscape project.",
+  "category": "animal",
+  "tags": [
+    "stork",
+    "animal",
+    "birds",
+    "silhouette",
+    "walk tall",
+    "fly flap",
+    "glide"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "legs",
+    "tail",
+    "body",
+    "head",
+    "wing-near"
+  ],
+  "defaultAction": "walk_tall",
+  "version": 2,
+  "tier": "basic"
+}

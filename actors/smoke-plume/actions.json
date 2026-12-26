@@ -1,0 +1,180 @@
+{
+  "billow": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.055
+    },
+    {
+      "id": "outer-ring",
+      "phase": -0.4,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.075
+    },
+    {
+      "id": "halo",
+      "phase": -0.8,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "amplitude": 0.09
+    },
+    {
+      "id": "rays",
+      "phase": -0.55,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 3
+    },
+    {
+      "id": "accent",
+      "phase": -1.1,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 4
+    }
+  ],
+  "drift_right": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 3
+    },
+    {
+      "id": "outer-ring",
+      "phase": -0.2,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 1.5,
+      "baseAngle": 2
+    },
+    {
+      "id": "halo",
+      "phase": -0.4,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 3.5
+    },
+    {
+      "id": "rays",
+      "phase": -0.55,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 2,
+      "baseAngle": 2.5
+    },
+    {
+      "id": "accent",
+      "phase": -0.7,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 4
+    }
+  ],
+  "fade": [
+    {
+      "id": "core",
+      "phase": 0,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.58,
+      "amplitude": 0.1
+    },
+    {
+      "id": "outer-ring",
+      "phase": -0.45,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.34,
+      "amplitude": 0.12
+    },
+    {
+      "id": "halo",
+      "phase": -0.9,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "pulse",
+      "opacity": 0.18,
+      "amplitude": 0.14
+    },
+    {
+      "id": "rays",
+      "phase": -0.65,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "opacity": 0.26,
+      "amplitude": 1.6
+    },
+    {
+      "id": "accent",
+      "phase": -1.05,
+      "pivot": [
+        120,
+        120
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "opacity": 0.4,
+      "amplitude": 2.5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "actorId": "water-buffalo",
+  "name": "Water Buffalo",
+  "description": "A heavy, powerful bovine with large, curved horns and a thick, dark hide. Often found near rivers or grazing in fields, this sturdy kisan companion can graze, idle, trot, or walk with steady persistence. Iconic in rural agricultural landscapes, wetlands, and pastoral scenes, symbolizing strength, labor, and the rustic countryside.",
+  "category": "animal",
+  "tags": [
+    "water",
+    "buffalo",
+    "animal",
+    "wild",
+    "silhouette",
+    "idle",
+    "walk",
+    "trot"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

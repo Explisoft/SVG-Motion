@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Umbrella — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Open Umbrella</h2>
+    <div style="font-size:12px;color:#94a3b8;">umbrella-open · v2 · 0 0 200 200</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"bob":[{"id":"base","phase":0,"pivot":[100,100],"speed":2.6,"motion":"bob","amplitude":2.5},{"id":"body","phase":1.5708,"pivot":[100,100],"speed":2.6,"motion":"sway","amplitude":1.6},{"id":"moving-part","phase":1.3,"pivot":[100,94],"speed":2.6,"motion":"sway","amplitude":0.8},{"id":"glow","phase":-0.25,"pivot":[100,100],"speed":2.6,"motion":"bob","amplitude":0.6}],"spin_slow":[{"id":"base","pivot":[100,100],"speed":60,"motion":"spin"},{"id":"body","pivot":[100,100],"speed":60,"motion":"spin"},{"id":"moving-part","phase":0,"pivot":[100,94],"speed":60,"motion":"spin"},{"id":"glow","phase":0,"pivot":[100,100],"speed":60,"motion":"spin"}],"tilt_wind":[{"id":"base","pivot":[100,100],"motion":"hold"},{"id":"body","phase":0,"pivot":[100,100],"speed":2.6,"motion":"sway","amplitude":2.5},{"id":"moving-part","phase":-0.4,"pivot":[100,94],"speed":2.6,"motion":"sway","amplitude":6},{"id":"glow","phase":-0.5,"pivot":[100,100],"speed":2.6,"motion":"sway","amplitude":6}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 200 200\">\u003cg id=\"base\">\u003cpath d=\"M97 81 Q100 78 103 81 L103 158 C103 172 95 181 82 181 C70 181 62 172 62 161 C62 155 70 154 71 160 C72 167 75 172 82 172 C90 172 96 167 96 157 Z\"/>\u003c/g>\u003cg id=\"body\">\u003cpath d=\"M94 86 Q100 82 106 86 L105 101 C105 105 95 105 95 101 Z\"/>\u003cg id=\"moving-part\">\u003cg transform=\"translate(100 94)\">\u003cg opacity=\"0.72\">\u003cpath d=\"M-84 7 C-67 -20 -32 -28 0 -26 C34 -28 68 -19 84 7 C73 1 62 1 51 6 Q46 8 41 11 C28 4 14 4 0 12 C-14 4 -28 4 -41 11 C-56 2 -71 0 -84 7 Z\"/>\u003c/g>\u003cg id=\"glow\" fill-opacity=\"0.55\">\u003cpath d=\"M-4 -60 L-2.4 -72 C-2 -76 2 -76 2.4 -72 L4 -60 Z\"/>\u003c/g>\u003cpath fill-rule=\"evenodd\" d=\"M-84 7 C-78 -25 -46 -57 -9 -62 C-5 -62.5 -3 -65 0 -65 C3 -65 5 -62.5 9 -62 C46 -57 78 -25 84 7 C69 -4 54 -3 41 11 C28 -3 13 -4 0 12 C-13 -4 -28 -3 -41 11 C-54 -3 -69 -4 -84 7 Z M-9 -56 C-26 -47 -38 -27 -41 -8 C-34 -28 -23 -44 -9 -56 Z M9 -56 C23 -44 34 -28 41 -8 C38 -27 26 -47 9 -56 Z\"/>\u003c/g>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "bob";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

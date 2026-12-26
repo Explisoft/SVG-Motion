@@ -1,0 +1,28 @@
+{
+  "actorId": "comet-tail",
+  "name": "Comet with Glowing Tail",
+  "description": "A brilliant, icy celestial body streaking across the dark void with a trailing luminous wake. Synonymous with shooting stars or meteors, this space effect supports glide, pulse_tail, and streak actions. It is an iconic visual for cosmic events, omens in historical dramas, or high-stakes science fiction sequences set in deep space.",
+  "category": "effect",
+  "tags": [
+    "comet",
+    "tail",
+    "effect",
+    "space",
+    "silhouette",
+    "glide",
+    "pulse tail",
+    "streak"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "rays",
+    "core",
+    "outer-ring",
+    "accent"
+  ],
+  "defaultAction": "glide",
+  "version": 2,
+  "tier": "basic"
+}

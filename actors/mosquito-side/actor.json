@@ -1,0 +1,29 @@
+{
+  "actorId": "mosquito-side",
+  "name": "Mosquito",
+  "description": "A tiny, buzzing insect with delicate wings and a slender abdomen. This pest can dart, hover_buzz, or swoop. Often associated with humid evenings or swampy biomes, it is a common nuisance in nature. Its erratic movement adds realism to outdoor scenes, representing the persistent, small-scale challenges of the wild.",
+  "category": "animal",
+  "tags": [
+    "mosquito",
+    "animal",
+    "insects",
+    "silhouette",
+    "hover buzz",
+    "dart",
+    "swoop"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "hover_buzz",
+  "version": 2,
+  "tier": "basic"
+}

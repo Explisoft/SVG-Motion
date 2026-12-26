@@ -1,0 +1,29 @@
+{
+  "actorId": "suv-car",
+  "name": "SUV",
+  "description": "A rugged, high-clearance utility vehicle with a boxy cabin and sturdy chassis. Designed for offroad bounce adventures, mountain trails, or family excursions. It can drive smoothly on pavement, sit in idle, or handle rough terrain with an offroad bounce. A versatile, all-weather machine perfect for exploring wild, untamed landscapes and rural paths.",
+  "category": "vehicle",
+  "tags": [
+    "suv",
+    "car",
+    "vehicle",
+    "vehicles",
+    "silhouette",
+    "idle",
+    "drive",
+    "offroad bounce"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 340 180",
+  "partIds": [
+    "exhaust",
+    "wheel-back",
+    "wheel-front",
+    "cabin",
+    "chassis",
+    "lights"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

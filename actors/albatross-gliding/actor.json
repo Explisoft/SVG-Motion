@@ -1,0 +1,29 @@
+{
+  "actorId": "albatross-gliding",
+  "name": "Albatross",
+  "description": "A massive oceanic seabird with elongated, narrow wings designed for effortless soaring over vast waves. This majestic wanderer can bank, flap, or glide across coastal winds. Essential for maritime vistas, nautical adventure, or lonely open-sea scenes, it captures the essence of a wandering spirit above the deep blue salt water.",
+  "category": "animal",
+  "tags": [
+    "albatross",
+    "gliding",
+    "animal",
+    "birds",
+    "silhouette",
+    "glide",
+    "bank",
+    "flap"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "flap",
+  "version": 2,
+  "tier": "basic"
+}

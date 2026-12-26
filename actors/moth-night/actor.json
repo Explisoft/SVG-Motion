@@ -1,0 +1,30 @@
+{
+  "actorId": "moth-night",
+  "name": "Night Moth",
+  "description": "A nocturnal insect with broad, dusty wings and a fuzzy thorax. This creature can circle_lamp, flutter, or glide through the darkness. Often seen near light sources at night, it is a quintessential inhabitant of haunted graveyards or quiet evening settings, adding a mysterious, ethereal quality to night-time storytelling.",
+  "category": "animal",
+  "tags": [
+    "moth",
+    "night",
+    "animal",
+    "insects",
+    "silhouette",
+    "flutter",
+    "circle lamp",
+    "glide"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 220 180",
+  "partIds": [
+    "thorax",
+    "wing-far",
+    "legs-far",
+    "abdomen",
+    "head",
+    "legs-near",
+    "wing-near"
+  ],
+  "defaultAction": "flutter",
+  "version": 2,
+  "tier": "basic"
+}

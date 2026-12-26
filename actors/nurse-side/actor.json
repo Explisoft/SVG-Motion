@@ -1,0 +1,34 @@
+{
+  "actorId": "nurse-side",
+  "name": "Nurse",
+  "description": "A dedicated healthcare professional wearing a crisp medical uniform and cap. This character represents compassion and clinical care in hospital wards or emergency clinics. The nurse can carry medical supplies, idle at a station, run to assist patients, walk down corridors, or wave to offer comfort to those in need.",
+  "category": "character",
+  "tags": [
+    "nurse",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "run"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

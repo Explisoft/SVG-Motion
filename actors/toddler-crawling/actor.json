@@ -1,0 +1,31 @@
+{
+  "actorId": "toddler-crawling",
+  "name": "Toddler",
+  "description": "A small, curious child in simple clothing, capturing the innocence of early childhood. This character is essential for family life or home-based stories. They can crawl across the floor, sit quietly, waddle with unsteady steps, or wave hello, bringing a sense of warmth and realism to domestic scenes.",
+  "category": "character",
+  "tags": [
+    "toddler",
+    "crawling",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "crawl",
+    "waddle"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 260",
+  "partIds": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "torso",
+    "head",
+    "near-arm",
+    "prop",
+    "cloak"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

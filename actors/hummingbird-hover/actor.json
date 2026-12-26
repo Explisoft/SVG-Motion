@@ -1,0 +1,29 @@
+{
+  "actorId": "hummingbird-hover",
+  "name": "Hummingbird",
+  "description": "A tiny, iridescent bird with rapid wing beats and a long, slender beak. Perfect for vibrant garden scenes, tropical biomes, or close-up nature shots. It can hover_fast, dart between flowers, or sip nectar. Its frantic energy and metallic sheen make it an iconic, jewel-like visitor in lush, colorful, and sun-drenched floral environments.",
+  "category": "animal",
+  "tags": [
+    "hummingbird",
+    "hover",
+    "animal",
+    "birds",
+    "silhouette",
+    "hover fast",
+    "dart",
+    "sip"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "hover_fast",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,28 @@
+{
+  "actorId": "spider-crawler",
+  "name": "Spider",
+  "description": "A multi-legged arachnid with a distinct cephalothorax and abdomen, capable of spinning intricate webs. This creepy crawler can crawl, drop web, idle, or rear up in a defensive posture. Perfect for dark, atmospheric, or haunted environments, adding tension to abandoned buildings, dusty attics, or mysterious, shadowed woodland scenes.",
+  "category": "animal",
+  "tags": [
+    "spider",
+    "crawler",
+    "animal",
+    "insects",
+    "silhouette",
+    "idle",
+    "crawl",
+    "drop web"
+  ],
+  "anchor": "mid",
+  "viewBox": "0 0 260 200",
+  "partIds": [
+    "legs-right",
+    "legs-left",
+    "abdomen",
+    "fangs",
+    "cephalothorax"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

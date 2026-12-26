@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crab — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Crab</h2>
+    <div style="font-size:12px;color:#94a3b8;">crab-side · v2 · 0 0 260 200</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"idle":[{"id":"shell","pivot":[130,108],"speed":2.6,"motion":"bob","amplitude":0.9},{"id":"eyes","pivot":[130,83],"speed":2.6,"motion":"bob","amplitude":0.9},{"id":"claw-right","phase":0.35,"pivot":[177,108],"speed":2.6,"motion":"sway","amplitude":1.1},{"id":"claw-left","phase":3.25,"pivot":[83,108],"speed":2.6,"motion":"sway","amplitude":1.1}],"scuttle_side":[{"id":"legs-left","phase":0,"pivot":[91,119],"speed":2,"motion":"swing","amplitude":11},{"id":"legs-right","phase":3.14159,"pivot":[169,119],"speed":2,"motion":"swing","amplitude":11},{"id":"shell","pivot":[130,108],"speed":4,"motion":"bob","amplitude":1.4},{"id":"eyes","pivot":[130,83],"speed":4,"motion":"bob","amplitude":1.5},{"id":"claw-left","phase":3.14159,"pivot":[83,108],"speed":2,"motion":"sway","amplitude":3.5},{"id":"claw-right","phase":0,"pivot":[177,108],"speed":2,"motion":"sway","amplitude":3.5}],"snap_claws":[{"id":"claw-right","phase":0.75,"pivot":[177,108],"speed":3.8,"motion":"swing","amplitude":24,"baseAngle":-6},{"id":"claw-left","phase":3.89159,"pivot":[83,108],"speed":3.8,"motion":"swing","amplitude":24,"baseAngle":6},{"id":"shell","phase":3.89159,"pivot":[130,108],"speed":3.8,"motion":"bob","amplitude":1.6},{"id":"eyes","phase":3.89159,"pivot":[130,83],"speed":3.8,"motion":"bob","amplitude":1.6},{"id":"legs-left","pivot":[91,119],"motion":"hold"},{"id":"legs-right","pivot":[169,119],"motion":"hold"}],"wave_claw":[{"id":"claw-right","pivot":[177,108],"speed":4.5,"motion":"swing","amplitude":14,"baseAngle":-18},{"id":"claw-left","pivot":[83,108],"motion":"hold"},{"id":"shell","pivot":[130,108],"speed":0.8,"motion":"bob","amplitude":0.8},{"id":"eyes","pivot":[130,83],"speed":0.8,"motion":"bob","amplitude":0.8},{"id":"legs-left","pivot":[91,119],"motion":"hold"},{"id":"legs-right","pivot":[169,119],"motion":"hold"}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 260 200\">\u003cg id=\"legs-right\" opacity=\"0.72\">\u003cg transform=\"translate(260 0) scale(-1 1)\">\u003cpath d=\"M94 112 Q75 110 53 118 L30 123 Q25 124 23 129 Q14 143 5 151 Q14 150 21 143 L34 132 Q57 132 76 127 L95 126 Z\"/>\u003cpath d=\"M96 119 Q76 121 59 130 L38 139 Q33 141 31 147 Q26 162 17 173 Q27 170 33 159 L41 148 Q64 144 82 136 L100 131 Z\"/>\u003cpath d=\"M100 125 Q83 130 69 142 L50 154 Q46 157 46 162 Q45 179 38 189 Q48 185 51 173 L55 163 Q74 157 89 144 L105 137 Z\"/>\u003cpath d=\"M108 131 Q95 139 85 153 L69 167 Q65 171 67 177 Q69 185 64 192 Q72 191 74 183 L75 175 Q91 165 102 150 L115 140 Z\"/>\u003c/g>\u003c/g>\u003cg id=\"legs-left\">\u003cpath d=\"M94 112 Q75 110 53 118 L30 123 Q25 124 23 129 Q14 143 5 151 Q14 150 21 143 L34 132 Q57 132 76 127 L95 126 Z\"/>\u003cpath d=\"M96 119 Q76 121 59 130 L38 139 Q33 141 31 147 Q26 162 17 173 Q27 170 33 159 L41 148 Q64 144 82 136 L100 131 Z\"/>\u003cpath d=\"M100 125 Q83 130 69 142 L50 154 Q46 157 46 162 Q45 179 38 189 Q48 185 51 173 L55 163 Q74 157 89 144 L105 137 Z\"/>\u003cpath d=\"M108 131 Q95 139 85 153 L69 167 Q65 171 67 177 Q69 185 64 192 Q72 191 74 183 L75 175 Q91 165 102 150 L115 140 Z\"/>\u003c/g>\u003cg id=\"claw-right\">\u003cg transform=\"translate(260 0) scale(-1 1)\">\u003cpath d=\"M90 103 Q76 95 62 97 Q56 92 54 82 C64 69 62 46 49 33 Q44 27 39 26 C46 37 48 50 42 60 Q39 64 36 61 L34 55 L30 56 Q21 47 18 31 Q16 23 18 16 C4 28 3 50 10 66 Q18 85 37 90 Q41 91 43 96 L49 107 Q52 114 60 112 Q74 109 85 120 Z\"/>\u003c/g>\u003c/g>\u003cg id=\"claw-left\">\u003cpath d=\"M91 103 Q77 95 62 97 Q56 92 54 82 C66 67 63 43 49 29 Q43 23 37 22 C46 36 48 49 42 59 Q39 64 35 60 L33 54 L29 55 Q19 43 17 28 Q15 19 18 11 C3 23 1 48 9 66 Q17 85 37 90 Q41 91 43 96 L49 107 Q52 114 60 112 Q74 109 86 120 Z\"/>\u003c/g>\u003cg id=\"eyes\">\u003cpath d=\"M107 91 Q108 82 103 74 C96 72 94 65 98 60 C102 55 110 56 113 62 Q116 68 111 73 Q112 80 119 87 Z\"/>\u003cpath d=\"M141 87 Q148 80 149 73 C144 68 145 61 151 58 C157 55 164 59 164 65 Q165 72 157 75 Q152 82 153 91 Z\"/>\u003c/g>\u003cg id=\"shell\">\u003cpath d=\"M130 85 C120 85 116 79 109 80 Q105 85 99 83 Q89 83 81 91 Q77 95 69 94 Q70 100 74 103 L65 105 Q68 111 75 114 L69 117 Q77 121 82 129 C91 143 109 150 130 150 C151 150 169 143 178 129 Q183 121 191 117 L185 114 Q192 111 195 105 L186 103 Q190 100 191 94 Q183 95 179 91 Q171 83 161 83 Q155 85 151 80 C144 79 140 85 130 85 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

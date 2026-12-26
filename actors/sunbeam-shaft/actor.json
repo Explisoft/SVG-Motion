@@ -1,0 +1,27 @@
+{
+  "actorId": "sunbeam-shaft",
+  "name": "Diagonal Sunbeams",
+  "description": "Radiant, ethereal light filtering through clouds or openings, creating a divine or serene atmosphere. Ideal for spiritual moments, forest clearings, or hopeful cinematic transitions. These warm, diagonal rays can fade_pulse or sway_slow, evoking the sacred feeling of a mandir at dawn or a peaceful, sun-drenched meadow in the morning.",
+  "category": "effect",
+  "tags": [
+    "sunbeam",
+    "shaft",
+    "effect",
+    "space",
+    "silhouette",
+    "sway slow",
+    "fade pulse"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 240",
+  "partIds": [
+    "halo",
+    "rays",
+    "outer-ring",
+    "core",
+    "accent"
+  ],
+  "defaultAction": "sway_slow",
+  "version": 2,
+  "tier": "basic"
+}

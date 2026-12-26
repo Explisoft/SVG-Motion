@@ -1,0 +1,27 @@
+{
+  "actorId": "mushroom-cluster",
+  "name": "Forest Mushrooms",
+  "description": "A dense, organic grouping of forest fungi with rounded caps and thick stalks. Often found in damp, shaded woodland biomes, these mushrooms can bob gently or release a mystical spore_pulse. Ideal for fairy-tale settings, dark fantasy undergrowth, or macro-cinematography of the forest floor where hidden, magical life thrives in the shadows.",
+  "category": "nature",
+  "tags": [
+    "mushroom",
+    "cluster",
+    "nature",
+    "silhouette",
+    "idle",
+    "spore pulse",
+    "bob"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 220 280",
+  "partIds": [
+    "trunk",
+    "canopy-back",
+    "branch-left",
+    "branch-right",
+    "canopy-main"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

@@ -1,0 +1,27 @@
+{
+  "actorId": "factory-smokestack",
+  "name": "Industrial Factory",
+  "description": "A gritty industrial complex featuring tall chimneys and heavy machinery. This site of labor can remain static, emit a thick smoke_billow, or release a sudden steam_puff. Essential for depicting the dawn of the industrial age, urban decay, or the relentless, smog-filled atmosphere of a busy, hard-working manufacturing district.",
+  "category": "building",
+  "tags": [
+    "factory",
+    "smokestack",
+    "building",
+    "buildings",
+    "silhouette",
+    "smoke billow",
+    "steam puff",
+    "static"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "roof-top",
+    "detail-moving",
+    "main-structure",
+    "base"
+  ],
+  "defaultAction": "static",
+  "version": 2,
+  "tier": "basic"
+}

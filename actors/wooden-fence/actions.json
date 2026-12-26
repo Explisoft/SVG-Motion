@@ -1,0 +1,49 @@
+{
+  "static": [
+    {
+      "id": "detail-moving",
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 0.6,
+      "motion": "pulse",
+      "amplitude": 0.003
+    }
+  ],
+  "wind_creak": [
+    {
+      "id": "main-structure",
+      "phase": 0,
+      "pivot": [
+        140,
+        222
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "roof-top",
+      "phase": -0.35,
+      "pivot": [
+        140,
+        104
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    },
+    {
+      "id": "detail-moving",
+      "phase": -0.7,
+      "pivot": [
+        140,
+        140
+      ],
+      "speed": 2.6,
+      "motion": "sway",
+      "amplitude": 5.5
+    }
+  ]
+}

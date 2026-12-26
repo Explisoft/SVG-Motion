@@ -1,0 +1,30 @@
+{
+  "actorId": "mouse-tiny",
+  "name": "Field Mouse",
+  "description": "A small, timid rodent with a thin tail, rounded ears, and a twitching nose. This field mouse can hop, idle, scurry, or sniff. Often found in domestic or rural settings, it is a humble creature that brings life to village life or forest floor scenes, representing the smallest, overlooked wildlife.",
+  "category": "animal",
+  "tags": [
+    "mouse",
+    "tiny",
+    "animal",
+    "domestic",
+    "silhouette",
+    "idle",
+    "scurry",
+    "sniff"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 320 200",
+  "partIds": [
+    "tail",
+    "hind-leg-far",
+    "foreleg-far",
+    "body",
+    "hind-leg-near",
+    "foreleg-near",
+    "head"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

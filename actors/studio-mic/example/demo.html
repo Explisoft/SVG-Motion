@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Studio Microphone — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Studio Microphone</h2>
+    <div style="font-size:12px;color:#94a3b8;">studio-mic · v2 · 0 0 200 200</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"idle":[{"id":"body","pivot":[100,100],"speed":2.6,"motion":"bob","amplitude":0.6},{"id":"moving-part","pivot":[100,100],"speed":2.6,"motion":"bob","amplitude":0.6}],"sway":[{"id":"body","phase":0,"pivot":[100,100],"speed":2.6,"motion":"sway","amplitude":2},{"id":"moving-part","phase":-0.45,"pivot":[100,100],"speed":2.6,"motion":"sway","amplitude":6}],"wave_pulse":[{"id":"moving-part","pivot":[91,88],"speed":1.6,"motion":"swing","amplitude":2},{"id":"glow","pivot":[118,62],"speed":1.6,"motion":"pulse","amplitude":0.12}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 200 200\">\u003cg id=\"base\">\u003cpath d=\"M85 134 Q85 129 91 129 Q97 129 97 134 L97 154 C97 159 99 161 105 162 C118 164 132 165 136 171 C139 176 134 179 128 179 H54 C48 179 43 176 46 171 C50 165 64 164 77 162 C83 161 85 159 85 154 Z\"/>\u003c/g>\u003cg id=\"body\" opacity=\"0.72\">\u003cpath d=\"M48 88 C48 81 58 81 58 88 V99 C58 119 71 133 91 133 C111 133 124 119 124 99 V88 C124 81 134 81 134 88 V100 C134 125 117 143 91 143 C65 143 48 125 48 100 Z\"/>\u003cpath d=\"M53 84 H129 Q133 84 133 88 Q133 92 129 92 H53 Q49 92 49 88 Q49 84 53 84 Z\"/>\u003c/g>\u003cg id=\"moving-part\">\u003cpath fill-rule=\"evenodd\" d=\"M91 20 C108 20 118 32 118 49 V91 C118 110 108 123 91 123 C74 123 64 110 64 91 V49 C64 32 74 20 91 20 Z M77 39 Q74 39 74 42 Q74 45 77 45 H86 Q89 45 89 42 Q89 39 86 39 Z M96 39 Q93 39 93 42 Q93 45 96 45 H105 Q108 45 108 42 Q108 39 105 39 Z M74 51 Q71 51 71 54 Q71 57 74 57 H86 Q89 57 89 54 Q89 51 86 51 Z M96 51 Q93 51 93 54 Q93 57 96 57 H108 Q111 57 111 54 Q111 51 108 51 Z M74 63 Q71 63 71 66 Q71 69 74 69 H86 Q89 69 89 66 Q89 63 86 63 Z M96 63 Q93 63 93 66 Q93 69 96 69 H108 Q111 69 111 66 Q111 63 108 63 Z M75 75 Q72 75 72 78 Q72 81 75 81 H86 Q89 81 89 78 Q89 75 86 75 Z M96 75 Q93 75 93 78 Q93 81 96 81 H107 Q110 81 110 78 Q110 75 107 75 Z M91 99 A4 4 0 1 0 91 107 A4 4 0 1 0 91 99 Z\"/>\u003c/g>\u003cg id=\"glow\" fill-opacity=\"0.55\">\u003cpath d=\"M133 46 C136 44 138 46 140 49 C145 57 145 67 140 75 C138 78 136 80 133 78 C131 77 131 75 133 72 C137 66 137 58 133 52 C131 49 131 47 133 46 Z M146 36 C148 34 151 35 153 38 C164 52 164 72 153 86 C151 89 148 90 146 88 C144 86 145 84 147 81 C155 70 155 54 147 43 C145 40 144 38 146 36 Z\"/>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

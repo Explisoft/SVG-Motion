@@ -1,0 +1,27 @@
+{
+  "actorId": "streetlamp-vintage",
+  "name": "Vintage Streetlamp",
+  "description": "A classic, ornate metal lamp post with a glass lantern housing. This nostalgic fixture provides a glow_steady light, occasional light_flicker, and can sway_wind during gusts. It is a staple for Victorian alleyways, foggy cobblestone streets, or romantic city walks, casting long, dramatic shadows across the pavement after dark.",
+  "category": "building",
+  "tags": [
+    "streetlamp",
+    "vintage",
+    "building",
+    "buildings",
+    "silhouette",
+    "light flicker",
+    "glow steady",
+    "sway wind"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 280 280",
+  "partIds": [
+    "base",
+    "main-structure",
+    "detail-moving",
+    "roof-top"
+  ],
+  "defaultAction": "light_flicker",
+  "version": 2,
+  "tier": "basic"
+}

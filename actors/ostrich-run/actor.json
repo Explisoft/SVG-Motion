@@ -1,0 +1,29 @@
+{
+  "actorId": "ostrich-run",
+  "name": "Ostrich",
+  "description": "A flightless, long-necked desert bird with powerful legs designed for high-speed travel. This tall avian, known as a ratite, thrives in savanna landscapes. It can idle, peck, sprint, or walk with rhythmic grace. A classic symbol of the wild plains, frequently appearing in nature films or rustic rural storytelling.",
+  "category": "animal",
+  "tags": [
+    "ostrich",
+    "run",
+    "animal",
+    "birds",
+    "silhouette",
+    "idle",
+    "walk",
+    "sprint"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "legs",
+    "body",
+    "head",
+    "wing-near"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

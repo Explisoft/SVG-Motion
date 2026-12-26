@@ -1,0 +1,29 @@
+{
+  "actorId": "phoenix-bird",
+  "name": "Mythical Phoenix",
+  "description": "A legendary firebird with radiant plumage and a long, flowing tail. This mythical entity symbolizes rebirth and eternal flames, perfect for epic fantasy or devotional narratives. The bird can flap its wings, glide through the air, rise_flame from ashes, or soar high, casting a brilliant light over any mystical landscape.",
+  "category": "character",
+  "tags": [
+    "phoenix",
+    "bird",
+    "character",
+    "devotional",
+    "silhouette",
+    "soar",
+    "flap",
+    "rise flame"
+  ],
+  "anchor": "sky",
+  "viewBox": "0 0 240 200",
+  "partIds": [
+    "wing-far",
+    "tail",
+    "body",
+    "head",
+    "legs",
+    "wing-near"
+  ],
+  "defaultAction": "soar",
+  "version": 2,
+  "tier": "basic"
+}

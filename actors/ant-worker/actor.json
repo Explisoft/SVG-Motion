@@ -1,0 +1,29 @@
+{
+  "actorId": "ant-worker",
+  "name": "Worker Ant",
+  "description": "A tiny, industrious insect with a segmented body, six legs, and sensitive antennae. This worker can march in lines, scurry across dirt, or carry_leaf back to the colony. Iconic for nature documentaries, forest floor perspectives, or microscopic views of complex insect societies, often seen working tirelessly in the garden soil.",
+  "category": "animal",
+  "tags": [
+    "ant",
+    "worker",
+    "animal",
+    "insects",
+    "silhouette",
+    "idle",
+    "march",
+    "scurry"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 260 180",
+  "partIds": [
+    "legs-far",
+    "abdomen",
+    "legs-near",
+    "thorax",
+    "head",
+    "antennae"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

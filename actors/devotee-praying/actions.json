@@ -1,0 +1,289 @@
+{
+  "bow": [
+    {
+      "id": "far-arm",
+      "phase": -1.5708,
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.32,
+      "motion": "swing",
+      "amplitude": 13,
+      "baseAngle": 13
+    },
+    {
+      "id": "torso",
+      "phase": -1.5708,
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.32,
+      "motion": "swing",
+      "amplitude": 13,
+      "baseAngle": 13
+    },
+    {
+      "id": "cloak",
+      "phase": -1.5708,
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.32,
+      "motion": "swing",
+      "amplitude": 13,
+      "baseAngle": 13
+    },
+    {
+      "id": "head",
+      "phase": -1.5708,
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.32,
+      "motion": "swing",
+      "amplitude": 13,
+      "baseAngle": 13
+    },
+    {
+      "id": "near-arm",
+      "phase": -1.5708,
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.32,
+      "motion": "swing",
+      "amplitude": 13,
+      "baseAngle": 13
+    },
+    {
+      "id": "prop",
+      "phase": -1.5708,
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.32,
+      "motion": "swing",
+      "amplitude": 13,
+      "baseAngle": 13
+    }
+  ],
+  "kneel": [
+    {
+      "id": "far-leg",
+      "pivot": [
+        71,
+        192
+      ],
+      "motion": "hold",
+      "baseAngle": 72
+    },
+    {
+      "id": "near-leg",
+      "pivot": [
+        66,
+        190
+      ],
+      "motion": "hold",
+      "baseAngle": 82
+    },
+    {
+      "id": "torso",
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "cloak",
+      "pivot": [
+        89,
+        85
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "head",
+      "pivot": [
+        91,
+        77
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 2.6,
+      "baseAngle": 5
+    },
+    {
+      "id": "far-arm",
+      "pivot": [
+        84,
+        88
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "near-arm",
+      "pivot": [
+        97,
+        89
+      ],
+      "speed": 1.2,
+      "motion": "bob",
+      "amplitude": 2.6
+    }
+  ],
+  "pray": [
+    {
+      "id": "far-leg",
+      "pivot": [
+        71,
+        192
+      ],
+      "motion": "hold",
+      "baseAngle": 68
+    },
+    {
+      "id": "near-leg",
+      "pivot": [
+        66,
+        190
+      ],
+      "motion": "hold",
+      "baseAngle": 76
+    },
+    {
+      "id": "torso",
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 1.44,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "cloak",
+      "pivot": [
+        89,
+        85
+      ],
+      "speed": 1.44,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "head",
+      "pivot": [
+        91,
+        77
+      ],
+      "speed": 1.44,
+      "motion": "bob",
+      "amplitude": 1.1,
+      "baseAngle": 9
+    },
+    {
+      "id": "far-arm",
+      "pivot": [
+        84,
+        88
+      ],
+      "speed": 1.44,
+      "motion": "bob",
+      "amplitude": 1.1
+    },
+    {
+      "id": "near-arm",
+      "pivot": [
+        97,
+        89
+      ],
+      "speed": 1.44,
+      "motion": "bob",
+      "amplitude": 1.1
+    }
+  ],
+  "stand_namaste": [
+    {
+      "id": "far-leg",
+      "pivot": [
+        71,
+        192
+      ],
+      "motion": "hold",
+      "baseAngle": 4
+    },
+    {
+      "id": "near-leg",
+      "pivot": [
+        66,
+        190
+      ],
+      "motion": "hold",
+      "baseAngle": 2
+    },
+    {
+      "id": "torso",
+      "pivot": [
+        90,
+        157
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "cloak",
+      "pivot": [
+        89,
+        85
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "head",
+      "pivot": [
+        91,
+        77
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.6,
+      "baseAngle": 4
+    },
+    {
+      "id": "far-arm",
+      "pivot": [
+        84,
+        88
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.6
+    },
+    {
+      "id": "near-arm",
+      "pivot": [
+        97,
+        89
+      ],
+      "speed": 2.6,
+      "motion": "bob",
+      "amplitude": 2.6
+    }
+  ]
+}

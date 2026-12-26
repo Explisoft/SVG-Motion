@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Farm Tractor — Standalone Motion Demo</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; width: min(520px, 92vw); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+    .stage { background: #f8fafc; color: #111827; border-radius: 12px; height: 340px; display: grid; place-items: center; overflow: hidden; margin: 16px 0; }
+    .stage svg { width: 85%; height: 85%; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button { border: 1px solid #475569; background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+    button.active { background: #6366f1; border-color: #6366f1; }
+    label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin:0 0 4px;">Farm Tractor</h2>
+    <div style="font-size:12px;color:#94a3b8;">farm-tractor · v2 · 0 0 340 180</div>
+    <div class="stage" id="stage"></div>
+    <div class="controls" id="controls">
+      <label>Color <input type="color" id="colorPicker" value="#111827" /></label>
+    </div>
+  </div>
+  <script type="module">
+    const actions = {"chug_drive":[{"id":"wheel-back","pivot":[88,124],"speed":190,"motion":"spin"},{"id":"wheel-front","pivot":[267,142],"speed":190,"motion":"spin"},{"id":"chassis","phase":0,"pivot":[170,112],"speed":2.4,"motion":"bob","amplitude":1.2},{"id":"cabin","phase":0,"pivot":[170,112],"speed":2.4,"motion":"bob","amplitude":1.2},{"id":"lights","phase":0,"pivot":[288,97],"speed":2.4,"motion":"pulse","amplitude":0.04},{"id":"exhaust","phase":0,"pivot":[214,82],"speed":2.4,"motion":"pulse","amplitude":0.03}],"idle":[{"id":"chassis","phase":0,"pivot":[170,112],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"cabin","phase":0,"pivot":[170,112],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"exhaust","phase":0,"pivot":[170,112],"speed":2.6,"motion":"bob","amplitude":0.65},{"id":"lights","phase":0,"pivot":[170,112],"speed":2.6,"motion":"bob","amplitude":0.65}],"puff_smoke":[{"id":"exhaust","phase":0.45,"pivot":[214,82],"speed":1.6,"motion":"pulse","amplitude":0.09},{"id":"chassis","phase":0,"pivot":[170,112],"speed":1.6,"motion":"bob","amplitude":0.75},{"id":"cabin","phase":0,"pivot":[170,112],"speed":1.6,"motion":"bob","amplitude":0.75},{"id":"lights","phase":0,"pivot":[288,97],"speed":1.6,"motion":"bob","amplitude":0.75},{"id":"wheel-back","pivot":[88,124],"motion":"hold"},{"id":"wheel-front","pivot":[267,142],"motion":"hold"}]};
+    const svgMarkup = "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" viewBox=\"0 0 340 180\">\u003cdefs>\u003cpath id=\"rear-lug\" d=\"M-9-42Q-9-44-7-46L-5-47.5Q-4-48-2-48L4-47.8Q6-47.6 6-46L4-42Q-2-40-9-42Z\"/>\u003cpath id=\"front-lug\" d=\"M-6-26Q-6-27-4-29L-3-29.7Q-2-30 0-30L4-29.8Q5-29.6 4-28L3-26Q-1-25-6-26Z\"/>\u003c/defs>\u003cg id=\"chassis\">\u003cg opacity=\"0.72\">\u003cpath d=\"M21 124Q20 121 24 120L53 116Q70 112 87 113L146 109Q167 108 185 114L260 124Q273 125 276 137Q278 148 268 150Q261 151 255 143L182 132Q163 128 145 129L93 135Q81 138 71 130L34 129L29 133Q25 135 22 132Q19 129 21 124Z\"/>\u003c/g>\u003cpath fill-rule=\"evenodd\" d=\"M31 99C42 79 64 66 88 66C108 66 126 73 138 83L165 81Q170 72 183 71C212 68 256 70 284 76Q294 78 296 87L298 104Q298 110 292 114L284 116C276 111 265 109 255 113Q246 116 240 125L184 125Q178 125 174 129L166 137Q164 139 160 139L142 139Q139 139 140 135C144 109 129 84 104 77C79 69 55 80 41 100Q38 105 32 104Q28 103 31 99ZM278 86Q279 84 281 85Q283 85 282 88L277 102Q276 105 274 104Q272 104 273 101ZM269 85Q270 83 272 84Q274 84 273 87L268 101Q267 104 265 103Q263 103 264 100ZM260 84Q261 82 263 83Q265 83 264 86L259 100Q258 103 256 102Q254 102 255 99ZM146 129Q145 128 147 126L165 126L161 131L147 131Q145 131 146 129Z\"/>\u003c/g>\u003cg id=\"cabin\">\u003cpath fill-rule=\"evenodd\" d=\"M70 18Q65 18 66 14Q67 9 73 8C97 5 130 5 153 8Q158 9 158 13Q158 16 152 17L169 75Q171 81 177 83L174 92L140 96C128 80 106 71 81 73L75 18ZM82 18L87 65Q100 65 111 69L110 17Q96 16 82 18ZM116 17L118 72Q130 76 140 85L161 80L145 18Q134 17 116 17Z\"/>\u003cpath d=\"M92 55Q91 51 94 50Q97 49 99 53L103 61L114 61Q118 61 119 64Q119 67 114 67L111 68L112 74L102 72L103 67Q97 66 96 63ZM139 83L146 62L141 60Q137 58 139 56Q140 54 143 55L155 60Q158 62 156 64Q155 65 151 64L145 83Z\"/>\u003c/g>\u003cg id=\"exhaust\">\u003cpath d=\"M204 74L204 60Q201 59 201 55L201 36Q201 33 204 32L204 22Q204 16 211 14L216 13L217 18L212 20Q210 21 210 24L210 32Q213 33 213 36L213 55Q213 59 210 60L211 74Z\"/>\u003c/g>\u003cg id=\"lights\">\u003cpath d=\"M287 84L287 77Q287 74 291 73L297 73Q301 73 302 77L303 82Q303 85 299 85L294 85L293 89Z\"/>\u003c/g>\u003cg id=\"wheel-back\">\u003cg transform=\"translate(88 124)\">\u003cpath fill-rule=\"evenodd\" d=\"M0-44A44 44 0 1 1 0 44A44 44 0 1 1 0-44ZM0-26A26 26 0 1 0 0 26A26 26 0 1 0 0-26Z\"/>\u003cuse href=\"#rear-lug\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(22.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(45)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(67.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(90)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(112.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(135)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(157.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(180)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(202.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(225)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(247.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(270)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(292.5)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(315)\"/>\u003cuse href=\"#rear-lug\" transform=\"rotate(337.5)\"/>\u003cpath fill-rule=\"evenodd\" d=\"M0-22A22 22 0 1 1 0 22A22 22 0 1 1 0-22ZM-2-16Q0-19 3-16L4-13Q4-10 1-10Q-3-10-3-13ZM13 5Q17 4 17 8Q16 12 12 13Q9 13 9 10Q9 7 13 5ZM-13 5Q-9 7-9 10Q-9 13-12 13Q-16 12-17 8Q-17 4-13 5Z\"/>\u003c/g>\u003c/g>\u003cg id=\"wheel-front\">\u003cg transform=\"translate(267 142)\">\u003cpath fill-rule=\"evenodd\" d=\"M0-27.5A27.5 27.5 0 1 1 0 27.5A27.5 27.5 0 1 1 0-27.5ZM0-15A15 15 0 1 0 0 15A15 15 0 1 0 0-15Z\"/>\u003cuse href=\"#front-lug\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(30)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(60)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(90)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(120)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(150)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(180)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(210)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(240)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(270)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(300)\"/>\u003cuse href=\"#front-lug\" transform=\"rotate(330)\"/>\u003ccircle r=\"11.5\"/>\u003c/g>\u003c/g>\u003c/svg>";
+    let currentAction = "idle";
+    const stage = document.getElementById('stage');
+    const controls = document.getElementById('controls');
+    stage.innerHTML = svgMarkup;
+    const svg = stage.querySelector('svg');
+    const colorPicker = document.getElementById('colorPicker');
+    stage.style.color = colorPicker.value;
+    colorPicker.addEventListener('input', () => { stage.style.color = colorPicker.value; });
+
+    function round(n) { return Math.round(n * 1000) / 1000; }
+    function compute(rule, t) {
+      const [px, py] = rule.pivot ?? [0, 0];
+      const base = rule.baseAngle ?? 0, amp = rule.amplitude ?? 0, spd = rule.speed ?? 1, ph = rule.phase ?? 0;
+      if (rule.motion === 'swing' || rule.motion === 'sway') return { transform: `rotate(${round(base + Math.sin(t * spd + ph) * amp)} ${px} ${py})` };
+      if (rule.motion === 'hold') return { transform: `rotate(${round(base)} ${px} ${py})`, opacity: rule.opacity };
+      if (rule.motion === 'bob') return { transform: `translate(0 ${round(-Math.abs(Math.sin((t * spd) / 2 + ph)) * amp)})` };
+      if (rule.motion === 'spin') return { transform: `rotate(${round((base + t * spd) % 360)} ${px} ${py})` };
+      if (rule.motion === 'pulse') { const s = 1 + Math.sin(t * spd + ph) * amp; return { transform: `translate(${px} ${py}) scale(${round(s)}) translate(${-px} ${-py})` }; }
+      if (rule.motion === 'flap') { const sy = 0.4 + 0.6 * Math.abs(Math.sin(t * spd + ph)); return { transform: `translate(${px} ${py}) scale(1 ${round(sy)}) translate(${-px} ${-py})` }; }
+      return { transform: '' };
+    }
+
+    const baseTransforms = new Map();
+    const baseOpacities = new Map();
+    svg.querySelectorAll('g[id]').forEach((g) => {
+      baseTransforms.set(g.id, g.getAttribute('transform') || '');
+      if (g.hasAttribute('opacity')) baseOpacities.set(g.id, g.getAttribute('opacity'));
+    });
+
+    Object.keys(actions).forEach((name) => {
+      const btn = document.createElement('button');
+      btn.textContent = name;
+      btn.className = name === currentAction ? 'active' : '';
+      btn.onclick = () => {
+        currentAction = name;
+        controls.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b.textContent === name));
+      };
+      controls.insertBefore(btn, controls.querySelector('label'));
+    });
+
+    const start = performance.now();
+    function frame(now) {
+      const t = (now - start) / 1000;
+      svg.querySelectorAll('g[id]').forEach((g) => {
+        g.setAttribute('transform', baseTransforms.get(g.id) || '');
+        if (baseOpacities.has(g.id)) g.setAttribute('opacity', baseOpacities.get(g.id));
+        else g.removeAttribute('opacity');
+      });
+      const rules = actions[currentAction] || [];
+      for (const r of rules) {
+        const g = svg.querySelector(`#${CSS.escape(r.id)}`);
+        if (!g) continue;
+        const c = compute(r, t);
+        const current = g.getAttribute('transform') || '';
+        if (c.transform) g.setAttribute('transform', current ? `${current} ${c.transform}` : c.transform);
+        if (typeof c.opacity === 'number') g.setAttribute('opacity', String(c.opacity));
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>

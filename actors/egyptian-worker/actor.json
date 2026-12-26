@@ -1,0 +1,35 @@
+{
+  "actorId": "egyptian-worker",
+  "name": "Pyramid Builder",
+  "description": "A rugged laborer clad in simple linen, built for heavy manual tasks under the desert sun. This character can carry_block, idle, pull_rope, and walk. Essential for depicting the monumental construction of pyramids or temples, showcasing the tireless effort of ancient builders in historical dramas or educational historical content.",
+  "category": "character",
+  "tags": [
+    "egyptian",
+    "worker",
+    "character",
+    "historical",
+    "silhouette",
+    "idle",
+    "walk",
+    "pull rope"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}

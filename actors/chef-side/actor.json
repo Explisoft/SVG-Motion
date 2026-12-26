@@ -1,0 +1,34 @@
+{
+  "actorId": "chef-side",
+  "name": "Chef with Hat",
+  "description": "A professional culinary expert wearing a tall white toque and apron. Ideal for busy restaurant kitchens, cooking shows, or bustling market scenes. The chef can idle, stir, toss_pan, walk, or wave, bringing the energetic, aromatic, and fast-paced environment of professional food preparation to any modern or domestic story setting.",
+  "category": "character",
+  "tags": [
+    "chef",
+    "character",
+    "everyday",
+    "silhouette",
+    "idle",
+    "walk",
+    "stir"
+  ],
+  "anchor": "ground",
+  "viewBox": "0 0 180 300",
+  "partIds": [
+    "far-arm",
+    "far-forearm",
+    "far-thigh",
+    "far-shin",
+    "far-foot",
+    "near-thigh",
+    "near-shin",
+    "near-foot",
+    "torso",
+    "head",
+    "near-arm",
+    "near-forearm"
+  ],
+  "defaultAction": "idle",
+  "version": 2,
+  "tier": "basic"
+}
