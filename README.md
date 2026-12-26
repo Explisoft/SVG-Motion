@@ -8,6 +8,85 @@ Use them directly in **YouTube videos, Reels/Shorts, CapCut, Premiere Pro, DaVin
 
 ---
 
+## 🎬 Animation Showcase
+
+Click any preview below to watch the looping MP4 video (all **178 actors** and **639 MP4 animations** are already in this repo under `actors/<actor-id>/videos/`):
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./actors/albatross-gliding/videos/glide.mp4">
+        <img src="./actors/albatross-gliding/preview.webp" alt="Albatross Gliding — glide animation" width="200" />
+      </a><br />
+      <strong>Albatross Gliding</strong> <em>(animal)</em><br />
+      <a href="./actors/albatross-gliding/videos/glide.mp4"><code>glide.mp4</code></a> ·
+      <a href="./actors/albatross-gliding/videos/flap.mp4"><code>flap</code></a> ·
+      <a href="./actors/albatross-gliding/videos/bank.mp4"><code>bank</code></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="./actors/businessman-briefcase/videos/walk.mp4">
+        <img src="./actors/businessman-briefcase/preview.webp" alt="Businessman Briefcase — walk animation" width="200" />
+      </a><br />
+      <strong>Businessman Briefcase</strong> <em>(character)</em><br />
+      <a href="./actors/businessman-briefcase/videos/walk.mp4"><code>walk.mp4</code></a> ·
+      <a href="./actors/businessman-briefcase/videos/run.mp4"><code>run</code></a> ·
+      <a href="./actors/businessman-briefcase/videos/wave.mp4"><code>wave</code></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="./actors/sailboat-ocean/videos/sail.mp4">
+        <img src="./actors/sailboat-ocean/preview.webp" alt="Sailboat Ocean — sail animation" width="200" />
+      </a><br />
+      <strong>Sailboat Ocean</strong> <em>(vehicle)</em><br />
+      <a href="./actors/sailboat-ocean/videos/sail.mp4"><code>sail.mp4</code></a> ·
+      <a href="./actors/sailboat-ocean/videos/float_rock.mp4"><code>float_rock</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./actors/campfire-flame/videos/flicker.mp4">
+        <img src="./actors/campfire-flame/preview.webp" alt="Campfire Flame — flicker animation" width="200" />
+      </a><br />
+      <strong>Campfire Flame</strong> <em>(effect)</em><br />
+      <a href="./actors/campfire-flame/videos/flicker.mp4"><code>flicker.mp4</code></a> ·
+      <a href="./actors/campfire-flame/videos/flare_up.mp4"><code>flare_up</code></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="./actors/coder-laptop/videos/type.mp4">
+        <img src="./actors/coder-laptop/preview.webp" alt="Coder Laptop — type animation" width="200" />
+      </a><br />
+      <strong>Coder Laptop</strong> <em>(character)</em><br />
+      <a href="./actors/coder-laptop/videos/type.mp4"><code>type.mp4</code></a> ·
+      <a href="./actors/coder-laptop/videos/stretch.mp4"><code>stretch</code></a> ·
+      <a href="./actors/coder-laptop/videos/think.mp4"><code>think</code></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="./actors/clock-gear/videos/spin_slow.mp4">
+        <img src="./actors/clock-gear/preview.webp" alt="Clock Gear — spin animation" width="200" />
+      </a><br />
+      <strong>Clock Gear</strong> <em>(prop)</em><br />
+      <a href="./actors/clock-gear/videos/spin_slow.mp4"><code>spin_slow.mp4</code></a> ·
+      <a href="./actors/clock-gear/videos/tick.mp4"><code>tick</code></a>
+    </td>
+  </tr>
+</table>
+
+> **Tip:** GitHub READMEs don't autoplay relative `.mp4` files inside `<video>` tags, so each thumbnail links directly to its MP4 file. To test interactive SVG animations locally, clone the repo and open any `actors/<actor-id>/example/demo.html` in your browser.
+
+### What's in the Catalog
+
+| Category | Actors | Examples |
+| --- | :---: | --- |
+| **Animals** | 63 | `albatross-gliding`, `alligator-side`, `bat-flying`, `camel-desert`, `crab-side` |
+| **Characters** | 52 | `businessman-briefcase`, `coder-laptop`, `blacksmith-hammer`, `chef-side`, `cowboy-gunslinger` |
+| **Vehicles** | 15 | `ambulance-van`, `bicycle-side`, `sailboat-ocean`, `city-bus`, `propeller-plane` |
+| **Nature** | 13 | `bamboo-cluster`, `desert-cactus`, `pine-tree`, `sunflower-tall`, `fern-plant` |
+| **Props** | 13 | `clock-gear`, `burning-torch`, `ancient-scroll`, `microscope-lab`, `open-book` |
+| **Buildings** | 11 | `ancient-sphinx`, `city-block`, `log-cabin`, `streetlamp-vintage`, `watchtower-wood` |
+| **Effects** | 11 | `campfire-flame`, `cloud-fluffy`, `lightning-bolt`, `shooting-star`, `whirlpool-swirl` |
+| **Total** | **178** | **639 silent, looping H.264 MP4s** |
+
+---
+
 ## ✨ What's Included
 
 Every character/object under `actors/<actor-id>/` ships with everything included in a free download pack from the portal:
